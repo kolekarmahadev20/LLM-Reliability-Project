@@ -1,0 +1,4 @@
+model_a,model_b,a_correct_b_wrong,a_wrong_b_correct,p_value,holm_adjusted_p,significant_0.05
+gemma3:1b,llama3.2:1b,46,98,1.754849897541113e-05,1.754849897541113e-05,True
+gemma3:1b,qwen2.5:1.5b,19,116,3.565468931422972e-18,1.0696406794268918e-17,True
+llama3.2:1b,qwen2.5:1.5b,21,66,1.4100783873147612e-06,2.8201567746295223e-06,True

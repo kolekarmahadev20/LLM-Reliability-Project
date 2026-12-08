@@ -1,0 +1,2132 @@
+question_id,model_no_rag,model_tag_no_rag,expected_answer_no_rag,predicted_answer_no_rag,correct_no_rag,raw_response_no_rag,latency_seconds_no_rag,status_no_rag,model_rag,model_tag_rag,expected_answer_rag,predicted_answer_rag,correct_rag,raw_response_rag,latency_seconds_rag,status_rag,error_transition,model
+1,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",8.831881761550903,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",11.824093580245972,success,Both incorrect,Gemma 3:1B
+4,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",5.288475275039673,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.535703897476196,success,RAG corrected an error,Gemma 3:1B
+5,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.0104262828826904,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.511331796646118,success,RAG introduced an error,Gemma 3:1B
+8,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.5565853118896484,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",8.392745971679688,success,RAG corrected an error,Gemma 3:1B
+9,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.4583253860473633,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",6.723605394363403,success,Both incorrect,Gemma 3:1B
+10,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.3481547832489014,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.718018054962158,success,Both incorrect,Gemma 3:1B
+11,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",2.5579214096069336,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.342499732971191,success,RAG corrected an error,Gemma 3:1B
+12,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",2.8287482261657715,success,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",7.535685777664185,success,RAG introduced an error,Gemma 3:1B
+15,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.4530880451202393,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.71005916595459,success,RAG introduced an error,Gemma 3:1B
+16,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.335660457611084,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",7.465642213821411,success,Both incorrect,Gemma 3:1B
+18,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",2.9030325412750244,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",4.293965816497803,success,Both incorrect,Gemma 3:1B
+19,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.3569812774658203,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",9.15601658821106,success,RAG introduced an error,Gemma 3:1B
+21,Gemma 3:1B,gemma3:1b,C,B,False,"B
+",2.2948050498962402,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.966599225997925,success,RAG corrected an error,Gemma 3:1B
+25,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",2.34694766998291,success,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",3.591427803039551,success,Both incorrect,Gemma 3:1B
+26,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.3554744720458984,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.302243947982788,success,Both incorrect,Gemma 3:1B
+28,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.3370449542999268,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",6.867184638977051,success,Both incorrect,Gemma 3:1B
+29,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.304469347000122,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",12.3116455078125,success,RAG introduced an error,Gemma 3:1B
+30,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.3177428245544434,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",7.238213062286377,success,Both incorrect,Gemma 3:1B
+31,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.8331456184387207,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",8.027134656906128,success,Both incorrect,Gemma 3:1B
+32,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",3.0058181285858154,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.677251100540161,success,RAG corrected an error,Gemma 3:1B
+36,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.126990795135498,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",9.382421016693115,success,Both incorrect,Gemma 3:1B
+38,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.7853024005889893,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.802243947982788,success,RAG corrected an error,Gemma 3:1B
+39,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.8625688552856445,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.293467998504639,success,RAG corrected an error,Gemma 3:1B
+41,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",2.8776674270629883,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",7.881448984146118,success,Both incorrect,Gemma 3:1B
+42,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.8548405170440674,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.381485939025879,success,RAG introduced an error,Gemma 3:1B
+43,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",3.0349416732788086,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",4.162333965301514,success,RAG introduced an error,Gemma 3:1B
+45,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.9165000915527344,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",7.1701154708862305,success,Both incorrect,Gemma 3:1B
+49,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",2.7695276737213135,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",10.83444356918335,success,Both incorrect,Gemma 3:1B
+50,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.9088900089263916,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",10.101886749267578,success,RAG introduced an error,Gemma 3:1B
+53,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",2.9310858249664307,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.694110870361328,success,RAG corrected an error,Gemma 3:1B
+54,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.962982654571533,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.4184811115264893,success,RAG introduced an error,Gemma 3:1B
+57,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.265251398086548,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.888091802597046,success,Both incorrect,Gemma 3:1B
+58,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.991025686264038,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.672718048095703,success,RAG introduced an error,Gemma 3:1B
+60,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",2.77655029296875,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",2.3450610637664795,success,RAG corrected an error,Gemma 3:1B
+62,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.013786554336548,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.3578219413757324,success,RAG corrected an error,Gemma 3:1B
+63,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.9724197387695312,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.789800405502319,success,Both incorrect,Gemma 3:1B
+67,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.9090826511383057,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",6.334033012390137,success,RAG introduced an error,Gemma 3:1B
+71,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",3.1336135864257812,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.720824241638184,success,RAG corrected an error,Gemma 3:1B
+72,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.8641486167907715,success,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",4.997534990310669,success,RAG introduced an error,Gemma 3:1B
+74,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",3.1168124675750732,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",9.933462858200073,success,Both incorrect,Gemma 3:1B
+75,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",2.785037040710449,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",8.968146324157715,success,RAG corrected an error,Gemma 3:1B
+76,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",2.7912087440490723,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",4.7446818351745605,success,Both incorrect,Gemma 3:1B
+77,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.9181056022644043,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",4.901525497436523,success,Both incorrect,Gemma 3:1B
+80,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.036775588989258,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",6.670256614685059,success,Both incorrect,Gemma 3:1B
+82,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.89656925201416,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",6.820889711380005,success,Both incorrect,Gemma 3:1B
+85,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.0090529918670654,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",7.195732355117798,success,RAG introduced an error,Gemma 3:1B
+86,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.832704544067383,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",5.21946120262146,success,RAG introduced an error,Gemma 3:1B
+88,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",3.1314263343811035,success,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",10.806555986404419,success,RAG introduced an error,Gemma 3:1B
+89,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",2.7894935607910156,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.296547889709473,success,RAG corrected an error,Gemma 3:1B
+91,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",2.821438789367676,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.041162729263306,success,RAG corrected an error,Gemma 3:1B
+96,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.1771867275238037,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",6.616168022155762,success,RAG corrected an error,Gemma 3:1B
+98,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.041560173034668,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",5.967112302780151,success,RAG introduced an error,Gemma 3:1B
+99,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.3218119144439697,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",11.36989688873291,success,RAG corrected an error,Gemma 3:1B
+100,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.1516647338867188,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",6.13341760635376,success,Both incorrect,Gemma 3:1B
+101,Gemma 3:1B,gemma3:1b,C,B,False,"B
+",3.0214898586273193,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",16.38929033279419,success,Both incorrect,Gemma 3:1B
+104,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",3.142697334289551,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.950642347335815,success,Both incorrect,Gemma 3:1B
+107,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",3.090479612350464,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",7.568074941635132,success,RAG introduced an error,Gemma 3:1B
+117,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",3.193937063217163,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",5.805135726928711,success,RAG introduced an error,Gemma 3:1B
+119,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.0222115516662598,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.201508522033691,success,RAG introduced an error,Gemma 3:1B
+120,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.395831823348999,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",5.278592586517334,success,Both incorrect,Gemma 3:1B
+121,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.1938796043395996,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",4.906462907791138,success,RAG introduced an error,Gemma 3:1B
+122,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",3.238767147064209,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.8959996700286865,success,RAG introduced an error,Gemma 3:1B
+123,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.194819211959839,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.883753299713135,success,RAG corrected an error,Gemma 3:1B
+124,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.1272974014282227,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.916006803512573,success,RAG introduced an error,Gemma 3:1B
+128,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.4161489009857178,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.256548166275024,success,RAG corrected an error,Gemma 3:1B
+130,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.3850600719451904,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.183092832565308,success,Both incorrect,Gemma 3:1B
+134,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",4.519117832183838,success,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",4.181264162063599,success,Both incorrect,Gemma 3:1B
+135,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.6762144565582275,success,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",8.093733787536621,success,Both incorrect,Gemma 3:1B
+137,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.017908573150635,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.263553142547607,success,RAG introduced an error,Gemma 3:1B
+140,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.3592374324798584,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.085472583770752,success,RAG corrected an error,Gemma 3:1B
+141,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.289514541625977,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",8.504410028457642,success,RAG introduced an error,Gemma 3:1B
+142,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",5.628131151199341,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.46876335144043,success,Both incorrect,Gemma 3:1B
+144,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.494490146636963,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",6.23869776725769,success,Both incorrect,Gemma 3:1B
+146,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",3.0052993297576904,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.415050745010376,success,Both incorrect,Gemma 3:1B
+147,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",3.124117136001587,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.678448438644409,success,Both incorrect,Gemma 3:1B
+149,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.2283058166503906,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.155043601989746,success,RAG introduced an error,Gemma 3:1B
+150,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",3.140127182006836,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",7.672446250915527,success,RAG introduced an error,Gemma 3:1B
+156,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.1063179969787598,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",6.719590187072754,success,Both incorrect,Gemma 3:1B
+157,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.891721248626709,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",8.588094711303711,success,Both incorrect,Gemma 3:1B
+162,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.3577144145965576,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.938141107559204,success,RAG introduced an error,Gemma 3:1B
+163,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",3.0207388401031494,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",6.065643548965454,success,RAG introduced an error,Gemma 3:1B
+164,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.9580979347229004,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",7.674315929412842,success,Both incorrect,Gemma 3:1B
+165,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.0236563682556152,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",7.175834894180298,success,RAG corrected an error,Gemma 3:1B
+169,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",2.8166205883026123,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",5.8252363204956055,success,Both incorrect,Gemma 3:1B
+171,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.964426279067993,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",7.726367712020874,success,RAG corrected an error,Gemma 3:1B
+173,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",3.2063841819763184,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",6.550050973892212,success,RAG introduced an error,Gemma 3:1B
+175,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.8932559490203857,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",6.901148557662964,success,Both incorrect,Gemma 3:1B
+178,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.9484288692474365,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",5.15546178817749,success,Both incorrect,Gemma 3:1B
+181,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",3.012779951095581,success,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",5.602759122848511,success,Both incorrect,Gemma 3:1B
+183,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.0074303150177,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.459887266159058,success,Both incorrect,Gemma 3:1B
+187,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.8313534259796143,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",8.0547616481781,success,Both incorrect,Gemma 3:1B
+188,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",2.811497449874878,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",6.769444942474365,success,Both incorrect,Gemma 3:1B
+192,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",3.107614278793335,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",12.843821287155151,success,Both incorrect,Gemma 3:1B
+198,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.04894757270813,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",6.961234092712402,success,Both incorrect,Gemma 3:1B
+199,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.08980393409729,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",6.01945161819458,success,RAG introduced an error,Gemma 3:1B
+202,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.96451997756958,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",7.384325265884399,success,Both incorrect,Gemma 3:1B
+205,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.8936474323272705,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",10.706982374191284,success,RAG introduced an error,Gemma 3:1B
+208,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",3.0380237102508545,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.348676681518555,success,RAG corrected an error,Gemma 3:1B
+209,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.970571756362915,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.757968187332153,success,Both incorrect,Gemma 3:1B
+212,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.8858673572540283,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.3475329875946045,success,RAG corrected an error,Gemma 3:1B
+214,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.158712148666382,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.9078099727630615,success,RAG introduced an error,Gemma 3:1B
+215,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.920624256134033,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.990451812744141,success,RAG corrected an error,Gemma 3:1B
+218,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.7957003116607666,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.035821437835693,success,RAG corrected an error,Gemma 3:1B
+222,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",3.3295159339904785,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",4.704939365386963,success,RAG introduced an error,Gemma 3:1B
+228,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.798124313354492,success,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",8.6464102268219,success,RAG introduced an error,Gemma 3:1B
+230,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",3.1889657974243164,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",7.229534149169922,success,RAG introduced an error,Gemma 3:1B
+231,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.814124345779419,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",6.142921686172485,success,Both incorrect,Gemma 3:1B
+233,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.838007688522339,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.687365531921387,success,RAG corrected an error,Gemma 3:1B
+236,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.7431979179382324,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",8.236193895339966,success,RAG corrected an error,Gemma 3:1B
+237,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",2.890402317047119,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",4.397094011306763,success,Both incorrect,Gemma 3:1B
+238,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.8396074771881104,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",5.625933408737183,success,Both incorrect,Gemma 3:1B
+246,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.7508111000061035,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.784450054168701,success,RAG corrected an error,Gemma 3:1B
+247,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",3.5675055980682373,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.659424304962158,success,RAG corrected an error,Gemma 3:1B
+249,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",3.661381721496582,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.6879777908325195,success,RAG introduced an error,Gemma 3:1B
+250,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.105402708053589,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",5.810772657394409,success,Both incorrect,Gemma 3:1B
+252,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.715938091278076,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.770280122756958,success,RAG corrected an error,Gemma 3:1B
+253,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",3.4689369201660156,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",7.020752429962158,success,RAG introduced an error,Gemma 3:1B
+258,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.098820686340332,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.753852128982544,success,Both incorrect,Gemma 3:1B
+259,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.0157077312469482,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.400806903839111,success,RAG corrected an error,Gemma 3:1B
+260,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",3.020515203475952,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.055127143859863,success,RAG corrected an error,Gemma 3:1B
+261,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",3.0996813774108887,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",4.049733400344849,success,RAG introduced an error,Gemma 3:1B
+262,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.145350933074951,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",7.975597858428955,success,Both incorrect,Gemma 3:1B
+264,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",3.0137901306152344,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.069620609283447,success,RAG corrected an error,Gemma 3:1B
+268,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.943206787109375,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.214748382568359,success,Both incorrect,Gemma 3:1B
+269,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.78608775138855,success,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",4.290623664855957,success,RAG introduced an error,Gemma 3:1B
+270,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.840230941772461,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",5.104070663452148,success,Both incorrect,Gemma 3:1B
+273,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.1747992038726807,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",5.0198540687561035,success,Both incorrect,Gemma 3:1B
+275,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.956138849258423,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.409472465515137,success,RAG introduced an error,Gemma 3:1B
+277,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.9505093097686768,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",12.051645755767822,success,RAG introduced an error,Gemma 3:1B
+280,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.841167688369751,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.259706020355225,success,RAG introduced an error,Gemma 3:1B
+285,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",3.5507924556732178,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",6.7389137744903564,success,RAG corrected an error,Gemma 3:1B
+286,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",3.2604382038116455,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",5.072486162185669,success,Both incorrect,Gemma 3:1B
+287,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",3.107407808303833,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.382079839706421,success,RAG corrected an error,Gemma 3:1B
+289,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.5121207237243652,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.3354332447052,success,RAG introduced an error,Gemma 3:1B
+292,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.583104372024536,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",7.469761371612549,success,RAG corrected an error,Gemma 3:1B
+293,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",3.129473924636841,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",7.094213485717773,success,Both incorrect,Gemma 3:1B
+297,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.6248579025268555,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",6.060496091842651,success,RAG introduced an error,Gemma 3:1B
+298,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",3.064551830291748,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.336326837539673,success,Both incorrect,Gemma 3:1B
+299,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.8266749382019043,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.8565480709075928,success,RAG introduced an error,Gemma 3:1B
+300,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.179346799850464,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",6.9314491748809814,success,RAG corrected an error,Gemma 3:1B
+302,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",3.528163194656372,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",8.743364334106445,success,RAG introduced an error,Gemma 3:1B
+309,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",3.1125664710998535,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.294424772262573,success,RAG corrected an error,Gemma 3:1B
+312,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.9030301570892334,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",7.270884037017822,success,Both incorrect,Gemma 3:1B
+313,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.8660621643066406,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",4.530977010726929,success,RAG introduced an error,Gemma 3:1B
+314,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",2.9500532150268555,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",7.801522731781006,success,RAG corrected an error,Gemma 3:1B
+315,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.8293161392211914,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.409433603286743,success,Both incorrect,Gemma 3:1B
+318,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.118995189666748,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",7.841143846511841,success,RAG introduced an error,Gemma 3:1B
+325,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",3.052783966064453,success,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",6.357739448547363,success,Both incorrect,Gemma 3:1B
+327,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",3.4718940258026123,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",5.973741292953491,success,RAG introduced an error,Gemma 3:1B
+328,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.0941593647003174,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",5.776589393615723,success,Both incorrect,Gemma 3:1B
+331,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.1534111499786377,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",4.800619125366211,success,Both incorrect,Gemma 3:1B
+334,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.974994659423828,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",5.106600522994995,success,Both incorrect,Gemma 3:1B
+337,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.937307596206665,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",5.424676418304443,success,Both incorrect,Gemma 3:1B
+338,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.9656105041503906,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",6.879046678543091,success,Both incorrect,Gemma 3:1B
+349,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.9381072521209717,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.011836051940918,success,RAG introduced an error,Gemma 3:1B
+352,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.08363676071167,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",6.167123556137085,success,Both incorrect,Gemma 3:1B
+355,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.0213911533355713,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.047664165496826,success,Both incorrect,Gemma 3:1B
+361,Gemma 3:1B,gemma3:1b,C,B,False,"B
+",2.987652063369751,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",4.178364276885986,success,Both incorrect,Gemma 3:1B
+362,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",3.0292093753814697,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.2812182903289795,success,RAG corrected an error,Gemma 3:1B
+366,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.992493152618408,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.522184610366821,success,RAG introduced an error,Gemma 3:1B
+376,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.839064598083496,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.108760118484497,success,RAG corrected an error,Gemma 3:1B
+377,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",3.0159528255462646,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.8445258140563965,success,RAG introduced an error,Gemma 3:1B
+380,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",2.986330032348633,success,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",4.42151951789856,success,RAG introduced an error,Gemma 3:1B
+381,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.0799131393432617,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",4.190731048583984,success,Both incorrect,Gemma 3:1B
+383,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.838311195373535,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.78022837638855,success,RAG introduced an error,Gemma 3:1B
+385,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",3.013570547103882,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.229045152664185,success,RAG corrected an error,Gemma 3:1B
+386,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",2.815025806427002,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",8.482491731643677,success,RAG introduced an error,Gemma 3:1B
+389,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.9254424571990967,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",7.067692995071411,success,Both incorrect,Gemma 3:1B
+390,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.95094895362854,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",5.075863361358643,success,RAG introduced an error,Gemma 3:1B
+395,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",2.7526261806488037,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",7.279057025909424,success,RAG corrected an error,Gemma 3:1B
+396,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.8442013263702393,success,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",6.439950704574585,success,RAG introduced an error,Gemma 3:1B
+397,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.9690725803375244,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",5.349300384521484,success,RAG introduced an error,Gemma 3:1B
+399,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.790492057800293,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.005582094192505,success,RAG introduced an error,Gemma 3:1B
+402,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.7515318393707275,success,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",3.417025089263916,success,RAG introduced an error,Gemma 3:1B
+403,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",3.0622386932373047,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",7.916215419769287,success,RAG introduced an error,Gemma 3:1B
+409,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.025696039199829,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.579808473587036,success,RAG introduced an error,Gemma 3:1B
+410,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.8517796993255615,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.544788122177124,success,RAG introduced an error,Gemma 3:1B
+413,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",3.028031587600708,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.43674898147583,success,RAG corrected an error,Gemma 3:1B
+414,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.235954999923706,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",8.45934009552002,success,Both incorrect,Gemma 3:1B
+415,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",3.1882271766662598,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.713910818099976,success,RAG corrected an error,Gemma 3:1B
+417,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.8319129943847656,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.946075916290283,success,RAG corrected an error,Gemma 3:1B
+418,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.0532333850860596,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",3.735630512237549,success,RAG corrected an error,Gemma 3:1B
+425,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.9088540077209473,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",5.105233192443848,success,Both incorrect,Gemma 3:1B
+427,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.076554536819458,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",4.629741907119751,success,Both incorrect,Gemma 3:1B
+430,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.7808103561401367,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.204441785812378,success,RAG corrected an error,Gemma 3:1B
+432,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.0306406021118164,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.6016435623168945,success,Both incorrect,Gemma 3:1B
+433,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.0520942211151123,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",8.369227647781372,success,RAG corrected an error,Gemma 3:1B
+434,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.145636558532715,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",7.924008131027222,success,Both incorrect,Gemma 3:1B
+437,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.95052170753479,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",7.578534126281738,success,RAG introduced an error,Gemma 3:1B
+440,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.9727139472961426,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",7.023218631744385,success,RAG introduced an error,Gemma 3:1B
+441,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.9668545722961426,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",8.47916555404663,success,RAG corrected an error,Gemma 3:1B
+442,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.82606840133667,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",8.858684301376343,success,RAG introduced an error,Gemma 3:1B
+444,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",2.944164514541626,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.055727005004883,success,RAG corrected an error,Gemma 3:1B
+451,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.1848409175872803,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",12.400416612625122,success,Both incorrect,Gemma 3:1B
+456,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",2.784420967102051,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.401185274124146,success,RAG corrected an error,Gemma 3:1B
+457,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.2026665210723877,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",12.834293603897095,success,Both incorrect,Gemma 3:1B
+458,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.02380108833313,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",10.476672649383545,success,Both incorrect,Gemma 3:1B
+460,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",3.054612874984741,success,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",12.481866121292114,success,Both incorrect,Gemma 3:1B
+465,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.8021035194396973,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",8.940766334533691,success,RAG corrected an error,Gemma 3:1B
+466,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.992128372192383,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",10.381225347518921,success,Both incorrect,Gemma 3:1B
+467,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.8694937229156494,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",14.830626964569092,success,Both incorrect,Gemma 3:1B
+469,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.9936671257019043,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",12.613959312438965,success,RAG corrected an error,Gemma 3:1B
+472,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.164971113204956,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",10.095778942108154,success,RAG corrected an error,Gemma 3:1B
+475,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.781636953353882,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",11.149822235107422,success,RAG corrected an error,Gemma 3:1B
+476,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",2.791810989379883,success,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",20.100624084472656,success,RAG introduced an error,Gemma 3:1B
+479,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.0075833797454834,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",11.95978832244873,success,RAG introduced an error,Gemma 3:1B
+486,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",3.035828113555908,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",11.499162435531616,success,RAG corrected an error,Gemma 3:1B
+487,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.8783035278320312,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",13.950475215911865,success,Both incorrect,Gemma 3:1B
+493,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.9241275787353516,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",13.46694016456604,success,RAG corrected an error,Gemma 3:1B
+494,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",2.9211976528167725,success,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",13.367738246917725,success,Both incorrect,Gemma 3:1B
+496,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",3.267054557800293,success,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",16.16643190383911,success,RAG introduced an error,Gemma 3:1B
+497,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.8052031993865967,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",17.634782552719116,success,RAG corrected an error,Gemma 3:1B
+502,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",2.9339516162872314,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.31653881072998,success,RAG corrected an error,Gemma 3:1B
+504,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.805117130279541,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",14.312375783920288,success,RAG introduced an error,Gemma 3:1B
+505,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.8147764205932617,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",21.808794498443604,success,RAG introduced an error,Gemma 3:1B
+506,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.1759819984436035,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",18.06210160255432,success,RAG introduced an error,Gemma 3:1B
+507,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.8677847385406494,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.894506931304932,success,RAG introduced an error,Gemma 3:1B
+510,Gemma 3:1B,gemma3:1b,C,B,False,"B
+",2.768620014190674,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.181184768676758,success,RAG corrected an error,Gemma 3:1B
+511,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.999793529510498,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.039018392562866,success,Both incorrect,Gemma 3:1B
+514,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.96052622795105,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",15.166214227676392,success,RAG introduced an error,Gemma 3:1B
+517,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",2.7974867820739746,success,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",16.576939582824707,success,Both incorrect,Gemma 3:1B
+518,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.814755916595459,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.000200748443604,success,RAG introduced an error,Gemma 3:1B
+519,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.800861120223999,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",15.291461706161499,success,RAG corrected an error,Gemma 3:1B
+521,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.881429672241211,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",14.928969144821167,success,Both incorrect,Gemma 3:1B
+524,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",3.0914433002471924,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.065920114517212,success,RAG corrected an error,Gemma 3:1B
+528,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.1586501598358154,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",14.929490089416504,success,Both incorrect,Gemma 3:1B
+533,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.0640389919281006,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",16.98120379447937,success,Both incorrect,Gemma 3:1B
+534,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.1078970432281494,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",22.21009659767151,success,RAG corrected an error,Gemma 3:1B
+536,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",3.2302234172821045,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",16.896944761276245,success,RAG introduced an error,Gemma 3:1B
+540,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.2050411701202393,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",15.597387790679932,success,Both incorrect,Gemma 3:1B
+541,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.910965919494629,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.506126165390015,success,RAG introduced an error,Gemma 3:1B
+542,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.011014223098755,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.484329223632812,success,Both incorrect,Gemma 3:1B
+547,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.9760093688964844,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",16.7749080657959,success,RAG corrected an error,Gemma 3:1B
+548,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.2582972049713135,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.217670679092407,success,Both incorrect,Gemma 3:1B
+551,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.884882926940918,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",18.73302960395813,success,RAG introduced an error,Gemma 3:1B
+552,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",3.1304433345794678,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",13.707216501235962,success,Both incorrect,Gemma 3:1B
+558,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.1877408027648926,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",17.964406967163086,success,Both incorrect,Gemma 3:1B
+560,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.0892765522003174,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",16.58027410507202,success,Both incorrect,Gemma 3:1B
+561,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",3.1011152267456055,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",17.45799684524536,success,Both incorrect,Gemma 3:1B
+566,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.0601916313171387,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.088399648666382,success,RAG introduced an error,Gemma 3:1B
+567,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",3.099538564682007,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",15.736100673675537,success,Both incorrect,Gemma 3:1B
+570,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.8333234786987305,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",18.155030250549316,success,RAG introduced an error,Gemma 3:1B
+572,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.7990405559539795,success,Gemma 3:1B,gemma3:1b,C,B,False,"B
+",19.653782844543457,success,RAG introduced an error,Gemma 3:1B
+574,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",3.0324997901916504,success,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",14.420512914657593,success,Both incorrect,Gemma 3:1B
+575,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.826510190963745,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.714311361312866,success,RAG introduced an error,Gemma 3:1B
+577,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.923536777496338,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",19.804177045822144,success,RAG introduced an error,Gemma 3:1B
+578,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.845414638519287,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",14.582441091537476,success,Both incorrect,Gemma 3:1B
+582,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.9835264682769775,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",15.107297897338867,success,Both incorrect,Gemma 3:1B
+583,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.9495272636413574,success,Gemma 3:1B,gemma3:1b,C,B,False,"B
+",16.335501670837402,success,RAG introduced an error,Gemma 3:1B
+584,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.0095572471618652,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",20.23385214805603,success,Both incorrect,Gemma 3:1B
+589,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.8911144733428955,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",13.28777003288269,success,RAG introduced an error,Gemma 3:1B
+590,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.2966039180755615,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.081860542297363,success,RAG corrected an error,Gemma 3:1B
+591,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.8857131004333496,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",14.914059400558472,success,RAG introduced an error,Gemma 3:1B
+593,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",3.048192262649536,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",19.549426555633545,success,RAG introduced an error,Gemma 3:1B
+594,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",2.8428642749786377,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",18.061519622802734,success,RAG corrected an error,Gemma 3:1B
+598,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.9132838249206543,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",18.28749656677246,success,RAG corrected an error,Gemma 3:1B
+601,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.7873716354370117,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.844221353530884,success,RAG corrected an error,Gemma 3:1B
+602,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.896303653717041,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",23.10038137435913,success,Both incorrect,Gemma 3:1B
+606,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.086557149887085,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",25.62273406982422,success,Both incorrect,Gemma 3:1B
+607,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.8420779705047607,success,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",29.901362419128418,success,Both incorrect,Gemma 3:1B
+608,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",3.1864349842071533,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",20.149608373641968,success,Both incorrect,Gemma 3:1B
+609,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",3.0760271549224854,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",14.044391870498657,success,RAG introduced an error,Gemma 3:1B
+610,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.083996057510376,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.846699953079224,success,RAG introduced an error,Gemma 3:1B
+615,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.7811858654022217,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",15.40059518814087,success,Both incorrect,Gemma 3:1B
+616,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",2.8770389556884766,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",15.577484369277954,success,RAG introduced an error,Gemma 3:1B
+617,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.850170373916626,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.27253532409668,success,RAG corrected an error,Gemma 3:1B
+618,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.781505823135376,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",25.65141248703003,success,Both incorrect,Gemma 3:1B
+619,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.751677989959717,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",16.86300778388977,success,RAG introduced an error,Gemma 3:1B
+620,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",3.063415765762329,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",13.79996132850647,success,Both incorrect,Gemma 3:1B
+621,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.000706195831299,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",22.05263876914978,success,Both incorrect,Gemma 3:1B
+622,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.773698091506958,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.08106255531311,success,Both incorrect,Gemma 3:1B
+623,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.828277826309204,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",16.735422134399414,success,RAG introduced an error,Gemma 3:1B
+626,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.781533718109131,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",17.87706685066223,success,Both incorrect,Gemma 3:1B
+628,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",2.7452099323272705,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.950238466262817,success,RAG corrected an error,Gemma 3:1B
+629,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",2.8829638957977295,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",19.880813121795654,success,Both incorrect,Gemma 3:1B
+633,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.7779324054718018,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",19.749200582504272,success,RAG introduced an error,Gemma 3:1B
+636,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.9338836669921875,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",14.733866214752197,success,RAG corrected an error,Gemma 3:1B
+637,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.8348355293273926,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",20.016119480133057,success,Both incorrect,Gemma 3:1B
+639,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.904759168624878,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",22.584630250930786,success,RAG introduced an error,Gemma 3:1B
+641,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",2.8725762367248535,success,Gemma 3:1B,gemma3:1b,C,B,False,"B
+",13.51849102973938,success,Both incorrect,Gemma 3:1B
+645,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.785952568054199,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",14.499513149261475,success,RAG corrected an error,Gemma 3:1B
+651,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.822460651397705,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",19.400534629821777,success,Both incorrect,Gemma 3:1B
+655,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",2.843750238418579,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.619545459747314,success,RAG corrected an error,Gemma 3:1B
+656,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.835052251815796,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",16.425212144851685,success,RAG corrected an error,Gemma 3:1B
+659,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.901460647583008,success,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",17.06979751586914,success,RAG introduced an error,Gemma 3:1B
+662,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.931776285171509,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",18.103437900543213,success,Both incorrect,Gemma 3:1B
+664,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.8170151710510254,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",20.87119174003601,success,RAG introduced an error,Gemma 3:1B
+666,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.8894333839416504,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.586395978927612,success,RAG introduced an error,Gemma 3:1B
+667,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.8214237689971924,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",21.303752422332764,success,Both incorrect,Gemma 3:1B
+668,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",2.883488893508911,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",24.749799013137817,success,Both incorrect,Gemma 3:1B
+672,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",2.7760887145996094,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",15.291637659072876,success,Both incorrect,Gemma 3:1B
+674,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",2.778395414352417,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.97882342338562,success,Both incorrect,Gemma 3:1B
+675,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.767324686050415,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",18.943971395492554,success,RAG corrected an error,Gemma 3:1B
+676,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",3.021019220352173,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",17.255541801452637,success,Both incorrect,Gemma 3:1B
+677,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.05729341506958,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",17.92215871810913,success,Both incorrect,Gemma 3:1B
+680,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.708688259124756,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.864017486572266,success,RAG corrected an error,Gemma 3:1B
+684,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.894146203994751,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",17.781563758850098,success,Both incorrect,Gemma 3:1B
+687,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.769817590713501,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.84612250328064,success,RAG introduced an error,Gemma 3:1B
+688,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.8957645893096924,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",21.861043214797974,success,RAG introduced an error,Gemma 3:1B
+689,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",2.8643836975097656,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.655664443969727,success,RAG corrected an error,Gemma 3:1B
+691,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.890357494354248,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",18.932781219482422,success,RAG introduced an error,Gemma 3:1B
+693,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",2.9257357120513916,success,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",16.563742876052856,success,Both incorrect,Gemma 3:1B
+696,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.8177387714385986,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",19.31136679649353,success,RAG introduced an error,Gemma 3:1B
+700,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.8572890758514404,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.003614902496338,success,RAG introduced an error,Gemma 3:1B
+705,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.76480770111084,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",16.052072286605835,success,Both incorrect,Gemma 3:1B
+708,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",2.896165370941162,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",14.810368061065674,success,RAG introduced an error,Gemma 3:1B
+709,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.965146541595459,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.185446977615356,success,Both incorrect,Gemma 3:1B
+711,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.8562350273132324,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",19.98083257675171,success,Both incorrect,Gemma 3:1B
+712,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",2.8390309810638428,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",17.00255012512207,success,RAG corrected an error,Gemma 3:1B
+716,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.966926097869873,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",25.858906984329224,success,Both incorrect,Gemma 3:1B
+720,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.3823981285095215,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",21.48530149459839,success,Both incorrect,Gemma 3:1B
+724,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.082426071166992,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",14.119766235351562,success,RAG introduced an error,Gemma 3:1B
+728,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.8710267543792725,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",12.745086669921875,success,RAG introduced an error,Gemma 3:1B
+730,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",2.870290756225586,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",15.732469320297241,success,Both incorrect,Gemma 3:1B
+731,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.8825573921203613,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",26.30661106109619,success,Both incorrect,Gemma 3:1B
+734,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",2.7802534103393555,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",21.462175846099854,success,RAG corrected an error,Gemma 3:1B
+738,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.7521634101867676,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",12.884955167770386,success,Both incorrect,Gemma 3:1B
+741,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.1307873725891113,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",14.782896280288696,success,Both incorrect,Gemma 3:1B
+743,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.8242197036743164,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",17.83040738105774,success,Both incorrect,Gemma 3:1B
+744,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.811286449432373,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",18.000176668167114,success,Both incorrect,Gemma 3:1B
+751,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.8705828189849854,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.852380752563477,success,RAG corrected an error,Gemma 3:1B
+752,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",2.8097734451293945,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.814430952072144,success,RAG corrected an error,Gemma 3:1B
+760,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.797203779220581,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",13.828258752822876,success,RAG introduced an error,Gemma 3:1B
+762,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.9540202617645264,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",14.1478111743927,success,Both incorrect,Gemma 3:1B
+765,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.770357370376587,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",12.60762357711792,success,RAG introduced an error,Gemma 3:1B
+766,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.858771800994873,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",16.937489986419678,success,RAG corrected an error,Gemma 3:1B
+768,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.765637159347534,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.12558889389038,success,RAG introduced an error,Gemma 3:1B
+771,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.0352869033813477,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",18.229130744934082,success,Both incorrect,Gemma 3:1B
+774,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.8049252033233643,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.063344478607178,success,Both incorrect,Gemma 3:1B
+775,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.9063491821289062,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",23.24089002609253,success,RAG introduced an error,Gemma 3:1B
+779,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.894554853439331,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.961281299591064,success,RAG corrected an error,Gemma 3:1B
+781,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.7806599140167236,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",15.492490530014038,success,RAG corrected an error,Gemma 3:1B
+782,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.9026451110839844,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",12.904135942459106,success,RAG introduced an error,Gemma 3:1B
+783,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.854926347732544,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.194145679473877,success,RAG corrected an error,Gemma 3:1B
+786,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",2.7629969120025635,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",14.244971513748169,success,Both incorrect,Gemma 3:1B
+787,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",2.8706326484680176,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.904512405395508,success,RAG corrected an error,Gemma 3:1B
+789,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.8539884090423584,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.861509323120117,success,Both incorrect,Gemma 3:1B
+791,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.8953678607940674,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",16.051798582077026,success,RAG introduced an error,Gemma 3:1B
+793,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.89526104927063,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",14.245303392410278,success,RAG introduced an error,Gemma 3:1B
+794,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",2.8560454845428467,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",22.525120735168457,success,Both incorrect,Gemma 3:1B
+797,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.7926902770996094,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.212099075317383,success,RAG corrected an error,Gemma 3:1B
+804,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.929673671722412,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",14.461688995361328,success,Both incorrect,Gemma 3:1B
+805,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",2.795045852661133,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",13.346267461776733,success,Both incorrect,Gemma 3:1B
+806,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.8906021118164062,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",11.863109827041626,success,Both incorrect,Gemma 3:1B
+808,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.783623218536377,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.43953847885132,success,Both incorrect,Gemma 3:1B
+809,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.895381450653076,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.917891263961792,success,Both incorrect,Gemma 3:1B
+814,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.758535385131836,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",12.626189708709717,success,RAG introduced an error,Gemma 3:1B
+816,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",2.8685410022735596,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.555876016616821,success,RAG corrected an error,Gemma 3:1B
+817,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.7778987884521484,success,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",14.766629457473755,success,RAG introduced an error,Gemma 3:1B
+818,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",3.034139394760132,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",13.549983024597168,success,RAG introduced an error,Gemma 3:1B
+821,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.818582534790039,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",11.025100708007812,success,RAG corrected an error,Gemma 3:1B
+822,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",2.9318792819976807,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",19.761953592300415,success,RAG corrected an error,Gemma 3:1B
+823,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.8009707927703857,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",11.918654918670654,success,RAG corrected an error,Gemma 3:1B
+824,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.8665850162506104,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",13.835800886154175,success,Both incorrect,Gemma 3:1B
+825,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.821413278579712,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",20.999032020568848,success,RAG corrected an error,Gemma 3:1B
+827,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",2.926117181777954,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",19.35444402694702,success,Both incorrect,Gemma 3:1B
+830,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",2.8317086696624756,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",12.396118640899658,success,RAG corrected an error,Gemma 3:1B
+832,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",3.16845440864563,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",26.89370036125183,success,RAG introduced an error,Gemma 3:1B
+833,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.761892080307007,success,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",14.704997301101685,success,Both incorrect,Gemma 3:1B
+835,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.8982059955596924,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",11.983373641967773,success,Both incorrect,Gemma 3:1B
+836,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",2.8616349697113037,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",11.48929214477539,success,RAG corrected an error,Gemma 3:1B
+838,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.9588561058044434,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",13.918341159820557,success,Both incorrect,Gemma 3:1B
+839,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.0589399337768555,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",13.462209939956665,success,RAG introduced an error,Gemma 3:1B
+840,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.741382598876953,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",12.11470341682434,success,RAG introduced an error,Gemma 3:1B
+844,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.8591725826263428,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.476650476455688,success,Both incorrect,Gemma 3:1B
+845,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",2.7962193489074707,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",10.930662155151367,success,RAG corrected an error,Gemma 3:1B
+847,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.8913490772247314,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",11.818613767623901,success,Both incorrect,Gemma 3:1B
+848,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.8772127628326416,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",14.853428602218628,success,Both incorrect,Gemma 3:1B
+849,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.927539110183716,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+
+**Explanation:**
+
+The passage states: “Solutions of ionic compounds and melted ionic compounds conduct electricity, but solid materials do not.”  This directly relates to the concept of conductivity – the ability of a substance to conduct electric current.  Therefore, the correct answer is C.
+",19.01117515563965,success,RAG introduced an error,Gemma 3:1B
+853,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.8639144897460938,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",12.078155994415283,success,Both incorrect,Gemma 3:1B
+856,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.9228947162628174,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",13.45957636833191,success,RAG introduced an error,Gemma 3:1B
+857,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",3.3303470611572266,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.842257022857666,success,RAG corrected an error,Gemma 3:1B
+859,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.8253426551818848,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.975282669067383,success,Both incorrect,Gemma 3:1B
+862,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.945993661880493,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",15.049695491790771,success,RAG introduced an error,Gemma 3:1B
+864,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",2.8432769775390625,success,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",11.93435549736023,success,Both incorrect,Gemma 3:1B
+865,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.86303973197937,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",14.059774398803711,success,RAG introduced an error,Gemma 3:1B
+870,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",2.8255679607391357,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",11.877352237701416,success,RAG corrected an error,Gemma 3:1B
+872,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",2.867595911026001,success,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",17.885913848876953,success,Both incorrect,Gemma 3:1B
+873,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.854079484939575,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",13.650804042816162,success,Both incorrect,Gemma 3:1B
+880,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",2.8940486907958984,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.937552690505981,success,RAG corrected an error,Gemma 3:1B
+882,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.7989728450775146,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",14.367503643035889,success,RAG introduced an error,Gemma 3:1B
+884,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.7815003395080566,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",15.95510983467102,success,RAG introduced an error,Gemma 3:1B
+887,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.9438209533691406,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",16.996572256088257,success,RAG introduced an error,Gemma 3:1B
+888,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.7796249389648438,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",14.631291151046753,success,RAG corrected an error,Gemma 3:1B
+891,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.946099042892456,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",13.573797464370728,success,Both incorrect,Gemma 3:1B
+894,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.7910096645355225,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",15.80782437324524,success,Both incorrect,Gemma 3:1B
+895,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",2.818476915359497,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.216535329818726,success,Both incorrect,Gemma 3:1B
+896,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.8762404918670654,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",13.659808158874512,success,RAG corrected an error,Gemma 3:1B
+898,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.861013650894165,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.084134101867676,success,Both incorrect,Gemma 3:1B
+899,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.8583734035491943,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",14.542410612106323,success,RAG corrected an error,Gemma 3:1B
+905,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",2.844625234603882,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.545105934143066,success,Both incorrect,Gemma 3:1B
+906,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",2.724240303039551,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",16.53378462791443,success,RAG corrected an error,Gemma 3:1B
+909,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.9078662395477295,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",15.788177490234375,success,RAG introduced an error,Gemma 3:1B
+911,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.777045726776123,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",17.096630096435547,success,Both incorrect,Gemma 3:1B
+916,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",2.8546197414398193,success,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",11.987486600875854,success,RAG corrected an error,Gemma 3:1B
+918,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.901937961578369,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",12.40671682357788,success,RAG introduced an error,Gemma 3:1B
+919,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.8660948276519775,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.34640622138977,success,Both incorrect,Gemma 3:1B
+923,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.166214942932129,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",12.607430219650269,success,Both incorrect,Gemma 3:1B
+924,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",2.8873469829559326,success,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",11.87151288986206,success,RAG introduced an error,Gemma 3:1B
+926,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.129300355911255,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",12.926793575286865,success,Both incorrect,Gemma 3:1B
+928,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.8173632621765137,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",16.179467916488647,success,Both incorrect,Gemma 3:1B
+929,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.9796321392059326,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",13.87148666381836,success,RAG corrected an error,Gemma 3:1B
+931,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.891871213912964,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",14.6906418800354,success,RAG introduced an error,Gemma 3:1B
+934,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.0131263732910156,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",15.463791847229004,success,Both incorrect,Gemma 3:1B
+939,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.9168930053710938,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",20.118760347366333,success,Both incorrect,Gemma 3:1B
+941,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.87032413482666,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",15.744257926940918,success,Both incorrect,Gemma 3:1B
+942,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",2.9103126525878906,success,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",21.87428593635559,success,Both incorrect,Gemma 3:1B
+945,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.8783743381500244,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.720866441726685,success,Both incorrect,Gemma 3:1B
+946,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.09909725189209,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.18481683731079,success,Both incorrect,Gemma 3:1B
+949,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",3.3976047039031982,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",13.832014560699463,success,RAG corrected an error,Gemma 3:1B
+952,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.866952419281006,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",12.50282096862793,success,Both incorrect,Gemma 3:1B
+955,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.8809561729431152,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",12.33984661102295,success,Both incorrect,Gemma 3:1B
+958,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.8187737464904785,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",14.698922872543335,success,Both incorrect,Gemma 3:1B
+959,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.89758563041687,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",16.760029792785645,success,Both incorrect,Gemma 3:1B
+960,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.8576996326446533,success,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",17.984644412994385,success,RAG introduced an error,Gemma 3:1B
+966,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",2.947859048843384,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.653977394104004,success,Both incorrect,Gemma 3:1B
+969,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.0498321056365967,success,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",20.129390239715576,success,Both incorrect,Gemma 3:1B
+972,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.8914449214935303,success,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",17.6039981842041,success,Both incorrect,Gemma 3:1B
+973,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.9482831954956055,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",15.056145906448364,success,Both incorrect,Gemma 3:1B
+974,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.928075075149536,success,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",28.372130393981934,success,RAG corrected an error,Gemma 3:1B
+977,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",3.047126054763794,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.816936731338501,success,RAG corrected an error,Gemma 3:1B
+978,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.8284924030303955,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.012151956558228,success,RAG introduced an error,Gemma 3:1B
+981,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",3.0612621307373047,success,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.29339599609375,success,RAG corrected an error,Gemma 3:1B
+983,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.8475778102874756,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",13.228666067123413,success,Both incorrect,Gemma 3:1B
+985,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",3.0028934478759766,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.259361267089844,success,Both incorrect,Gemma 3:1B
+986,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.125498056411743,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",12.308027267456055,success,RAG introduced an error,Gemma 3:1B
+988,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.1445186138153076,success,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",17.932191133499146,success,RAG corrected an error,Gemma 3:1B
+990,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",2.8161909580230713,success,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",12.258849620819092,success,Both incorrect,Gemma 3:1B
+994,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.99717378616333,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",16.776561975479126,success,RAG introduced an error,Gemma 3:1B
+996,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",2.923572540283203,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",17.17878222465515,success,RAG introduced an error,Gemma 3:1B
+997,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",2.845651626586914,success,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",13.223350048065186,success,Both incorrect,Gemma 3:1B
+998,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",3.1221048831939697,success,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",14.755348682403564,success,RAG introduced an error,Gemma 3:1B
+1,Llama 3.2:1B,llama3.2:1b,D,D,True,D,62.1814968585968,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",47.773921489715576,success,RAG introduced an error,Llama 3.2:1B
+3,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.410448789596558,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,9.949684619903564,success,RAG introduced an error,Llama 3.2:1B
+5,Llama 3.2:1B,llama3.2:1b,D,D,True,D,7.017101764678955,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,4.7702765464782715,success,RAG introduced an error,Llama 3.2:1B
+6,Llama 3.2:1B,llama3.2:1b,C,D,False,D,12.968701601028442,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,6.113324403762817,success,Both incorrect,Llama 3.2:1B
+7,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.133784055709839,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. sperm only,6.3862199783325195,success,Both incorrect,Llama 3.2:1B
+8,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.218885898590088,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,9.64597225189209,success,RAG introduced an error,Llama 3.2:1B
+10,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.324571132659912,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,3.8943159580230713,success,RAG introduced an error,Llama 3.2:1B
+11,Llama 3.2:1B,llama3.2:1b,C,B,False,B,4.416180849075317,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,4.633360862731934,success,Both incorrect,Llama 3.2:1B
+15,Llama 3.2:1B,llama3.2:1b,D,D,True,D,4.9696736335754395,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,5.219597101211548,success,RAG introduced an error,Llama 3.2:1B
+17,Llama 3.2:1B,llama3.2:1b,C,A,False,A. beaks,10.853805303573608,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. beaks,4.685728311538696,success,Both incorrect,Llama 3.2:1B
+18,Llama 3.2:1B,llama3.2:1b,C,D,False,D,7.819695711135864,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",5.217926502227783,success,Both incorrect,Llama 3.2:1B
+19,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. Micas and quartz.",5.7482008934021,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A.",9.580199480056763,success,Both incorrect,Llama 3.2:1B
+21,Llama 3.2:1B,llama3.2:1b,C,C,True,C,11.17656946182251,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,15.534468650817871,success,RAG introduced an error,Llama 3.2:1B
+23,Llama 3.2:1B,llama3.2:1b,C,D,False,D,24.066988945007324,success,Llama 3.2:1B,llama3.2:1b,C,C,True,C,6.581662654876709,success,RAG corrected an error,Llama 3.2:1B
+25,Llama 3.2:1B,llama3.2:1b,D,B,False,B,4.826175928115845,success,Llama 3.2:1B,llama3.2:1b,D,B,False,"Based on the retrieved scientific reference passage, the correct option is:
+
+B. in molecules
+
+This is because chemical energy is stored in the bonds between the atoms of compounds, and this energy is released when the bonds are broken, such as when wood burns.",7.210715293884277,success,Both incorrect,Llama 3.2:1B
+26,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.879272222518921,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,5.9778547286987305,success,RAG introduced an error,Llama 3.2:1B
+28,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8197619915008545,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. spores,6.7084150314331055,success,RAG introduced an error,Llama 3.2:1B
+31,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7623958587646484,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,9.279449462890625,success,RAG introduced an error,Llama 3.2:1B
+32,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.818755865097046,success,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct answer is:
+
+C. thermal energy",5.635156869888306,success,RAG corrected an error,Llama 3.2:1B
+36,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.809516429901123,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,18.795702934265137,success,RAG introduced an error,Llama 3.2:1B
+39,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.8562374114990234,success,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The products of photosynthesis are glucose and oxygen, and vice versa.",40.964829206466675,success,RAG corrected an error,Llama 3.2:1B
+40,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.791736602783203,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. dead organisms,22.172643423080444,success,RAG corrected an error,Llama 3.2:1B
+41,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.862457036972046,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. become red supergiants,24.062514543533325,success,RAG corrected an error,Llama 3.2:1B
+42,Llama 3.2:1B,llama3.2:1b,B,A,False,The correct option is A. ionic bonds.,3.426084280014038,success,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct option is:
+
+B. hydrogen bonds
+
+The passage states that ""The nitrogenous bases face the inside of the helix"" and that ""Guanine is always opposite cytosine, and adenine is always opposite thymine."" This suggests that the nitrogenous bases are held together by hydrogen bonds, which are a type of intermolecular force that arises between molecules with a hydrogen atom bonded to a highly electronegative atom (such as oxygen, nitrogen, or fluorine).",59.80750393867493,success,RAG corrected an error,Llama 3.2:1B
+43,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.0096449851989746,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,9.752730369567871,success,Both incorrect,Llama 3.2:1B
+45,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.827148199081421,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The overall voltage of the battery is therefore the sum of the voltages of the individual cells.",53.502928256988525,success,RAG introduced an error,Llama 3.2:1B
+46,Llama 3.2:1B,llama3.2:1b,B,A,False,A. tsunamis,3.255643844604492,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,10.459894180297852,success,Both incorrect,Llama 3.2:1B
+49,Llama 3.2:1B,llama3.2:1b,B,A,False,A. mutation,2.9848389625549316,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. mutation,20.80582880973816,success,Both incorrect,Llama 3.2:1B
+53,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.871309995651245,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,36.17175889015198,success,Both incorrect,Llama 3.2:1B
+57,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9104669094085693,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. nanoparticles.",43.79564881324768,success,RAG introduced an error,Llama 3.2:1B
+58,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.994569778442383,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,12.011320352554321,success,RAG corrected an error,Llama 3.2:1B
+60,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.8320436477661133,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,14.885156869888306,success,RAG corrected an error,Llama 3.2:1B
+63,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.953022003173828,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. vertebrate,25.554893255233765,success,RAG introduced an error,Llama 3.2:1B
+65,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8230037689208984,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. change,15.261274814605713,success,Both incorrect,Llama 3.2:1B
+67,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8834261894226074,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,11.687578678131104,success,RAG introduced an error,Llama 3.2:1B
+69,Llama 3.2:1B,llama3.2:1b,B,A,False,A. gravity,3.11818790435791,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",14.085371255874634,success,Both incorrect,Llama 3.2:1B
+74,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9256203174591064,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. birth cycles,23.177424430847168,success,Both incorrect,Llama 3.2:1B
+75,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8719229698181152,success,Llama 3.2:1B,llama3.2:1b,C,C,True,C,15.754259824752808,success,RAG corrected an error,Llama 3.2:1B
+76,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.91819429397583,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"Based on the passage, the correct option is:
+
+A. reptiles",38.064615964889526,success,Both incorrect,Llama 3.2:1B
+79,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9764466285705566,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,20.50856590270996,success,RAG introduced an error,Llama 3.2:1B
+80,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,3.0141115188598633,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,12.790546655654907,success,Both incorrect,Llama 3.2:1B
+82,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.912745237350464,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,14.33919095993042,success,RAG introduced an error,Llama 3.2:1B
+83,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7783455848693848,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",13.900111198425293,success,RAG introduced an error,Llama 3.2:1B
+85,Llama 3.2:1B,llama3.2:1b,D,D,True,D.,3.017397403717041,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The atomic number is the number of protons in an atom's nucleus, which is the same for all atoms of the same element. The mass number is the sum of the number of protons and neutrons in an atom's nucleus.",126.77173495292664,success,RAG introduced an error,Llama 3.2:1B
+88,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.89216685295105,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,17.622504949569702,success,RAG introduced an error,Llama 3.2:1B
+90,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9579131603240967,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,13.503451108932495,success,RAG introduced an error,Llama 3.2:1B
+91,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8395450115203857,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,9.688721179962158,success,Both incorrect,Llama 3.2:1B
+96,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9263956546783447,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is A. root and pollen.",35.76029324531555,success,RAG introduced an error,Llama 3.2:1B
+100,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9165291786193848,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is A. uteral and sperm.",36.70006847381592,success,RAG introduced an error,Llama 3.2:1B
+101,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.837548017501831,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. pons,32.85672354698181,success,Both incorrect,Llama 3.2:1B
+103,Llama 3.2:1B,llama3.2:1b,C,A,False,A. newborn,3.0227396488189697,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. newborn,13.660720586776733,success,Both incorrect,Llama 3.2:1B
+104,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8816468715667725,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",13.696192979812622,success,RAG introduced an error,Llama 3.2:1B
+105,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.833883047103882,success,Llama 3.2:1B,llama3.2:1b,C,D,False,"Based on the provided scientific reference passages, the correct option is:
+
+D. fundamental units
+
+The passages state that base units have independent scales and cannot be described by a combination of any other base units, which implies that they are fundamental units.",114.51616358757019,success,Both incorrect,Llama 3.2:1B
+112,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.901730537414551,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. umbilical,19.618361949920654,success,Both incorrect,Llama 3.2:1B
+117,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.2198715209960938,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. Will break up,18.61569046974182,success,Both incorrect,Llama 3.2:1B
+118,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.81695818901062,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,11.403281688690186,success,RAG introduced an error,Llama 3.2:1B
+122,Llama 3.2:1B,llama3.2:1b,B,A,False,A. yearly,3.039255142211914,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the passage, the correct option is:
+
+A. yearly",36.626495361328125,success,Both incorrect,Llama 3.2:1B
+123,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.927708148956299,success,Llama 3.2:1B,llama3.2:1b,D,B,False,B,10.856618881225586,success,RAG introduced an error,Llama 3.2:1B
+126,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9794375896453857,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,21.523752450942993,success,Both incorrect,Llama 3.2:1B
+127,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9417831897735596,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. fertilizer plants,16.883992433547974,success,RAG introduced an error,Llama 3.2:1B
+130,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.0804879665374756,success,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct answer is:
+
+B. ligaments",36.65297079086304,success,RAG corrected an error,Llama 3.2:1B
+131,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.913958787918091,success,Llama 3.2:1B,llama3.2:1b,C,C,True,C,10.249279022216797,success,RAG corrected an error,Llama 3.2:1B
+133,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.1698389053344727,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,13.112141847610474,success,RAG introduced an error,Llama 3.2:1B
+134,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.846719980239868,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,8.52632474899292,success,Both incorrect,Llama 3.2:1B
+138,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8948798179626465,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,10.818634271621704,success,Both incorrect,Llama 3.2:1B
+139,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9585039615631104,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A
+
+The correct answer is A. large intestine.",31.593522310256958,success,Both incorrect,Llama 3.2:1B
+142,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9721083641052246,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,11.147388458251953,success,RAG introduced an error,Llama 3.2:1B
+143,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8920249938964844,success,Llama 3.2:1B,llama3.2:1b,C,C,True,C,21.630731105804443,success,RAG corrected an error,Llama 3.2:1B
+144,Llama 3.2:1B,llama3.2:1b,D,B,False,B,3.0917115211486816,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,13.074774980545044,success,Both incorrect,Llama 3.2:1B
+146,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9980266094207764,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,10.702921628952026,success,RAG introduced an error,Llama 3.2:1B
+147,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.993997812271118,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,11.924962282180786,success,Both incorrect,Llama 3.2:1B
+148,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.907457113265991,success,Llama 3.2:1B,llama3.2:1b,A,D,False,D,10.706630945205688,success,Both incorrect,Llama 3.2:1B
+149,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.914121627807617,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is A. old biomes.",38.9126763343811,success,RAG introduced an error,Llama 3.2:1B
+151,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8168249130249023,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,14.242195129394531,success,RAG introduced an error,Llama 3.2:1B
+152,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7919750213623047,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, B",16.16413450241089,success,RAG introduced an error,Llama 3.2:1B
+153,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.85520601272583,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. covalent bonds,23.409486770629883,success,RAG introduced an error,Llama 3.2:1B
+154,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8563568592071533,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,13.477849245071411,success,Both incorrect,Llama 3.2:1B
+156,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.897562026977539,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. non-covalent bonds,25.575773239135742,success,RAG introduced an error,Llama 3.2:1B
+157,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8611104488372803,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. elephant,20.269550561904907,success,RAG introduced an error,Llama 3.2:1B
+160,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0535266399383545,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,13.578734636306763,success,RAG introduced an error,Llama 3.2:1B
+162,Llama 3.2:1B,llama3.2:1b,D,D,True,The correct answer is D.,3.5379600524902344,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct option is A. oceans, land, air.",42.93624210357666,success,RAG introduced an error,Llama 3.2:1B
+163,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.1957366466522217,success,Llama 3.2:1B,llama3.2:1b,C,B,False,"Based on the passage, the correct answer is:
+
+B. storing electrical energy
+
+The passage states that ""Alternating Current (AC) is the flow of electric charge that periodically reverses direction."" This implies that AC is better suited for storing electrical energy, as it can be used to store energy in a capacitor or other energy storage device.",164.91951155662537,success,Both incorrect,Llama 3.2:1B
+164,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.998110294342041,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,14.881172895431519,success,Both incorrect,Llama 3.2:1B
+166,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.035339117050171,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",13.539677858352661,success,RAG introduced an error,Llama 3.2:1B
+169,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.83445143699646,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. no intestines,20.16709804534912,success,Both incorrect,Llama 3.2:1B
+174,Llama 3.2:1B,llama3.2:1b,D,D,True,D.,3.1032493114471436,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,16.05478835105896,success,RAG introduced an error,Llama 3.2:1B
+175,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.979644536972046,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. bypass organs.",34.48335027694702,success,Both incorrect,Llama 3.2:1B
+176,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.1696856021881104,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,9.715082168579102,success,RAG introduced an error,Llama 3.2:1B
+178,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.98573899269104,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",16.050923109054565,success,RAG introduced an error,Llama 3.2:1B
+179,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8795535564422607,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",15.087620735168457,success,RAG introduced an error,Llama 3.2:1B
+180,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.0010225772857666,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. groundwater.",33.77556109428406,success,RAG introduced an error,Llama 3.2:1B
+181,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0392649173736572,success,Llama 3.2:1B,llama3.2:1b,D,B,False,B,11.984713554382324,success,RAG introduced an error,Llama 3.2:1B
+184,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.863739252090454,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,9.332057476043701,success,Both incorrect,Llama 3.2:1B
+186,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.976496696472168,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,22.123373985290527,success,RAG corrected an error,Llama 3.2:1B
+188,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.8049795627593994,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,14.266696691513062,success,Both incorrect,Llama 3.2:1B
+190,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9129278659820557,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A or D,14.778147220611572,success,RAG introduced an error,Llama 3.2:1B
+191,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.000511407852173,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. diffusion,19.38052487373352,success,RAG introduced an error,Llama 3.2:1B
+192,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8463449478149414,success,Llama 3.2:1B,llama3.2:1b,B,D,False,D,22.638251543045044,success,Both incorrect,Llama 3.2:1B
+196,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.998873710632324,success,Llama 3.2:1B,llama3.2:1b,C,,False,I can't help with that.,26.96859073638916,success,Both incorrect,Llama 3.2:1B
+197,Llama 3.2:1B,llama3.2:1b,C,A,False,A. crust,2.9517297744750977,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. crust,16.716651439666748,success,Both incorrect,Llama 3.2:1B
+201,Llama 3.2:1B,llama3.2:1b,C,B,False,B,3.4833199977874756,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,12.501497268676758,success,Both incorrect,Llama 3.2:1B
+202,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9741995334625244,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. enzyme.",47.39490842819214,success,RAG introduced an error,Llama 3.2:1B
+205,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.943233013153076,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,25.37312340736389,success,RAG introduced an error,Llama 3.2:1B
+206,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8321919441223145,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,12.125426530838013,success,RAG corrected an error,Llama 3.2:1B
+209,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.009220600128174,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the passage, the correct answer is:
+
+A. destruction of nuclei
+
+The passage states that radioactive decay ""involves the breakdown of unstable elements into stable elements.""",110.58248519897461,success,RAG introduced an error,Llama 3.2:1B
+211,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.848588705062866,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,14.756837606430054,success,RAG introduced an error,Llama 3.2:1B
+217,Llama 3.2:1B,llama3.2:1b,D,B,False,B,3.0037593841552734,success,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the passage, the correct answer is:
+
+D. surface water",53.315346479415894,success,RAG corrected an error,Llama 3.2:1B
+218,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8933918476104736,success,Llama 3.2:1B,llama3.2:1b,D,B,False,B,10.449462413787842,success,RAG introduced an error,Llama 3.2:1B
+220,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.768146276473999,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,16.26791000366211,success,Both incorrect,Llama 3.2:1B
+227,Llama 3.2:1B,llama3.2:1b,C,D,False,D. disperse,3.2077481746673584,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,13.111502885818481,success,Both incorrect,Llama 3.2:1B
+229,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.0052075386047363,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,15.270395040512085,success,RAG introduced an error,Llama 3.2:1B
+231,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.913548231124878,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. destructive fusion,21.196691751480103,success,Both incorrect,Llama 3.2:1B
+232,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8841938972473145,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. sensing lenses.",41.17902326583862,success,RAG introduced an error,Llama 3.2:1B
+236,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+Enzymes can catalyze up to several million reactions per minute.",4.237593412399292,success,Llama 3.2:1B,llama3.2:1b,D,D,True,D,19.47408676147461,success,RAG corrected an error,Llama 3.2:1B
+237,Llama 3.2:1B,llama3.2:1b,A,A,True,The correct option is A. neurons.,3.506741762161255,success,Llama 3.2:1B,llama3.2:1b,A,C,False,"Based on the passage, the correct answer is C. ions.",46.85322690010071,success,RAG introduced an error,Llama 3.2:1B
+238,Llama 3.2:1B,llama3.2:1b,B,C,False,The correct answer is C. two.,3.3835322856903076,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. five,20.725332498550415,success,Both incorrect,Llama 3.2:1B
+245,Llama 3.2:1B,llama3.2:1b,C,B,False,The correct option is B. shell.,3.4815895557403564,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,11.806508779525757,success,Both incorrect,Llama 3.2:1B
+249,Llama 3.2:1B,llama3.2:1b,B,A,False,A. both do,3.113882303237915,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the retrieved scientific reference passage, the correct answer is:
+
+A. both do
+
+Tracheids are a type of vascular tissue found in vascular plants, whereas nonvascular plants do not have vascular tissue.",123.8684892654419,success,Both incorrect,Llama 3.2:1B
+250,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.0831570625305176,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,13.361114740371704,success,Both incorrect,Llama 3.2:1B
+252,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.9933362007141113,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,14.096659183502197,success,Both incorrect,Llama 3.2:1B
+253,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.0186610221862793,success,Llama 3.2:1B,llama3.2:1b,C,,False,"Based on the passage, the majority of solution properties are dependent upon the acid state of the solute.",74.63533401489258,success,Both incorrect,Llama 3.2:1B
+254,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.850956439971924,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,15.1268310546875,success,RAG corrected an error,Llama 3.2:1B
+256,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.9188859462738037,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. mood swings,18.847161531448364,success,RAG corrected an error,Llama 3.2:1B
+258,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.856248378753662,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the passage, the correct option is:
+
+A. Osteoclast",60.70592212677002,success,Both incorrect,Llama 3.2:1B
+260,Llama 3.2:1B,llama3.2:1b,A,D,False,D,3.060419797897339,success,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. cellular respiration.",41.81473469734192,success,RAG corrected an error,Llama 3.2:1B
+261,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.983287811279297,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A.",30.525906085968018,success,RAG introduced an error,Llama 3.2:1B
+262,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9082040786743164,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. bees and blossoms,34.77385449409485,success,RAG introduced an error,Llama 3.2:1B
+267,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.964052200317383,success,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct option is:
+
+C. muscle",49.070271015167236,success,RAG corrected an error,Llama 3.2:1B
+268,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.051555871963501,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,15.530372858047485,success,RAG introduced an error,Llama 3.2:1B
+273,Llama 3.2:1B,llama3.2:1b,B,A,False,A. four meters,3.31595778465271,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. four meters,21.480182886123657,success,Both incorrect,Llama 3.2:1B
+278,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.176448106765747,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,16.377076864242554,success,Both incorrect,Llama 3.2:1B
+280,Llama 3.2:1B,llama3.2:1b,B,A,False,A. gas,3.007004499435425,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the passage, the correct answer is:
+
+A. gas",43.68190670013428,success,Both incorrect,Llama 3.2:1B
+281,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9226229190826416,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. identical twins,20.683117628097534,success,Both incorrect,Llama 3.2:1B
+284,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.9087305068969727,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,14.87093997001648,success,RAG corrected an error,Llama 3.2:1B
+285,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,3.002729654312134,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,16.6044340133667,success,Both incorrect,Llama 3.2:1B
+286,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.905555248260498,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. hematopoietic organisms,33.3528254032135,success,RAG introduced an error,Llama 3.2:1B
+289,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9396917819976807,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. scale,20.212292432785034,success,RAG introduced an error,Llama 3.2:1B
+290,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.870535373687744,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,14.53112506866455,success,RAG introduced an error,Llama 3.2:1B
+292,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.245208978652954,success,Llama 3.2:1B,llama3.2:1b,B,D,False,D,16.633444786071777,success,Both incorrect,Llama 3.2:1B
+294,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8611040115356445,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. trees,17.08859419822693,success,RAG introduced an error,Llama 3.2:1B
+295,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.962430000305176,success,Llama 3.2:1B,llama3.2:1b,D,B,False,B,14.58165693283081,success,Both incorrect,Llama 3.2:1B
+298,Llama 3.2:1B,llama3.2:1b,B,A,False,A. type,3.1126606464385986,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",15.637583017349243,success,Both incorrect,Llama 3.2:1B
+304,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9958159923553467,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,11.751122236251831,success,Both incorrect,Llama 3.2:1B
+305,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.2337231636047363,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. tissue,11.75861144065857,success,RAG introduced an error,Llama 3.2:1B
+306,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.893312692642212,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. tumor,15.322441339492798,success,RAG corrected an error,Llama 3.2:1B
+307,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.83471941947937,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,13.959676504135132,success,RAG introduced an error,Llama 3.2:1B
+308,Llama 3.2:1B,llama3.2:1b,A,D,False,D,3.29974627494812,success,Llama 3.2:1B,llama3.2:1b,A,B,False,B,10.246409893035889,success,Both incorrect,Llama 3.2:1B
+309,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.915682554244995,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,17.812944173812866,success,Both incorrect,Llama 3.2:1B
+311,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.873843193054199,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,4.212727308273315,success,Both incorrect,Llama 3.2:1B
+312,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.910586357116699,success,Llama 3.2:1B,llama3.2:1b,D,B,False,B,11.037187814712524,success,RAG introduced an error,Llama 3.2:1B
+313,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.8653523921966553,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,5.846646547317505,success,Both incorrect,Llama 3.2:1B
+314,Llama 3.2:1B,llama3.2:1b,C,A,False,A. 4 months,3.30454683303833,success,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct answer is:
+
+C. 4 weeks
+
+The passage states that the respiratory bronchioles have formed by week 19, and the development of the respiratory system continues to progress throughout the fetal period, with significant advancements occurring around week 4.",15.141262531280518,success,RAG corrected an error,Llama 3.2:1B
+316,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.016770362854004,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,5.3219499588012695,success,RAG introduced an error,Llama 3.2:1B
+317,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8578262329101562,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. skin cells,7.8322789669036865,success,RAG introduced an error,Llama 3.2:1B
+321,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.86210298538208,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. consume,5.879725456237793,success,RAG introduced an error,Llama 3.2:1B
+322,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.949547290802002,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,7.7834203243255615,success,RAG introduced an error,Llama 3.2:1B
+326,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9704318046569824,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,6.6240034103393555,success,RAG introduced an error,Llama 3.2:1B
+327,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.990447521209717,success,Llama 3.2:1B,llama3.2:1b,B,D,False,D,6.591766595840454,success,Both incorrect,Llama 3.2:1B
+333,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.014599561691284,success,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct answer is:
+
+C. lungs
+
+The passage states that blood from the lungs enters the left atrium of the heart, which pumps the blood to the left ventricle, and then to the body.",7.969987869262695,success,RAG corrected an error,Llama 3.2:1B
+336,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.853184223175049,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. screws.",6.140778303146362,success,RAG introduced an error,Llama 3.2:1B
+337,Llama 3.2:1B,llama3.2:1b,D,D,True,The correct answer is D. two.,3.349306344985962,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. ten,7.316484689712524,success,RAG introduced an error,Llama 3.2:1B
+341,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8272054195404053,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",4.419561862945557,success,RAG introduced an error,Llama 3.2:1B
+343,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.860386610031128,success,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C. endocrine diseases.,6.034300088882446,success,RAG corrected an error,Llama 3.2:1B
+344,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.897707223892212,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,5.03564715385437,success,RAG introduced an error,Llama 3.2:1B
+347,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.8097684383392334,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. backbone,4.628413677215576,success,RAG corrected an error,Llama 3.2:1B
+350,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.829885959625244,success,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the retrieved scientific reference passages, the correct option is:
+
+C. oceanic crust",5.017573118209839,success,RAG corrected an error,Llama 3.2:1B
+352,Llama 3.2:1B,llama3.2:1b,B,A,False,A. natural,2.9518215656280518,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,7.057023048400879,success,Both incorrect,Llama 3.2:1B
+353,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,3.0392045974731445,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,4.990822792053223,success,Both incorrect,Llama 3.2:1B
+354,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8733971118927,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. fusion.",13.43872594833374,success,RAG introduced an error,Llama 3.2:1B
+355,Llama 3.2:1B,llama3.2:1b,D,A,False,A. 75%,3.218897819519043,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"Based on the passage, the correct answer is:
+
+A. 75%",6.491966962814331,success,Both incorrect,Llama 3.2:1B
+358,Llama 3.2:1B,llama3.2:1b,D,D,True,D. shingles,2.9909939765930176,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,4.74095892906189,success,RAG introduced an error,Llama 3.2:1B
+360,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7810792922973633,success,Llama 3.2:1B,llama3.2:1b,C,C,True,"The correct option is:
+
+C. echo",8.224724292755127,success,RAG corrected an error,Llama 3.2:1B
+361,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.7833609580993652,success,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct answer is:
+
+C. a base
+
+The passage states that ""Acid-base reactions, like the one below, are also not redox reactions."" This implies that acid-base reactions involve the transfer of a proton (hydrogen ion), which is a characteristic of acid-base reactions.",9.73285436630249,success,RAG corrected an error,Llama 3.2:1B
+362,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.9350907802581787,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,6.612964630126953,success,RAG corrected an error,Llama 3.2:1B
+366,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.846071720123291,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. wind power,5.661836624145508,success,RAG introduced an error,Llama 3.2:1B
+368,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9009952545166016,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",5.7003185749053955,success,RAG introduced an error,Llama 3.2:1B
+370,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8620336055755615,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,13.727144002914429,success,Both incorrect,Llama 3.2:1B
+372,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.190720319747925,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. independent organization,14.604064226150513,success,Both incorrect,Llama 3.2:1B
+374,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.883852958679199,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A
+
+The correct answer is A. fistulas.",5.099653482437134,success,RAG introduced an error,Llama 3.2:1B
+375,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.853536367416382,success,Llama 3.2:1B,llama3.2:1b,C,C,True,C,7.165802001953125,success,RAG corrected an error,Llama 3.2:1B
+381,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.828101396560669,success,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct option is:
+
+B. radioactive elements",7.07727837562561,success,RAG corrected an error,Llama 3.2:1B
+382,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C. cytosol.,3.3865017890930176,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. chromosomes,6.7944395542144775,success,RAG introduced an error,Llama 3.2:1B
+383,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.789365768432617,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the retrieved scientific reference passages, the correct option is:
+
+A. teeth
+
+The passages mention that ""Sensory organs such as the eyes contain cells called sensory receptors that respond to particular sensory stimuli."" This implies that sensory receptors are located in the eyes, which are part of the sensory organs.",9.514058351516724,success,RAG introduced an error,Llama 3.2:1B
+387,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8605763912200928,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. pollination,11.1253981590271,success,RAG introduced an error,Llama 3.2:1B
+388,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.774678945541382,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",5.4798903465271,success,RAG introduced an error,Llama 3.2:1B
+389,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,2.9053995609283447,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. complete and simple.",11.522441148757935,success,Both incorrect,Llama 3.2:1B
+390,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.84352970123291,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. shallow - posterior axis,6.828922271728516,success,Both incorrect,Llama 3.2:1B
+391,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.807044744491577,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,7.606238126754761,success,RAG introduced an error,Llama 3.2:1B
+393,Llama 3.2:1B,llama3.2:1b,C,D,False,The correct answer is D. 1.,3.312135696411133,success,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct option is:
+
+C. 4",8.405805349349976,success,RAG corrected an error,Llama 3.2:1B
+395,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.767364740371704,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. cuticle,13.298089742660522,success,RAG corrected an error,Llama 3.2:1B
+396,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8055267333984375,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,9.363349676132202,success,Both incorrect,Llama 3.2:1B
+397,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.799561023712158,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A,",10.418577432632446,success,RAG introduced an error,Llama 3.2:1B
+402,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7502353191375732,success,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the retrieved scientific reference passages, the correct answer is:
+
+C. sublimation",5.053979873657227,success,RAG corrected an error,Llama 3.2:1B
+403,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.087282419204712,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. stomach,12.463688850402832,success,RAG introduced an error,Llama 3.2:1B
+404,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9039366245269775,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,6.45341420173645,success,RAG introduced an error,Llama 3.2:1B
+406,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8997509479522705,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. antiviral drugs,19.012003660202026,success,RAG introduced an error,Llama 3.2:1B
+408,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.787668228149414,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,11.900508642196655,success,Both incorrect,Llama 3.2:1B
+413,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.740853786468506,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. specialization,8.240161180496216,success,RAG corrected an error,Llama 3.2:1B
+414,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8179893493652344,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,15.40146255493164,success,RAG introduced an error,Llama 3.2:1B
+418,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.844587802886963,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the passage, the correct option is:
+
+A. catalysts
+
+Catalysts are substances that speed up chemical reactions without being consumed or altered in the process.",7.804540157318115,success,Both incorrect,Llama 3.2:1B
+420,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7407050132751465,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.365549325942993,success,RAG introduced an error,Llama 3.2:1B
+424,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.970813512802124,success,Llama 3.2:1B,llama3.2:1b,C,C,True,C,10.841917514801025,success,RAG corrected an error,Llama 3.2:1B
+425,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7597103118896484,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,11.635471105575562,success,RAG introduced an error,Llama 3.2:1B
+432,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,3.124347686767578,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,10.574046611785889,success,Both incorrect,Llama 3.2:1B
+434,Llama 3.2:1B,llama3.2:1b,D,D,True,D. they are lower,3.237670421600342,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, C",15.705524921417236,success,RAG introduced an error,Llama 3.2:1B
+436,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.81213641166687,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. animals,17.84099245071411,success,Both incorrect,Llama 3.2:1B
+437,Llama 3.2:1B,llama3.2:1b,C,A,False,A. rain,3.074650526046753,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,12.392324924468994,success,Both incorrect,Llama 3.2:1B
+438,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.965872287750244,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,10.003173351287842,success,RAG corrected an error,Llama 3.2:1B
+440,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.9607532024383545,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,12.295821905136108,success,Both incorrect,Llama 3.2:1B
+441,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9469215869903564,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,12.878782272338867,success,RAG introduced an error,Llama 3.2:1B
+442,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8155100345611572,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. variation,17.25241184234619,success,Both incorrect,Llama 3.2:1B
+444,Llama 3.2:1B,llama3.2:1b,C,A,False,A. eight,2.896789312362671,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. eight,12.859869003295898,success,Both incorrect,Llama 3.2:1B
+446,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8675200939178467,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,10.606144666671753,success,RAG introduced an error,Llama 3.2:1B
+451,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.034615993499756,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,19.081992626190186,success,RAG introduced an error,Llama 3.2:1B
+452,Llama 3.2:1B,llama3.2:1b,A,D,False,D,3.2835745811462402,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,10.489429473876953,success,RAG corrected an error,Llama 3.2:1B
+453,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8326256275177,success,Llama 3.2:1B,llama3.2:1b,C,C,True,C,10.741854906082153,success,RAG corrected an error,Llama 3.2:1B
+454,Llama 3.2:1B,llama3.2:1b,C,C,True,C. amino acid,3.064225912094116,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,19.49000906944275,success,RAG introduced an error,Llama 3.2:1B
+456,Llama 3.2:1B,llama3.2:1b,B,A,False,A. amino acids,3.03029203414917,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,13.589399099349976,success,RAG corrected an error,Llama 3.2:1B
+457,Llama 3.2:1B,llama3.2:1b,B,A,False,A. darwin,3.3567545413970947,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. darwin,19.517924547195435,success,Both incorrect,Llama 3.2:1B
+461,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8240392208099365,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,8.664370775222778,success,Both incorrect,Llama 3.2:1B
+462,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.082301378250122,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,10.556864023208618,success,Both incorrect,Llama 3.2:1B
+465,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.8139235973358154,success,Llama 3.2:1B,llama3.2:1b,A,D,False,D,9.903062582015991,success,Both incorrect,Llama 3.2:1B
+466,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.0313289165496826,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",16.145527362823486,success,RAG introduced an error,Llama 3.2:1B
+467,Llama 3.2:1B,llama3.2:1b,B,D,False,D. simple,3.045931100845337,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. inverted,20.868898391723633,success,Both incorrect,Llama 3.2:1B
+468,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.100008010864258,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,11.49613642692566,success,Both incorrect,Llama 3.2:1B
+469,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.837998151779175,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,13.982155799865723,success,RAG corrected an error,Llama 3.2:1B
+471,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9259486198425293,success,Llama 3.2:1B,llama3.2:1b,D,,False,I can't help with that.,22.79553461074829,success,RAG introduced an error,Llama 3.2:1B
+472,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,3.083178997039795,success,Llama 3.2:1B,llama3.2:1b,D,B,False,B,11.217857122421265,success,Both incorrect,Llama 3.2:1B
+473,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.907926559448242,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. ammonia cycle,24.339101552963257,success,RAG introduced an error,Llama 3.2:1B
+475,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,3.0752811431884766,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,13.52332067489624,success,Both incorrect,Llama 3.2:1B
+478,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9639034271240234,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,11.708223819732666,success,RAG introduced an error,Llama 3.2:1B
+481,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8891727924346924,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,14.01334810256958,success,RAG introduced an error,Llama 3.2:1B
+483,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,2.894845962524414,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,14.000888347625732,success,Both incorrect,Llama 3.2:1B
+485,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.956902027130127,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",15.395640850067139,success,Both incorrect,Llama 3.2:1B
+487,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.766782522201538,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, C",17.94302487373352,success,RAG introduced an error,Llama 3.2:1B
+489,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,2.934147357940674,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,14.590205669403076,success,Both incorrect,Llama 3.2:1B
+491,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.850242853164673,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,13.064053773880005,success,RAG introduced an error,Llama 3.2:1B
+492,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.819361686706543,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,12.331938982009888,success,RAG introduced an error,Llama 3.2:1B
+493,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8265085220336914,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",15.75462031364441,success,RAG introduced an error,Llama 3.2:1B
+494,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.8867669105529785,success,Llama 3.2:1B,llama3.2:1b,A,B,False,B,10.751923322677612,success,Both incorrect,Llama 3.2:1B
+495,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8728580474853516,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,13.371571779251099,success,RAG corrected an error,Llama 3.2:1B
+496,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.0304393768310547,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,15.094623327255249,success,Both incorrect,Llama 3.2:1B
+497,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,2.8543195724487305,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,20.16306757926941,success,RAG corrected an error,Llama 3.2:1B
+499,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.866877555847168,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",15.863073587417603,success,RAG introduced an error,Llama 3.2:1B
+500,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7949275970458984,success,Llama 3.2:1B,llama3.2:1b,C,C,True,C,16.934674501419067,success,RAG corrected an error,Llama 3.2:1B
+501,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9512455463409424,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,13.006511211395264,success,Both incorrect,Llama 3.2:1B
+502,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,3.16441011428833,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,12.558426141738892,success,Both incorrect,Llama 3.2:1B
+505,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8090925216674805,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,26.098374605178833,success,RAG introduced an error,Llama 3.2:1B
+506,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.955071449279785,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is A. protazoas.",41.7707314491272,success,RAG introduced an error,Llama 3.2:1B
+510,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.819565773010254,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,11.497871398925781,success,Both incorrect,Llama 3.2:1B
+511,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.973503589630127,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,14.754337787628174,success,RAG introduced an error,Llama 3.2:1B
+512,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8326950073242188,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,17.75255060195923,success,RAG introduced an error,Llama 3.2:1B
+513,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.752824306488037,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,11.243308067321777,success,Both incorrect,Llama 3.2:1B
+514,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8830502033233643,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. natural variety,21.82969832420349,success,RAG introduced an error,Llama 3.2:1B
+515,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9131855964660645,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,10.603024244308472,success,RAG introduced an error,Llama 3.2:1B
+517,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8376946449279785,success,Llama 3.2:1B,llama3.2:1b,B,D,False,D,13.029090404510498,success,Both incorrect,Llama 3.2:1B
+519,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.812832832336426,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A and B are incorrect.
+
+C is incorrect because magnetic compounds do not have strong intermolecular interactions.
+
+D is correct because ionic compounds are known for having high melting and boiling points.",111.87528538703918,success,RAG introduced an error,Llama 3.2:1B
+520,Llama 3.2:1B,llama3.2:1b,C,A,False,"A
+
+The correct answer is A. Prokaryotic and eukaryotic.",4.163098573684692,success,Llama 3.2:1B,llama3.2:1b,C,A,False,The correct option is A.,26.096991777420044,success,Both incorrect,Llama 3.2:1B
+521,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8803322315216064,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,11.09410548210144,success,RAG corrected an error,Llama 3.2:1B
+532,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.823758125305176,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,10.625430345535278,success,RAG introduced an error,Llama 3.2:1B
+533,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7653708457946777,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. drilling.",32.99315810203552,success,RAG introduced an error,Llama 3.2:1B
+536,Llama 3.2:1B,llama3.2:1b,B,A,False,A. stays the same,3.0670852661132812,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. stays the same,23.31508731842041,success,Both incorrect,Llama 3.2:1B
+539,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8913464546203613,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. reproduction,18.08482074737549,success,Both incorrect,Llama 3.2:1B
+541,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.779513359069824,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",14.97824478149414,success,RAG introduced an error,Llama 3.2:1B
+542,Llama 3.2:1B,llama3.2:1b,D,A,False,A. cool air mass,3.082139730453491,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. cool air mass,22.54293942451477,success,Both incorrect,Llama 3.2:1B
+545,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7936575412750244,success,Llama 3.2:1B,llama3.2:1b,C,C,True,C,12.228817462921143,success,RAG corrected an error,Llama 3.2:1B
+547,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,2.8728013038635254,success,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct answer is:
+
+B. commensalism",56.87213134765625,success,RAG corrected an error,Llama 3.2:1B
+551,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.6943750381469727,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,14.635077953338623,success,RAG introduced an error,Llama 3.2:1B
+555,Llama 3.2:1B,llama3.2:1b,C,A,False,"A
+
+The correct answer is A. two percent.",3.5844480991363525,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,18.58035635948181,success,Both incorrect,Llama 3.2:1B
+557,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.987924098968506,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,14.81541633605957,success,RAG introduced an error,Llama 3.2:1B
+559,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.708831548690796,success,Llama 3.2:1B,llama3.2:1b,A,A,True,"A,",12.882431507110596,success,RAG corrected an error,Llama 3.2:1B
+560,Llama 3.2:1B,llama3.2:1b,B,A,False,A. steadily,2.8712806701660156,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. steadily,17.77660298347473,success,Both incorrect,Llama 3.2:1B
+561,Llama 3.2:1B,llama3.2:1b,C,A,False,A. vents it,3.0637168884277344,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,10.785053730010986,success,Both incorrect,Llama 3.2:1B
+564,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.7467448711395264,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. corolla,49.5440890789032,success,RAG corrected an error,Llama 3.2:1B
+566,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.975518226623535,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,6.252929449081421,success,RAG introduced an error,Llama 3.2:1B
+567,Llama 3.2:1B,llama3.2:1b,B,A,False,The correct answer is A. 900.,3.3191041946411133,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.571943044662476,success,RAG corrected an error,Llama 3.2:1B
+572,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.6848316192626953,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,7.338319778442383,success,Both incorrect,Llama 3.2:1B
+574,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.949429512023926,success,Llama 3.2:1B,llama3.2:1b,B,D,False,D,6.691187143325806,success,Both incorrect,Llama 3.2:1B
+575,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.9539694786071777,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. Ten,6.507518291473389,success,Both incorrect,Llama 3.2:1B
+577,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.809391975402832,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,7.532873630523682,success,RAG introduced an error,Llama 3.2:1B
+581,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.8447718620300293,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,10.161494255065918,success,Both incorrect,Llama 3.2:1B
+583,Llama 3.2:1B,llama3.2:1b,C,A,False,A. Every 48 hours,3.1410982608795166,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,6.598831653594971,success,Both incorrect,Llama 3.2:1B
+585,Llama 3.2:1B,llama3.2:1b,C,A,False,A. reduce size and number of cells,3.480128288269043,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,7.662062406539917,success,Both incorrect,Llama 3.2:1B
+586,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.868269920349121,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",4.785374879837036,success,RAG introduced an error,Llama 3.2:1B
+589,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7723941802978516,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,4.471006870269775,success,Both incorrect,Llama 3.2:1B
+591,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8125076293945312,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,7.636962175369263,success,Both incorrect,Llama 3.2:1B
+592,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.897115707397461,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,14.368242979049683,success,RAG introduced an error,Llama 3.2:1B
+593,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8878400325775146,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. nociceptors,8.415357112884521,success,Both incorrect,Llama 3.2:1B
+594,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.7909152507781982,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. science,7.06635308265686,success,RAG corrected an error,Llama 3.2:1B
+595,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,3.024542808532715,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,5.1060874462127686,success,Both incorrect,Llama 3.2:1B
+596,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.867696762084961,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,11.252070903778076,success,RAG introduced an error,Llama 3.2:1B
+598,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.850057363510132,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is B. cardiovascular.",8.670334100723267,success,RAG introduced an error,Llama 3.2:1B
+599,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8529934883117676,success,Llama 3.2:1B,llama3.2:1b,D,B,False,B,4.5312111377716064,success,RAG introduced an error,Llama 3.2:1B
+600,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8129398822784424,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,6.425387382507324,success,RAG introduced an error,Llama 3.2:1B
+603,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.732776165008545,success,Llama 3.2:1B,llama3.2:1b,A,D,False,D,8.729617834091187,success,Both incorrect,Llama 3.2:1B
+604,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8479409217834473,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. eukaryotes.",7.584252834320068,success,Both incorrect,Llama 3.2:1B
+606,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.777500629425049,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. embryo,14.3738534450531,success,RAG introduced an error,Llama 3.2:1B
+607,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.7876064777374268,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. medications,19.807593822479248,success,RAG corrected an error,Llama 3.2:1B
+608,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7467737197875977,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. eggs,9.024678468704224,success,Both incorrect,Llama 3.2:1B
+610,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.854264974594116,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is A. chloroplasts.",6.96591329574585,success,RAG introduced an error,Llama 3.2:1B
+613,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.6956329345703125,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. favorable trait,8.040063381195068,success,RAG corrected an error,Llama 3.2:1B
+614,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.7071869373321533,success,Llama 3.2:1B,llama3.2:1b,D,D,True,D,4.450602293014526,success,RAG corrected an error,Llama 3.2:1B
+615,Llama 3.2:1B,llama3.2:1b,B,A,False,A. frames,2.899380922317505,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,5.197054386138916,success,RAG corrected an error,Llama 3.2:1B
+619,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7685303688049316,success,Llama 3.2:1B,llama3.2:1b,D,B,False,B,5.6640944480896,success,RAG introduced an error,Llama 3.2:1B
+620,Llama 3.2:1B,llama3.2:1b,A,C,False,C,2.75791597366333,success,Llama 3.2:1B,llama3.2:1b,A,C,False,"Based on the passage, the correct option is:
+
+C. equilibrium arrows",6.255748987197876,success,Both incorrect,Llama 3.2:1B
+621,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.1295506954193115,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",5.551775217056274,success,RAG introduced an error,Llama 3.2:1B
+623,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8940064907073975,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,5.5787200927734375,success,RAG introduced an error,Llama 3.2:1B
+626,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7457449436187744,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. muscle,7.6834728717803955,success,RAG introduced an error,Llama 3.2:1B
+627,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.7138638496398926,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",7.379473686218262,success,Both incorrect,Llama 3.2:1B
+628,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.7507734298706055,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,4.889080762863159,success,RAG corrected an error,Llama 3.2:1B
+629,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.770524501800537,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, C",7.808872699737549,success,Both incorrect,Llama 3.2:1B
+630,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.7119534015655518,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. retina,6.641154050827026,success,RAG corrected an error,Llama 3.2:1B
+631,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.835904598236084,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,6.349350690841675,success,RAG introduced an error,Llama 3.2:1B
+633,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.726935386657715,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"Based on the passage, the correct option is:
+
+A. the nerves",5.729950666427612,success,Both incorrect,Llama 3.2:1B
+635,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9164466857910156,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,10.419684171676636,success,RAG introduced an error,Llama 3.2:1B
+637,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.777280569076538,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. minerals,7.695322036743164,success,RAG introduced an error,Llama 3.2:1B
+639,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.844214677810669,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. lead flood battery.",12.052295207977295,success,Both incorrect,Llama 3.2:1B
+641,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.9482243061065674,success,Llama 3.2:1B,llama3.2:1b,C,B,False,"Based on the passage, the correct answer is:
+
+B. saturated and unsaturated
+
+The passage states that ""unsaturated fatty acids are found in oils"" and that ""oils are liquid lipids that plants use to store energy.""",8.249835968017578,success,Both incorrect,Llama 3.2:1B
+643,Llama 3.2:1B,llama3.2:1b,A,C,False,The correct answer is C.,3.151704788208008,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,6.2343714237213135,success,RAG corrected an error,Llama 3.2:1B
+644,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8610029220581055,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,9.260169744491577,success,Both incorrect,Llama 3.2:1B
+646,Llama 3.2:1B,llama3.2:1b,C,A,False,A. chlorophyll,3.0954296588897705,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",4.736050128936768,success,Both incorrect,Llama 3.2:1B
+648,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.919551134109497,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. cold,13.53606629371643,success,RAG introduced an error,Llama 3.2:1B
+650,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7766764163970947,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,7.6232380867004395,success,Both incorrect,Llama 3.2:1B
+651,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7567031383514404,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",9.344749450683594,success,RAG introduced an error,Llama 3.2:1B
+652,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7983648777008057,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,10.117885112762451,success,Both incorrect,Llama 3.2:1B
+653,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7675423622131348,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",5.890739440917969,success,RAG introduced an error,Llama 3.2:1B
+655,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8099617958068848,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,4.986293077468872,success,Both incorrect,Llama 3.2:1B
+658,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7986083030700684,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.564531087875366,success,RAG introduced an error,Llama 3.2:1B
+659,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.0183234214782715,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,6.801233768463135,success,Both incorrect,Llama 3.2:1B
+662,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8375020027160645,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. erosion,6.236551761627197,success,RAG introduced an error,Llama 3.2:1B
+664,Llama 3.2:1B,llama3.2:1b,C,C,True,C. auxin,3.108520984649658,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. hyptoxin,6.926353454589844,success,RAG introduced an error,Llama 3.2:1B
+666,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.842606544494629,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, B",6.777583360671997,success,Both incorrect,Llama 3.2:1B
+668,Llama 3.2:1B,llama3.2:1b,C,D,False,D. added,2.8349111080169678,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. stored,10.345180034637451,success,Both incorrect,Llama 3.2:1B
+674,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7658462524414062,success,Llama 3.2:1B,llama3.2:1b,D,B,False,B,6.1655433177948,success,RAG introduced an error,Llama 3.2:1B
+675,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.747248888015747,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,7.635308504104614,success,RAG introduced an error,Llama 3.2:1B
+676,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.7622146606445312,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,4.919865846633911,success,Both incorrect,Llama 3.2:1B
+677,Llama 3.2:1B,llama3.2:1b,B,A,False,A. earth,2.972266674041748,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",6.845745801925659,success,Both incorrect,Llama 3.2:1B
+680,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.7926700115203857,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. water,6.151265859603882,success,RAG corrected an error,Llama 3.2:1B
+682,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.763577699661255,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,11.305401802062988,success,Both incorrect,Llama 3.2:1B
+683,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.783179998397827,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,4.785877227783203,success,RAG introduced an error,Llama 3.2:1B
+684,Llama 3.2:1B,llama3.2:1b,D,A,False,A. at one-two locations,3.1354410648345947,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A correct answer is:
+
+D. at different locations",5.681954860687256,success,Both incorrect,Llama 3.2:1B
+688,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.85278582572937,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. birth,9.819581031799316,success,RAG introduced an error,Llama 3.2:1B
+689,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,3.3994140625,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,4.692639589309692,success,Both incorrect,Llama 3.2:1B
+691,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.3097777366638184,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",5.676420450210571,success,RAG introduced an error,Llama 3.2:1B
+693,Llama 3.2:1B,llama3.2:1b,A,D,False,D. mirrors,3.035097360610962,success,Llama 3.2:1B,llama3.2:1b,A,A,True,The correct option is A. rays.,6.185644626617432,success,RAG corrected an error,Llama 3.2:1B
+694,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8354201316833496,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.060307264328003,success,Both incorrect,Llama 3.2:1B
+696,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.855863571166992,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,5.028563976287842,success,RAG introduced an error,Llama 3.2:1B
+697,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.2312192916870117,success,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C. oxygen.,5.26444673538208,success,RAG corrected an error,Llama 3.2:1B
+699,Llama 3.2:1B,llama3.2:1b,D,B,False,The correct answer is B. current.,3.846644401550293,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. wattage,5.481085538864136,success,Both incorrect,Llama 3.2:1B
+705,Llama 3.2:1B,llama3.2:1b,B,A,False,The correct option is A. Seven.,3.440830945968628,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,5.7245118618011475,success,RAG corrected an error,Llama 3.2:1B
+708,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.900751829147339,success,Llama 3.2:1B,llama3.2:1b,A,C,False,C,6.060281753540039,success,Both incorrect,Llama 3.2:1B
+709,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8579039573669434,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the passage, the correct answer is:
+
+A. at high temperatures
+
+The passage states that ""Gases are less dense that either solids or liquids,"" which implies that gases are less dense than solids and liquids. This suggests that gases and liquids become solids at high temperatures, where the density difference between the two states is more pronounced.",8.844434022903442,success,RAG introduced an error,Llama 3.2:1B
+711,Llama 3.2:1B,llama3.2:1b,D,A,False,A. bacteria,3.256539821624756,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,6.106478691101074,success,Both incorrect,Llama 3.2:1B
+716,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9720780849456787,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,8.265132188796997,success,RAG introduced an error,Llama 3.2:1B
+717,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.91377854347229,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. endoskeleton,6.251276969909668,success,Both incorrect,Llama 3.2:1B
+720,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8833577632904053,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.221943378448486,success,RAG corrected an error,Llama 3.2:1B
+723,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.8664112091064453,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,9.688605308532715,success,Both incorrect,Llama 3.2:1B
+725,Llama 3.2:1B,llama3.2:1b,C,A,False,A. coefficients,2.967977285385132,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",5.4170918464660645,success,Both incorrect,Llama 3.2:1B
+729,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C.,3.339890480041504,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,7.299273252487183,success,RAG introduced an error,Llama 3.2:1B
+730,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.9074931144714355,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",4.945617198944092,success,Both incorrect,Llama 3.2:1B
+731,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.9240822792053223,success,Llama 3.2:1B,llama3.2:1b,D,B,False,B,11.810702085494995,success,Both incorrect,Llama 3.2:1B
+733,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7569479942321777,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,4.710421800613403,success,RAG introduced an error,Llama 3.2:1B
+734,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.838693857192993,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,8.581103801727295,success,Both incorrect,Llama 3.2:1B
+738,Llama 3.2:1B,llama3.2:1b,B,A,False,A. electricity,2.9477248191833496,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. electricity,4.6536829471588135,success,Both incorrect,Llama 3.2:1B
+740,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9189352989196777,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,5.256824016571045,success,RAG introduced an error,Llama 3.2:1B
+741,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,3.098980188369751,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,5.192007303237915,success,Both incorrect,Llama 3.2:1B
+743,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.859328508377075,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. bone,5.1247947216033936,success,Both incorrect,Llama 3.2:1B
+745,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.888338565826416,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.911033868789673,success,RAG introduced an error,Llama 3.2:1B
+752,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.824923276901245,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,4.550823450088501,success,Both incorrect,Llama 3.2:1B
+753,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8198091983795166,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",4.858662843704224,success,Both incorrect,Llama 3.2:1B
+754,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.8682663440704346,success,Llama 3.2:1B,llama3.2:1b,A,A,True,"Based on the passage, the correct option is:
+
+A. the walls",6.4258623123168945,success,RAG corrected an error,Llama 3.2:1B
+756,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C. pH.,3.366377353668213,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",4.864069938659668,success,RAG introduced an error,Llama 3.2:1B
+759,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.811387300491333,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",5.773046493530273,success,RAG introduced an error,Llama 3.2:1B
+762,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8005294799804688,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. in folds,4.242357969284058,success,RAG introduced an error,Llama 3.2:1B
+764,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8394205570220947,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",4.809752702713013,success,RAG introduced an error,Llama 3.2:1B
+765,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.8305485248565674,success,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct option is:
+
+C. mediterranean",5.862996816635132,success,RAG corrected an error,Llama 3.2:1B
+766,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.9365110397338867,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.111569404602051,success,RAG corrected an error,Llama 3.2:1B
+767,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.9087915420532227,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. anaerobic,6.5328216552734375,success,RAG corrected an error,Llama 3.2:1B
+769,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.936105966567993,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,6.803373336791992,success,Both incorrect,Llama 3.2:1B
+772,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7753560543060303,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,6.671401739120483,success,RAG introduced an error,Llama 3.2:1B
+773,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8903567790985107,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. carbon,4.727250814437866,success,Both incorrect,Llama 3.2:1B
+774,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.8442070484161377,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,4.247247934341431,success,Both incorrect,Llama 3.2:1B
+775,Llama 3.2:1B,llama3.2:1b,B,A,False,A. no treatment needed,3.3773374557495117,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. no treatment needed,10.350288152694702,success,Both incorrect,Llama 3.2:1B
+776,Llama 3.2:1B,llama3.2:1b,A,A,True,A. as decomposers,3.1765482425689697,success,Llama 3.2:1B,llama3.2:1b,A,B,False,B,3.5958352088928223,success,RAG introduced an error,Llama 3.2:1B
+778,Llama 3.2:1B,llama3.2:1b,C,C,True,C. meninges,3.1222331523895264,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,7.448185920715332,success,RAG introduced an error,Llama 3.2:1B
+780,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.8254494667053223,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. clots,6.0770299434661865,success,RAG corrected an error,Llama 3.2:1B
+781,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.813401937484741,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",4.143143892288208,success,RAG introduced an error,Llama 3.2:1B
+787,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.854280471801758,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.918269395828247,success,Both incorrect,Llama 3.2:1B
+789,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8056857585906982,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. air,7.1293792724609375,success,RAG introduced an error,Llama 3.2:1B
+792,Llama 3.2:1B,llama3.2:1b,B,A,False,A. stable,3.078859567642212,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. stable,7.439005374908447,success,Both incorrect,Llama 3.2:1B
+793,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9789397716522217,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,4.540764570236206,success,RAG introduced an error,Llama 3.2:1B
+794,Llama 3.2:1B,llama3.2:1b,B,B,True,The correct answer is B. two.,3.3780789375305176,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. four,11.17378044128418,success,RAG introduced an error,Llama 3.2:1B
+795,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7918479442596436,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",5.86112904548645,success,RAG introduced an error,Llama 3.2:1B
+797,Llama 3.2:1B,llama3.2:1b,A,D,False,D,3.0788300037384033,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. birds,4.834898233413696,success,RAG corrected an error,Llama 3.2:1B
+798,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9395413398742676,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,4.347850322723389,success,RAG introduced an error,Llama 3.2:1B
+799,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.9676201343536377,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. hydrocarbons,5.140126705169678,success,RAG corrected an error,Llama 3.2:1B
+800,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.916886568069458,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,6.2181572914123535,success,RAG introduced an error,Llama 3.2:1B
+803,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.97111177444458,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,6.48129940032959,success,RAG introduced an error,Llama 3.2:1B
+804,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0091514587402344,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,6.114833354949951,success,RAG introduced an error,Llama 3.2:1B
+805,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8718454837799072,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, B",5.040807723999023,success,RAG introduced an error,Llama 3.2:1B
+808,Llama 3.2:1B,llama3.2:1b,D,A,False,The correct option is A. prime.,3.5375118255615234,success,Llama 3.2:1B,llama3.2:1b,D,D,True,The correct option is D.,5.514138460159302,success,RAG corrected an error,Llama 3.2:1B
+809,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.0404045581817627,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,5.76803994178772,success,RAG corrected an error,Llama 3.2:1B
+811,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.835639238357544,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,4.517254829406738,success,RAG introduced an error,Llama 3.2:1B
+812,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.949202537536621,success,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, D",4.938865423202515,success,RAG corrected an error,Llama 3.2:1B
+815,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9101686477661133,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,5.828216314315796,success,RAG introduced an error,Llama 3.2:1B
+817,Llama 3.2:1B,llama3.2:1b,D,D,True,D. condense,3.075575590133667,success,Llama 3.2:1B,llama3.2:1b,D,B,False,The correct answer is B. evaporate.,7.165812253952026,success,RAG introduced an error,Llama 3.2:1B
+818,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.0318703651428223,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. diaphragm,5.910974502563477,success,Both incorrect,Llama 3.2:1B
+819,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.954423666000366,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,6.1493752002716064,success,Both incorrect,Llama 3.2:1B
+822,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.9066789150238037,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. a stream,10.000360250473022,success,RAG corrected an error,Llama 3.2:1B
+827,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,3.495816707611084,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,7.732057094573975,success,Both incorrect,Llama 3.2:1B
+831,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.9667139053344727,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,11.416022062301636,success,Both incorrect,Llama 3.2:1B
+832,Llama 3.2:1B,llama3.2:1b,A,D,False,D. resist weight,3.5125043392181396,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. bear weight,19.488577365875244,success,RAG corrected an error,Llama 3.2:1B
+833,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.9717230796813965,success,Llama 3.2:1B,llama3.2:1b,A,B,False,B,6.216092824935913,success,Both incorrect,Llama 3.2:1B
+835,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9598515033721924,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,5.041630983352661,success,RAG introduced an error,Llama 3.2:1B
+836,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.0119876861572266,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,4.797956943511963,success,RAG corrected an error,Llama 3.2:1B
+838,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.115671396255493,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",6.622887372970581,success,RAG introduced an error,Llama 3.2:1B
+839,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0085768699645996,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is A. sporozoans.",6.713199615478516,success,RAG introduced an error,Llama 3.2:1B
+844,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.1368892192840576,success,Llama 3.2:1B,llama3.2:1b,B,A,False,The correct option is A.,5.798793077468872,success,RAG introduced an error,Llama 3.2:1B
+845,Llama 3.2:1B,llama3.2:1b,A,D,False,D,3.033172845840454,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. absorption,4.281652450561523,success,RAG corrected an error,Llama 3.2:1B
+847,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,3.031947135925293,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,5.726716041564941,success,Both incorrect,Llama 3.2:1B
+848,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.1737759113311768,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.683528661727905,success,RAG corrected an error,Llama 3.2:1B
+849,Llama 3.2:1B,llama3.2:1b,D,D,True,The correct option is D.,3.573688268661499,success,Llama 3.2:1B,llama3.2:1b,D,B,False,B,12.075059175491333,success,RAG introduced an error,Llama 3.2:1B
+853,Llama 3.2:1B,llama3.2:1b,A,D,False,D. learned,3.1962881088256836,success,Llama 3.2:1B,llama3.2:1b,A,D,False,D. learned,5.710564136505127,success,Both incorrect,Llama 3.2:1B
+856,Llama 3.2:1B,llama3.2:1b,D,D,True,D.,3.133704423904419,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is D. cardiac output.",7.962761640548706,success,RAG introduced an error,Llama 3.2:1B
+857,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.0782558917999268,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A
+
+The correct answer is A. pteradactyls.",12.371971845626831,success,Both incorrect,Llama 3.2:1B
+858,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.1537082195281982,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",9.233517408370972,success,RAG introduced an error,Llama 3.2:1B
+859,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.962794065475464,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",9.529755115509033,success,Both incorrect,Llama 3.2:1B
+864,Llama 3.2:1B,llama3.2:1b,A,D,False,D. neutral,3.115539312362671,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. base,6.240716934204102,success,RAG corrected an error,Llama 3.2:1B
+865,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,3.0432791709899902,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A,",11.013932943344116,success,Both incorrect,Llama 3.2:1B
+866,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9542977809906006,success,Llama 3.2:1B,llama3.2:1b,C,,False,I can't help with that.,7.136755704879761,success,Both incorrect,Llama 3.2:1B
+869,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,3.0297937393188477,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,11.10650634765625,success,Both incorrect,Llama 3.2:1B
+870,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.988420248031616,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. sensory,8.260207414627075,success,RAG corrected an error,Llama 3.2:1B
+871,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.1873321533203125,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,6.573451042175293,success,RAG introduced an error,Llama 3.2:1B
+872,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9518680572509766,success,Llama 3.2:1B,llama3.2:1b,D,B,False,B,13.658043146133423,success,RAG introduced an error,Llama 3.2:1B
+873,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.878103256225586,success,Llama 3.2:1B,llama3.2:1b,D,D,True,D,9.615108013153076,success,RAG corrected an error,Llama 3.2:1B
+882,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.843048334121704,success,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",12.389942169189453,success,RAG introduced an error,Llama 3.2:1B
+884,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.883787155151367,success,Llama 3.2:1B,llama3.2:1b,D,B,False,B,11.994568824768066,success,RAG introduced an error,Llama 3.2:1B
+886,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.182281494140625,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,9.512000560760498,success,RAG introduced an error,Llama 3.2:1B
+887,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.144580125808716,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. vegetative,16.245532512664795,success,RAG introduced an error,Llama 3.2:1B
+891,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0072274208068848,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. organ,13.097502946853638,success,RAG introduced an error,Llama 3.2:1B
+893,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,3.3413665294647217,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,21.4841570854187,success,Both incorrect,Llama 3.2:1B
+894,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8534095287323,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,11.957014083862305,success,RAG introduced an error,Llama 3.2:1B
+895,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.0289785861968994,success,Llama 3.2:1B,llama3.2:1b,B,C,False,The correct answer is C. changes volume.,26.872045516967773,success,RAG introduced an error,Llama 3.2:1B
+898,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.943049192428589,success,Llama 3.2:1B,llama3.2:1b,D,B,False,"Based on the passage, the correct option is:
+
+B. electricity",33.8952579498291,success,Both incorrect,Llama 3.2:1B
+899,Llama 3.2:1B,llama3.2:1b,B,A,False,A. symbiosis,3.3310728073120117,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. symbiosis,16.567527055740356,success,Both incorrect,Llama 3.2:1B
+901,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.958493947982788,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,13.52613377571106,success,Both incorrect,Llama 3.2:1B
+903,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.993281126022339,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,10.777398109436035,success,RAG introduced an error,Llama 3.2:1B
+905,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.95996356010437,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,11.571777820587158,success,Both incorrect,Llama 3.2:1B
+909,Llama 3.2:1B,llama3.2:1b,C,A,False,A. energy,3.3309686183929443,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. energy,13.300265312194824,success,Both incorrect,Llama 3.2:1B
+916,Llama 3.2:1B,llama3.2:1b,C,A,False,A. water,2.9597675800323486,success,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct option is:
+
+C. energy",34.64762353897095,success,RAG corrected an error,Llama 3.2:1B
+919,Llama 3.2:1B,llama3.2:1b,B,A,False,A. six,3.1696038246154785,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,11.147017240524292,success,Both incorrect,Llama 3.2:1B
+921,Llama 3.2:1B,llama3.2:1b,A,D,False,D,3.4483373165130615,success,Llama 3.2:1B,llama3.2:1b,A,A,True,"A,",11.896605968475342,success,RAG corrected an error,Llama 3.2:1B
+926,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.077535390853882,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, B",7.017007350921631,success,RAG introduced an error,Llama 3.2:1B
+928,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8688483238220215,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. dieting,10.265279293060303,success,Both incorrect,Llama 3.2:1B
+929,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.9533612728118896,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,5.976608991622925,success,RAG corrected an error,Llama 3.2:1B
+930,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.958427667617798,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. residual fission,6.4103686809539795,success,RAG introduced an error,Llama 3.2:1B
+931,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.039039373397827,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",6.377147436141968,success,RAG introduced an error,Llama 3.2:1B
+932,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.1537206172943115,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,5.121545076370239,success,RAG introduced an error,Llama 3.2:1B
+934,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.0484049320220947,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,6.429556131362915,success,Both incorrect,Llama 3.2:1B
+937,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9027087688446045,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.13156533241272,success,RAG introduced an error,Llama 3.2:1B
+938,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.8816986083984375,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. circle,7.798232555389404,success,Both incorrect,Llama 3.2:1B
+939,Llama 3.2:1B,llama3.2:1b,B,A,False,A. psychology,3.053040027618408,success,Llama 3.2:1B,llama3.2:1b,B,B,True,B,10.58735203742981,success,RAG corrected an error,Llama 3.2:1B
+940,Llama 3.2:1B,llama3.2:1b,C,A,False,A. earth,3.089754343032837,success,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct option is:
+
+C. sun",5.5111000537872314,success,RAG corrected an error,Llama 3.2:1B
+941,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.901256561279297,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,8.214569568634033,success,RAG introduced an error,Llama 3.2:1B
+942,Llama 3.2:1B,llama3.2:1b,A,D,False,D,3.3379909992218018,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. progesterone,16.705843925476074,success,RAG corrected an error,Llama 3.2:1B
+943,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9489288330078125,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",5.881250858306885,success,RAG introduced an error,Llama 3.2:1B
+945,Llama 3.2:1B,llama3.2:1b,D,B,False,B,3.6609013080596924,success,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.502222061157227,success,RAG corrected an error,Llama 3.2:1B
+947,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.4008758068084717,success,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. protozoa.",5.8387672901153564,success,RAG introduced an error,Llama 3.2:1B
+952,Llama 3.2:1B,llama3.2:1b,D,B,False,The correct answer is B. 3.,3.5816729068756104,success,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the passage, the correct answer is:
+
+D. 4
+
+The passage states that the heart has ""four-chambered"" and mentions the left and right ventricles, which are two of the four chambers.",8.221851825714111,success,RAG corrected an error,Llama 3.2:1B
+954,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9486165046691895,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. atomic formula,7.077879190444946,success,RAG introduced an error,Llama 3.2:1B
+955,Llama 3.2:1B,llama3.2:1b,B,A,False,A. cells,3.355419397354126,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. cells,5.633479356765747,success,Both incorrect,Llama 3.2:1B
+959,Llama 3.2:1B,llama3.2:1b,B,A,False,A. eating plants or sediments,3.581031322479248,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A. eating plants or sediments,9.54466724395752,success,Both incorrect,Llama 3.2:1B
+960,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.996349811553955,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A. aqueous,8.783155679702759,success,RAG introduced an error,Llama 3.2:1B
+961,Llama 3.2:1B,llama3.2:1b,C,B,False,B,3.2041678428649902,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.249139070510864,success,Both incorrect,Llama 3.2:1B
+963,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.948307514190674,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,7.375704526901245,success,Both incorrect,Llama 3.2:1B
+965,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.031043291091919,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.3820202350616455,success,RAG introduced an error,Llama 3.2:1B
+968,Llama 3.2:1B,llama3.2:1b,C,A,False,A. evolution,3.2254583835601807,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. evolution,4.700734853744507,success,Both incorrect,Llama 3.2:1B
+971,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.7976841926574707,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,4.859905958175659,success,Both incorrect,Llama 3.2:1B
+972,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.970214366912842,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,10.237070560455322,success,Both incorrect,Llama 3.2:1B
+973,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9516918659210205,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is A. lakes.",6.475003957748413,success,RAG introduced an error,Llama 3.2:1B
+974,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9988722801208496,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,18.75008511543274,success,RAG introduced an error,Llama 3.2:1B
+977,Llama 3.2:1B,llama3.2:1b,A,B,False,B,3.5707590579986572,success,Llama 3.2:1B,llama3.2:1b,A,A,True,A. surface,5.4931321144104,success,RAG corrected an error,Llama 3.2:1B
+980,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.1004085540771484,success,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct option is:
+
+B. endocrine and nervous",9.482707262039185,success,RAG corrected an error,Llama 3.2:1B
+983,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8769874572753906,success,Llama 3.2:1B,llama3.2:1b,D,A,False,"Based on the passage, a solution with a pH lower than 7 is called an acid.",5.957718849182129,success,RAG introduced an error,Llama 3.2:1B
+984,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9502012729644775,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,5.854483127593994,success,Both incorrect,Llama 3.2:1B
+986,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.5122852325439453,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,6.22672963142395,success,RAG introduced an error,Llama 3.2:1B
+988,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.8314223289489746,success,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,10.819782257080078,success,Both incorrect,Llama 3.2:1B
+994,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9068987369537354,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,7.495705842971802,success,Both incorrect,Llama 3.2:1B
+996,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9532930850982666,success,Llama 3.2:1B,llama3.2:1b,D,B,False,B,7.235534906387329,success,RAG introduced an error,Llama 3.2:1B
+997,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8914647102355957,success,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,4.80106520652771,success,RAG introduced an error,Llama 3.2:1B
+998,Llama 3.2:1B,llama3.2:1b,C,A,False,A. living thing,3.1527106761932373,success,Llama 3.2:1B,llama3.2:1b,C,A,False,A. living thing,5.796098470687866,success,Both incorrect,Llama 3.2:1B
+999,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.820396661758423,success,Llama 3.2:1B,llama3.2:1b,C,D,False,D,6.808127164840698,success,Both incorrect,Llama 3.2:1B
+1000,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.166928291320801,success,Llama 3.2:1B,llama3.2:1b,C,B,False,B,7.834857225418091,success,RAG introduced an error,Llama 3.2:1B
+9,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,2.705442428588867,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,6.77150559425354,success,Both incorrect,Qwen 2.5:1.5B
+18,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,2.629997968673706,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,3.97273850440979,success,Both incorrect,Qwen 2.5:1.5B
+19,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D,3.706315755844116,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D,7.593120336532593,success,Both incorrect,Qwen 2.5:1.5B
+25,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,2.696032762527466,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,3.2432215213775635,success,Both incorrect,Qwen 2.5:1.5B
+31,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,2.8294858932495117,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,7.269399881362915,success,RAG introduced an error,Qwen 2.5:1.5B
+32,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,2.7410755157470703,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,3.695115327835083,success,RAG corrected an error,Qwen 2.5:1.5B
+41,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D,2.7406821250915527,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B. explode,8.986783742904663,success,Both incorrect,Qwen 2.5:1.5B
+43,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,2.807760715484619,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,4.028574228286743,success,RAG corrected an error,Qwen 2.5:1.5B
+46,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,2.7389309406280518,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,C,False,C,4.481790542602539,success,RAG introduced an error,Qwen 2.5:1.5B
+60,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,2.800347089767456,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,C,False,C,5.96401047706604,success,RAG introduced an error,Qwen 2.5:1.5B
+76,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,4.8281450271606445,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,4.199493646621704,success,Both incorrect,Qwen 2.5:1.5B
+80,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,3.4445667266845703,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,5.796711683273315,success,RAG introduced an error,Qwen 2.5:1.5B
+82,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,6.485993146896362,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,5.506285905838013,success,RAG introduced an error,Qwen 2.5:1.5B
+99,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,2.8232223987579346,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,8.530538320541382,success,RAG corrected an error,Qwen 2.5:1.5B
+101,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,2.706138849258423,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,16.952606201171875,success,Both incorrect,Qwen 2.5:1.5B
+103,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.70109486579895,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,5.609193325042725,success,RAG corrected an error,Qwen 2.5:1.5B
+104,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D,2.8138279914855957,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,4.385682582855225,success,Both incorrect,Qwen 2.5:1.5B
+117,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,2.7245163917541504,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,8.247430086135864,success,Both incorrect,Qwen 2.5:1.5B
+150,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,2.7288968563079834,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,C,False,C,8.347983837127686,success,Both incorrect,Qwen 2.5:1.5B
+154,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,2.799513816833496,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,11.558953523635864,success,RAG corrected an error,Qwen 2.5:1.5B
+156,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,2.693704843521118,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,C,False,C,5.8816750049591064,success,Both incorrect,Qwen 2.5:1.5B
+157,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,2.6500821113586426,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,8.1222984790802,success,Both incorrect,Qwen 2.5:1.5B
+163,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,2.8975536823272705,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,4.966309070587158,success,RAG corrected an error,Qwen 2.5:1.5B
+169,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.6640231609344482,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,4.977539777755737,success,Both incorrect,Qwen 2.5:1.5B
+175,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,2.7358691692352295,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,5.020832777023315,success,Both incorrect,Qwen 2.5:1.5B
+188,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,2.633380889892578,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,6.1331634521484375,success,RAG corrected an error,Qwen 2.5:1.5B
+192,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,2.6687870025634766,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D.,11.975508451461792,success,RAG introduced an error,Qwen 2.5:1.5B
+197,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.616952419281006,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,4.337059259414673,success,Both incorrect,Qwen 2.5:1.5B
+209,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,2.795323371887207,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,4.21469783782959,success,RAG corrected an error,Qwen 2.5:1.5B
+213,Qwen 2.5:1.5B,qwen2.5:1.5b,A,C,False,C,2.806612968444824,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,6.326930522918701,success,RAG corrected an error,Qwen 2.5:1.5B
+227,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.7441234588623047,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,4.977210283279419,success,RAG corrected an error,Qwen 2.5:1.5B
+236,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,2.8901054859161377,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D. second,8.257712125778198,success,RAG corrected an error,Qwen 2.5:1.5B
+238,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,2.655647039413452,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,9.160460233688354,success,Both incorrect,Qwen 2.5:1.5B
+250,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D,2.7765934467315674,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,4.178420305252075,success,RAG corrected an error,Qwen 2.5:1.5B
+252,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D,2.795478105545044,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D,5.545767307281494,success,Both incorrect,Qwen 2.5:1.5B
+262,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,2.7341227531433105,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,8.099506139755249,success,RAG introduced an error,Qwen 2.5:1.5B
+264,Qwen 2.5:1.5B,qwen2.5:1.5b,A,C,False,C,2.8607914447784424,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,C,False,C,3.890894889831543,success,Both incorrect,Qwen 2.5:1.5B
+268,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,2.7821919918060303,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,5.237858057022095,success,Both incorrect,Qwen 2.5:1.5B
+270,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D,2.63152813911438,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,C,False,C.,7.255937576293945,success,Both incorrect,Qwen 2.5:1.5B
+273,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,2.8674237728118896,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,5.867642879486084,success,Both incorrect,Qwen 2.5:1.5B
+277,Qwen 2.5:1.5B,qwen2.5:1.5b,D,C,False,C,2.724187135696411,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,C,False,C,12.289586305618286,success,Both incorrect,Qwen 2.5:1.5B
+278,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.7790729999542236,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,5.714839935302734,success,RAG corrected an error,Qwen 2.5:1.5B
+280,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,2.647815704345703,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,3.6329147815704346,success,RAG introduced an error,Qwen 2.5:1.5B
+287,Qwen 2.5:1.5B,qwen2.5:1.5b,A,C,False,C,2.8526504039764404,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,10.18810224533081,success,RAG corrected an error,Qwen 2.5:1.5B
+289,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,2.687901020050049,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,5.139049291610718,success,Both incorrect,Qwen 2.5:1.5B
+293,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,2.7345805168151855,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,8.629739046096802,success,RAG introduced an error,Qwen 2.5:1.5B
+299,Qwen 2.5:1.5B,qwen2.5:1.5b,B,C,False,C,2.6838293075561523,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,3.7379279136657715,success,RAG corrected an error,Qwen 2.5:1.5B
+309,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,2.6938531398773193,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,7.412611246109009,success,RAG corrected an error,Qwen 2.5:1.5B
+337,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,2.837425708770752,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,5.358488082885742,success,RAG corrected an error,Qwen 2.5:1.5B
+346,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,2.667415142059326,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,7.210633754730225,success,RAG introduced an error,Qwen 2.5:1.5B
+350,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,2.7398359775543213,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,3.325429677963257,success,RAG corrected an error,Qwen 2.5:1.5B
+352,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,2.740960121154785,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,5.922452449798584,success,RAG introduced an error,Qwen 2.5:1.5B
+355,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,2.789377212524414,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,4.348596572875977,success,Both incorrect,Qwen 2.5:1.5B
+361,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,2.6978037357330322,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,3.781442880630493,success,Both incorrect,Qwen 2.5:1.5B
+368,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,2.6464781761169434,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,4.53215479850769,success,RAG introduced an error,Qwen 2.5:1.5B
+369,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D,2.802396535873413,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,4.280044078826904,success,RAG corrected an error,Qwen 2.5:1.5B
+372,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.858074426651001,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,10.44022274017334,success,Both incorrect,Qwen 2.5:1.5B
+381,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,2.719866991043091,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D,3.9929280281066895,success,RAG introduced an error,Qwen 2.5:1.5B
+385,Qwen 2.5:1.5B,qwen2.5:1.5b,A,C,False,C,2.642432928085327,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,5.030031442642212,success,RAG corrected an error,Qwen 2.5:1.5B
+386,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D,2.778637409210205,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D,8.762240648269653,success,Both incorrect,Qwen 2.5:1.5B
+392,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,2.771775722503662,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D,4.128660678863525,success,Both incorrect,Qwen 2.5:1.5B
+396,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,2.7967257499694824,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,6.526844263076782,success,Both incorrect,Qwen 2.5:1.5B
+397,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,"A, B",2.8180415630340576,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,5.020432233810425,success,Both incorrect,Qwen 2.5:1.5B
+402,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,2.845080852508545,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,3.2193443775177,success,Both incorrect,Qwen 2.5:1.5B
+413,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,2.737938642501831,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,3.889223337173462,success,Both incorrect,Qwen 2.5:1.5B
+414,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,2.713290214538574,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,9.246642112731934,success,Both incorrect,Qwen 2.5:1.5B
+434,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,2.8960464000701904,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,C,False,C,8.032756328582764,success,RAG introduced an error,Qwen 2.5:1.5B
+442,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,2.6410114765167236,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,10.9519944190979,success,RAG introduced an error,Qwen 2.5:1.5B
+444,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.6649210453033447,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,7.9718017578125,success,RAG corrected an error,Qwen 2.5:1.5B
+457,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,2.86190128326416,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,13.632631540298462,success,RAG introduced an error,Qwen 2.5:1.5B
+458,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,2.71528959274292,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,11.293306350708008,success,Both incorrect,Qwen 2.5:1.5B
+464,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D. water,2.850168466567993,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,10.442343950271606,success,RAG corrected an error,Qwen 2.5:1.5B
+465,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,2.6436235904693604,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D,9.224698781967163,success,RAG introduced an error,Qwen 2.5:1.5B
+466,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,3.321690320968628,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,11.273294687271118,success,RAG corrected an error,Qwen 2.5:1.5B
+476,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D,2.6999402046203613,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D. right,28.601211547851562,success,Both incorrect,Qwen 2.5:1.5B
+494,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,24.961963176727295,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,9.64644718170166,success,Both incorrect,Qwen 2.5:1.5B
+495,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,11.449844598770142,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,11.270192623138428,success,RAG corrected an error,Qwen 2.5:1.5B
+496,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,6.455597639083862,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,13.591862916946411,success,Both incorrect,Qwen 2.5:1.5B
+502,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,4.030664443969727,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,9.8424391746521,success,Both incorrect,Qwen 2.5:1.5B
+504,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,4.370932102203369,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D,10.718027353286743,success,RAG introduced an error,Qwen 2.5:1.5B
+510,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,2.8296024799346924,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,9.955334186553955,success,RAG corrected an error,Qwen 2.5:1.5B
+517,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D,2.6660079956054688,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,10.402621746063232,success,RAG corrected an error,Qwen 2.5:1.5B
+520,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,3.322258710861206,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,6.851271390914917,success,Both incorrect,Qwen 2.5:1.5B
+521,Qwen 2.5:1.5B,qwen2.5:1.5b,B,C,False,C,3.6080539226531982,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,5.237981081008911,success,RAG corrected an error,Qwen 2.5:1.5B
+539,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.6749348640441895,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D.,4.920414447784424,success,Both incorrect,Qwen 2.5:1.5B
+551,Qwen 2.5:1.5B,qwen2.5:1.5b,D,C,False,C,2.613544464111328,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,5.52381443977356,success,RAG corrected an error,Qwen 2.5:1.5B
+555,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.692676544189453,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,6.393446445465088,success,RAG corrected an error,Qwen 2.5:1.5B
+557,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,2.8256211280822754,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,4.618798732757568,success,Both incorrect,Qwen 2.5:1.5B
+558,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,2.7591211795806885,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,7.94989538192749,success,RAG corrected an error,Qwen 2.5:1.5B
+561,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,2.6920299530029297,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,5.055941343307495,success,Both incorrect,Qwen 2.5:1.5B
+567,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,4.405701637268066,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,5.499967098236084,success,RAG corrected an error,Qwen 2.5:1.5B
+572,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,2.616514205932617,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,4.7188944816589355,success,Both incorrect,Qwen 2.5:1.5B
+574,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D,2.89742112159729,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,4.296365261077881,success,RAG corrected an error,Qwen 2.5:1.5B
+575,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,2.735375165939331,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,4.386143922805786,success,RAG corrected an error,Qwen 2.5:1.5B
+581,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,2.7660210132598877,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,6.984543561935425,success,Both incorrect,Qwen 2.5:1.5B
+583,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,2.766568183898926,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,4.944096326828003,success,Both incorrect,Qwen 2.5:1.5B
+584,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,2.9123055934906006,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D,6.238665342330933,success,RAG introduced an error,Qwen 2.5:1.5B
+590,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,2.7952640056610107,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,4.574830532073975,success,RAG corrected an error,Qwen 2.5:1.5B
+597,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,2.7219765186309814,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,4.917334794998169,success,RAG introduced an error,Qwen 2.5:1.5B
+606,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,2.7233283519744873,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,10.868167877197266,success,Both incorrect,Qwen 2.5:1.5B
+608,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.68029522895813,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,6.746649265289307,success,Both incorrect,Qwen 2.5:1.5B
+618,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,2.826744556427002,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D,7.584429025650024,success,RAG introduced an error,Qwen 2.5:1.5B
+619,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,2.68679141998291,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,4.963889837265015,success,Both incorrect,Qwen 2.5:1.5B
+620,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,2.683196544647217,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D,4.893275499343872,success,RAG introduced an error,Qwen 2.5:1.5B
+624,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,3.012848138809204,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,C,False,C,6.70315957069397,success,RAG introduced an error,Qwen 2.5:1.5B
+627,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,"A, B, C",3.0954997539520264,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,6.102804660797119,success,RAG corrected an error,Qwen 2.5:1.5B
+628,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D,2.6354005336761475,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,8.189290285110474,success,RAG corrected an error,Qwen 2.5:1.5B
+633,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,2.6681201457977295,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,4.330615758895874,success,RAG introduced an error,Qwen 2.5:1.5B
+639,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,2.7733144760131836,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,9.36962103843689,success,Both incorrect,Qwen 2.5:1.5B
+643,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,2.715061664581299,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,C,False,C,6.455641508102417,success,RAG introduced an error,Qwen 2.5:1.5B
+649,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,2.7962234020233154,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,20.63084864616394,success,RAG corrected an error,Qwen 2.5:1.5B
+651,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,2.7073545455932617,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,6.01459527015686,success,RAG introduced an error,Qwen 2.5:1.5B
+655,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.7323575019836426,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,4.710124969482422,success,Both incorrect,Qwen 2.5:1.5B
+659,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.8024253845214844,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,6.398682355880737,success,Both incorrect,Qwen 2.5:1.5B
+661,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,2.6972270011901855,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,6.596594572067261,success,RAG corrected an error,Qwen 2.5:1.5B
+668,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,2.6571621894836426,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D. added,7.217522144317627,success,Both incorrect,Qwen 2.5:1.5B
+687,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,2.658565044403076,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,3.7590653896331787,success,RAG introduced an error,Qwen 2.5:1.5B
+696,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,2.6717991828918457,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,4.2968971729278564,success,RAG corrected an error,Qwen 2.5:1.5B
+706,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,2.6389963626861572,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,C,False,C,7.546009302139282,success,RAG introduced an error,Qwen 2.5:1.5B
+708,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,2.6521670818328857,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,C,False,C,5.818268775939941,success,RAG introduced an error,Qwen 2.5:1.5B
+711,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,3.3919119834899902,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,3.614603042602539,success,Both incorrect,Qwen 2.5:1.5B
+723,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,2.7338571548461914,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,8.515112400054932,success,RAG introduced an error,Qwen 2.5:1.5B
+731,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,2.750857353210449,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,10.375426292419434,success,Both incorrect,Qwen 2.5:1.5B
+734,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,2.700946807861328,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,6.695885419845581,success,RAG corrected an error,Qwen 2.5:1.5B
+738,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,2.884282112121582,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,4.823479413986206,success,Both incorrect,Qwen 2.5:1.5B
+744,Qwen 2.5:1.5B,qwen2.5:1.5b,D,C,False,C,2.6120615005493164,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,C,False,C,8.03317141532898,success,Both incorrect,Qwen 2.5:1.5B
+752,Qwen 2.5:1.5B,qwen2.5:1.5b,C,B,False,B,2.720867156982422,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,4.326761484146118,success,RAG corrected an error,Qwen 2.5:1.5B
+762,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,2.692944049835205,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,3.8649516105651855,success,RAG corrected an error,Qwen 2.5:1.5B
+765,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.6864707469940186,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,5.225210428237915,success,Both incorrect,Qwen 2.5:1.5B
+772,Qwen 2.5:1.5B,qwen2.5:1.5b,C,D,False,D,2.676226854324341,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,7.241656303405762,success,RAG corrected an error,Qwen 2.5:1.5B
+774,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,2.6631252765655518,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,4.145200967788696,success,Both incorrect,Qwen 2.5:1.5B
+791,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,3.026880979537964,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,C,False,C,7.894185304641724,success,RAG introduced an error,Qwen 2.5:1.5B
+797,Qwen 2.5:1.5B,qwen2.5:1.5b,A,C,False,C,2.695469856262207,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,4.08635401725769,success,RAG corrected an error,Qwen 2.5:1.5B
+805,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,2.6958556175231934,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,2.9422147274017334,success,RAG introduced an error,Qwen 2.5:1.5B
+814,Qwen 2.5:1.5B,qwen2.5:1.5b,B,D,False,D,3.3946239948272705,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,3.6242921352386475,success,RAG corrected an error,Qwen 2.5:1.5B
+817,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,2.828657865524292,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,5.547013759613037,success,Both incorrect,Qwen 2.5:1.5B
+818,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,3.148982048034668,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,4.9571497440338135,success,Both incorrect,Qwen 2.5:1.5B
+822,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,2.7371678352355957,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,8.25692343711853,success,RAG introduced an error,Qwen 2.5:1.5B
+833,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,2.6835179328918457,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,5.429346561431885,success,Both incorrect,Qwen 2.5:1.5B
+845,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,2.7006454467773438,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D,4.68982458114624,success,RAG introduced an error,Qwen 2.5:1.5B
+848,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,2.856799602508545,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,5.766870737075806,success,RAG corrected an error,Qwen 2.5:1.5B
+853,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,2.819085121154785,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D,5.347017765045166,success,RAG introduced an error,Qwen 2.5:1.5B
+859,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,5.488645792007446,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,5.477757930755615,success,RAG introduced an error,Qwen 2.5:1.5B
+870,Qwen 2.5:1.5B,qwen2.5:1.5b,A,B,False,B,2.765972137451172,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,3.6388909816741943,success,RAG corrected an error,Qwen 2.5:1.5B
+895,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,2.797433614730835,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,3.826127767562866,success,RAG introduced an error,Qwen 2.5:1.5B
+898,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,2.754899740219116,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,4.664974689483643,success,RAG corrected an error,Qwen 2.5:1.5B
+899,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,2.7277631759643555,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,4.975438833236694,success,Both incorrect,Qwen 2.5:1.5B
+905,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,2.6794705390930176,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,3.3450558185577393,success,Both incorrect,Qwen 2.5:1.5B
+909,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.815622091293335,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,4.541750192642212,success,RAG corrected an error,Qwen 2.5:1.5B
+916,Qwen 2.5:1.5B,qwen2.5:1.5b,C,A,False,A,2.6685538291931152,success,Qwen 2.5:1.5B,qwen2.5:1.5b,C,C,True,C,3.8420002460479736,success,RAG corrected an error,Qwen 2.5:1.5B
+919,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,2.6928226947784424,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,B,True,B,4.348545074462891,success,RAG corrected an error,Qwen 2.5:1.5B
+921,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D,2.86643648147583,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D,4.808859586715698,success,Both incorrect,Qwen 2.5:1.5B
+928,Qwen 2.5:1.5B,qwen2.5:1.5b,B,C,False,C,2.743861198425293,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,C,False,C,7.069974184036255,success,Both incorrect,Qwen 2.5:1.5B
+941,Qwen 2.5:1.5B,qwen2.5:1.5b,D,C,False,C,2.7216646671295166,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,C,False,C,6.711044549942017,success,Both incorrect,Qwen 2.5:1.5B
+942,Qwen 2.5:1.5B,qwen2.5:1.5b,A,D,False,D,2.8043746948242188,success,Qwen 2.5:1.5B,qwen2.5:1.5b,A,A,True,A,12.959655284881592,success,RAG corrected an error,Qwen 2.5:1.5B
+949,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,3.0930354595184326,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D. slump,4.587158918380737,success,RAG corrected an error,Qwen 2.5:1.5B
+955,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,2.826758623123169,success,Qwen 2.5:1.5B,qwen2.5:1.5b,B,A,False,A,4.730196714401245,success,Both incorrect,Qwen 2.5:1.5B
+960,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,3.247159242630005,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,7.480387926101685,success,RAG introduced an error,Qwen 2.5:1.5B
+974,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,11.500025749206543,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,A,False,A,16.59114098548889,success,RAG introduced an error,Qwen 2.5:1.5B
+990,Qwen 2.5:1.5B,qwen2.5:1.5b,D,D,True,D,21.664758682250977,success,Qwen 2.5:1.5B,qwen2.5:1.5b,D,B,False,B,3.8961000442504883,success,RAG introduced an error,Qwen 2.5:1.5B

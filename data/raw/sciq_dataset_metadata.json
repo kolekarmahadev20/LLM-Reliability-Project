@@ -1,0 +1,17 @@
+{
+    "dataset": "allenai/sciq",
+    "total_records": 13679,
+    "splits": {
+        "train": 11679,
+        "validation": 1000,
+        "test": 1000
+    },
+    "columns": [
+        "question",
+        "distractor3",
+        "distractor1",
+        "distractor2",
+        "correct_answer",
+        "support"
+    ]
+}

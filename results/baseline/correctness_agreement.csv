@@ -1,0 +1,4 @@
+model,same_correctness_count,agreement_percent
+gemma3:1b,637,63.7
+llama3.2:1b,625,62.5
+qwen2.5:1.5b,756,75.6

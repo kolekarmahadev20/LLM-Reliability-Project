@@ -1,0 +1,4 @@
+model,no_rag_correct_rag_wrong,no_rag_wrong_rag_correct,discordant_pairs,p_value,holm_adjusted_p,significant_0_05
+gemma3:1b,11,6,17,0.332305908203125,0.66461181640625,False
+llama3.2:1b,13,12,25,1.0,1.0,False
+qwen2.5:1.5b,14,5,19,0.063568115234375,0.190704345703125,False

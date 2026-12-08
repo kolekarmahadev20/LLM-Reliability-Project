@@ -1,0 +1,1987 @@
+question_id,model,model_tag,expected_answer,predicted_answer,correct,raw_response,latency_seconds,status
+1,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",11.824093580245972,success
+2,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.477596759796143,success
+3,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",9.603937149047852,success
+4,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.535703897476196,success
+5,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.511331796646118,success
+6,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.6260693073272705,success
+7,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.6078386306762695,success
+8,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",8.392745971679688,success
+9,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",6.723605394363403,success
+10,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.718018054962158,success
+11,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.342499732971191,success
+12,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",7.535685777664185,success
+13,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.976606369018555,success
+14,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.774996519088745,success
+15,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.71005916595459,success
+16,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",7.465642213821411,success
+17,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.586343765258789,success
+18,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",4.293965816497803,success
+19,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",9.15601658821106,success
+20,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.275886297225952,success
+21,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.966599225997925,success
+22,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.462063789367676,success
+23,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.858189582824707,success
+24,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.466161489486694,success
+25,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",3.591427803039551,success
+26,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.302243947982788,success
+27,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.3817760944366455,success
+28,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",6.867184638977051,success
+29,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",12.3116455078125,success
+30,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",7.238213062286377,success
+31,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",8.027134656906128,success
+32,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.677251100540161,success
+33,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.353763818740845,success
+34,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",11.534632682800293,success
+35,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.927366495132446,success
+36,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",9.382421016693115,success
+37,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.948502540588379,success
+38,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.802243947982788,success
+39,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.293467998504639,success
+40,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",9.981360912322998,success
+41,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",7.881448984146118,success
+42,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.381485939025879,success
+43,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",4.162333965301514,success
+44,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.071210622787476,success
+45,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",7.1701154708862305,success
+46,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.832768678665161,success
+47,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.168774366378784,success
+48,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.1558568477630615,success
+49,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",10.83444356918335,success
+50,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",10.101886749267578,success
+51,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.052133560180664,success
+52,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",2.443479299545288,success
+53,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",2.694110870361328,success
+54,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.4184811115264893,success
+55,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",2.463736057281494,success
+56,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",2.4422314167022705,success
+57,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",2.888091802597046,success
+58,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",2.672718048095703,success
+59,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",2.415799617767334,success
+60,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",2.3450610637664795,success
+61,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",2.3743839263916016,success
+62,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",2.3578219413757324,success
+63,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.789800405502319,success
+64,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.7228968143463135,success
+65,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.969152927398682,success
+66,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.601942539215088,success
+67,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",6.334033012390137,success
+69,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",6.4846436977386475,success
+70,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",8.100415229797363,success
+71,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.720824241638184,success
+72,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",4.997534990310669,success
+73,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",10.193204402923584,success
+74,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",9.933462858200073,success
+75,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",8.968146324157715,success
+76,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",4.7446818351745605,success
+77,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",4.901525497436523,success
+78,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.552778482437134,success
+79,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.776679515838623,success
+80,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",6.670256614685059,success
+81,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.899576663970947,success
+82,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",6.820889711380005,success
+83,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.43407678604126,success
+84,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.717887878417969,success
+85,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",7.195732355117798,success
+86,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",5.21946120262146,success
+87,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",7.083655118942261,success
+88,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",10.806555986404419,success
+89,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.296547889709473,success
+90,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",7.243894815444946,success
+91,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.041162729263306,success
+92,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.47225284576416,success
+93,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",8.032902717590332,success
+94,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.7955310344696045,success
+95,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.148536205291748,success
+96,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",6.616168022155762,success
+97,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.113931655883789,success
+98,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",5.967112302780151,success
+99,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",11.36989688873291,success
+100,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",6.13341760635376,success
+101,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",16.38929033279419,success
+102,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.272331476211548,success
+103,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.934626817703247,success
+104,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.950642347335815,success
+105,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.646325588226318,success
+106,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.707192897796631,success
+107,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",7.568074941635132,success
+108,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.045769691467285,success
+109,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.1676857471466064,success
+110,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",7.656195640563965,success
+111,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.743027210235596,success
+112,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",7.390676259994507,success
+113,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",11.423267841339111,success
+114,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.36768651008606,success
+115,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",8.01810336112976,success
+116,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",8.119091272354126,success
+117,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",5.805135726928711,success
+118,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",7.063492774963379,success
+119,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.201508522033691,success
+120,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",5.278592586517334,success
+121,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",4.906462907791138,success
+122,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.8959996700286865,success
+123,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.883753299713135,success
+124,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.916006803512573,success
+126,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.664093017578125,success
+127,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.188654184341431,success
+128,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.256548166275024,success
+129,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",3.925690174102783,success
+130,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.183092832565308,success
+131,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.534248113632202,success
+132,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",7.412196159362793,success
+133,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.8625452518463135,success
+134,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",4.181264162063599,success
+135,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",8.093733787536621,success
+136,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.214707136154175,success
+137,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.263553142547607,success
+138,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.505820035934448,success
+139,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.476453065872192,success
+140,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.085472583770752,success
+141,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",8.504410028457642,success
+142,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.46876335144043,success
+143,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.579928636550903,success
+144,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",6.23869776725769,success
+145,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.752653121948242,success
+146,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.415050745010376,success
+147,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.678448438644409,success
+148,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.722660541534424,success
+149,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.155043601989746,success
+150,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",7.672446250915527,success
+151,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",6.836902141571045,success
+152,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.713735342025757,success
+153,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",6.5691728591918945,success
+154,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.602647304534912,success
+155,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.943085193634033,success
+156,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",6.719590187072754,success
+157,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",8.588094711303711,success
+158,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",10.692098140716553,success
+159,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.017743349075317,success
+160,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.662020683288574,success
+161,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",7.101485729217529,success
+162,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.938141107559204,success
+163,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",6.065643548965454,success
+164,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",7.674315929412842,success
+165,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",7.175834894180298,success
+166,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.563063859939575,success
+167,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",9.300121307373047,success
+168,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",10.249512434005737,success
+169,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",5.8252363204956055,success
+170,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.8727617263793945,success
+171,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",7.726367712020874,success
+172,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.397190809249878,success
+173,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",6.550050973892212,success
+174,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",6.522547721862793,success
+175,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",6.901148557662964,success
+176,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.753733396530151,success
+177,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",13.025306224822998,success
+178,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",5.15546178817749,success
+179,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.009478807449341,success
+180,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.36837911605835,success
+181,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",5.602759122848511,success
+182,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.567091941833496,success
+183,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.459887266159058,success
+184,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.880826950073242,success
+185,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.792356014251709,success
+186,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",9.26102328300476,success
+187,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",8.0547616481781,success
+188,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",6.769444942474365,success
+189,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",9.409053325653076,success
+190,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.444424629211426,success
+191,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.521490573883057,success
+192,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",12.843821287155151,success
+193,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.546957492828369,success
+194,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.202805519104004,success
+195,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",9.484719038009644,success
+196,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.259565830230713,success
+197,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.425830602645874,success
+198,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",6.961234092712402,success
+199,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",6.01945161819458,success
+200,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",7.31136155128479,success
+201,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.886451959609985,success
+202,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",7.384325265884399,success
+203,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.629138946533203,success
+204,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.0441906452178955,success
+205,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",10.706982374191284,success
+206,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.686260938644409,success
+207,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.743274927139282,success
+208,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.348676681518555,success
+209,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.757968187332153,success
+210,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",9.164028406143188,success
+211,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.925634860992432,success
+212,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.3475329875946045,success
+213,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",7.172672748565674,success
+214,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.9078099727630615,success
+215,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.990451812744141,success
+216,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.102858781814575,success
+217,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",6.100361347198486,success
+218,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.035821437835693,success
+219,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",10.017878532409668,success
+220,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.683495283126831,success
+221,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",8.443261623382568,success
+222,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",4.704939365386963,success
+223,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.931541919708252,success
+224,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.205036878585815,success
+225,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.869968414306641,success
+226,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.686811923980713,success
+227,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.413628101348877,success
+228,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",8.6464102268219,success
+229,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.041692018508911,success
+230,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",7.229534149169922,success
+231,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",6.142921686172485,success
+232,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.467488527297974,success
+233,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.687365531921387,success
+234,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",6.82668399810791,success
+235,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.666775465011597,success
+236,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",8.236193895339966,success
+237,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",4.397094011306763,success
+238,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",5.625933408737183,success
+239,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",381.8114387989044,success
+240,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",6.513514757156372,success
+241,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",6.256820201873779,success
+242,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.087492942810059,success
+243,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.117875337600708,success
+244,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",8.055408954620361,success
+245,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.140994071960449,success
+246,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.784450054168701,success
+247,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.659424304962158,success
+248,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",8.121789932250977,success
+249,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",3.6879777908325195,success
+250,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",5.810772657394409,success
+251,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.55578875541687,success
+252,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.770280122756958,success
+253,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",7.020752429962158,success
+254,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.882328510284424,success
+255,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",9.497378826141357,success
+256,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",3.934612989425659,success
+257,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.913686037063599,success
+258,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.753852128982544,success
+259,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.400806903839111,success
+260,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.055127143859863,success
+261,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",4.049733400344849,success
+262,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",7.975597858428955,success
+263,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.168671607971191,success
+264,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.069620609283447,success
+265,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",7.089856863021851,success
+266,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.250624656677246,success
+267,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.6982903480529785,success
+268,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.214748382568359,success
+269,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",4.290623664855957,success
+270,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",5.104070663452148,success
+271,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.306410074234009,success
+272,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",7.4395482540130615,success
+273,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",5.0198540687561035,success
+274,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.267375469207764,success
+275,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.409472465515137,success
+276,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",8.924466609954834,success
+277,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",12.051645755767822,success
+278,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.363457679748535,success
+279,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",6.763803958892822,success
+280,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.259706020355225,success
+281,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.6689231395721436,success
+282,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.836466550827026,success
+283,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.476974964141846,success
+284,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",7.008065223693848,success
+285,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",6.7389137744903564,success
+286,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",5.072486162185669,success
+287,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.382079839706421,success
+288,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.002965927124023,success
+289,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.3354332447052,success
+290,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.0230913162231445,success
+291,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.102254867553711,success
+292,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",7.469761371612549,success
+293,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",7.094213485717773,success
+294,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.375320911407471,success
+295,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.482421159744263,success
+296,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",8.658145666122437,success
+297,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",6.060496091842651,success
+298,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.336326837539673,success
+299,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.8565480709075928,success
+300,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",6.9314491748809814,success
+301,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.869114875793457,success
+302,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",8.743364334106445,success
+303,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.622659683227539,success
+304,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.8909523487091064,success
+305,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",3.765246868133545,success
+306,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.917598247528076,success
+307,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.323733329772949,success
+308,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.2591552734375,success
+309,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.294424772262573,success
+310,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.730664014816284,success
+311,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",3.937584400177002,success
+312,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",7.270884037017822,success
+313,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",4.530977010726929,success
+314,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",7.801522731781006,success
+315,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.409433603286743,success
+316,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.439185619354248,success
+317,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.1795735359191895,success
+318,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",7.841143846511841,success
+320,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",9.152324676513672,success
+321,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.953528165817261,success
+322,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.371416807174683,success
+323,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",11.337702751159668,success
+324,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",8.715981245040894,success
+325,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",6.357739448547363,success
+326,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.593038082122803,success
+327,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",5.973741292953491,success
+328,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",5.776589393615723,success
+329,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.117002010345459,success
+330,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.375452756881714,success
+331,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",4.800619125366211,success
+332,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.504679441452026,success
+333,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.055410146713257,success
+334,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",5.106600522994995,success
+335,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",3.6701197624206543,success
+336,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.352852821350098,success
+337,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",5.424676418304443,success
+338,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",6.879046678543091,success
+339,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.29500675201416,success
+340,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.6970436573028564,success
+341,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.960223913192749,success
+342,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.354722738265991,success
+343,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.738805770874023,success
+344,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.479714870452881,success
+345,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.396439552307129,success
+346,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",7.157215595245361,success
+347,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.373955488204956,success
+348,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.515350341796875,success
+349,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.011836051940918,success
+350,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",3.607407331466675,success
+351,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.083979368209839,success
+352,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",6.167123556137085,success
+353,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.587297201156616,success
+354,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",9.096013307571411,success
+355,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",5.047664165496826,success
+356,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.04853630065918,success
+357,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.5253331661224365,success
+358,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.130276203155518,success
+359,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.768938779830933,success
+360,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.837946891784668,success
+361,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",4.178364276885986,success
+362,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.2812182903289795,success
+363,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.506816148757935,success
+364,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",3.9369051456451416,success
+365,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.377528429031372,success
+366,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.522184610366821,success
+367,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",3.9053092002868652,success
+368,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.021505832672119,success
+369,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.260069847106934,success
+370,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",9.47140884399414,success
+371,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.211495399475098,success
+372,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",9.960052251815796,success
+373,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.51644229888916,success
+374,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",3.7673628330230713,success
+375,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.755904197692871,success
+376,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",5.108760118484497,success
+377,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.8445258140563965,success
+378,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",3.8055901527404785,success
+379,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.319786071777344,success
+380,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",4.42151951789856,success
+381,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",4.190731048583984,success
+382,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.097741603851318,success
+383,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",3.78022837638855,success
+384,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.805022716522217,success
+385,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.229045152664185,success
+386,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",8.482491731643677,success
+387,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",7.833954095840454,success
+388,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.69018292427063,success
+389,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",7.067692995071411,success
+390,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",5.075863361358643,success
+391,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.281648635864258,success
+392,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.24823522567749,success
+393,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.623488664627075,success
+394,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.0273284912109375,success
+395,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",7.279057025909424,success
+396,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",6.439950704574585,success
+397,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",5.349300384521484,success
+398,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.971452236175537,success
+399,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.005582094192505,success
+400,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",6.497817516326904,success
+401,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",3.89280104637146,success
+402,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",3.417025089263916,success
+403,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",7.916215419769287,success
+404,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.481343507766724,success
+405,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",4.08785605430603,success
+406,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",8.985103607177734,success
+407,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",6.5432164669036865,success
+408,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.896643161773682,success
+409,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.579808473587036,success
+410,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",4.544788122177124,success
+411,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",3.7876391410827637,success
+412,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.888843774795532,success
+413,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.43674898147583,success
+414,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",8.45934009552002,success
+415,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.713910818099976,success
+416,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.4278037548065186,success
+417,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.946075916290283,success
+418,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",3.735630512237549,success
+419,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.058384895324707,success
+420,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.448297500610352,success
+421,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",6.359710693359375,success
+422,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",6.458326101303101,success
+423,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.403262376785278,success
+424,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.690213203430176,success
+425,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",5.105233192443848,success
+426,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",4.107187032699585,success
+427,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",4.629741907119751,success
+428,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",5.796068906784058,success
+429,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.07873272895813,success
+430,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",4.204441785812378,success
+431,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.730447769165039,success
+432,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",4.6016435623168945,success
+433,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",8.369227647781372,success
+434,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",7.924008131027222,success
+435,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",9.616263389587402,success
+436,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",7.680359840393066,success
+437,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",7.578534126281738,success
+438,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",7.373746871948242,success
+439,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",3.876880645751953,success
+440,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",7.023218631744385,success
+441,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",8.47916555404663,success
+442,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",8.858684301376343,success
+443,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.443605661392212,success
+444,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",5.055727005004883,success
+445,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",4.277036905288696,success
+446,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",5.6606972217559814,success
+447,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",12.374500036239624,success
+448,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",10.516704082489014,success
+449,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",11.44821548461914,success
+450,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",6.685373544692993,success
+451,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",12.400416612625122,success
+452,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",7.193938970565796,success
+453,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",7.240978240966797,success
+454,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",19.889613389968872,success
+455,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",12.23293423652649,success
+456,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.401185274124146,success
+457,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",12.834293603897095,success
+458,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",10.476672649383545,success
+459,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",12.01172661781311,success
+460,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",12.481866121292114,success
+461,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",11.173258304595947,success
+462,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",11.159099817276001,success
+463,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",11.32795000076294,success
+464,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",10.967818975448608,success
+465,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",8.940766334533691,success
+466,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",10.381225347518921,success
+467,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",14.830626964569092,success
+468,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",11.556254863739014,success
+469,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",12.613959312438965,success
+471,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",8.798161029815674,success
+472,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",10.095778942108154,success
+473,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.125579833984375,success
+474,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",12.562702417373657,success
+475,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",11.149822235107422,success
+476,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",20.100624084472656,success
+477,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",11.524734258651733,success
+478,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.208033084869385,success
+479,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",11.95978832244873,success
+480,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",11.58812952041626,success
+481,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",11.284857511520386,success
+482,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.122211217880249,success
+483,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.987176895141602,success
+484,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",17.290603399276733,success
+485,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.874356985092163,success
+486,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",11.499162435531616,success
+487,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",13.950475215911865,success
+488,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",12.708516836166382,success
+489,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",18.7576687335968,success
+490,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",11.572938919067383,success
+491,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",12.50292706489563,success
+492,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.316228151321411,success
+493,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",13.46694016456604,success
+494,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",13.367738246917725,success
+495,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",14.167409658432007,success
+496,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",16.16643190383911,success
+497,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",17.634782552719116,success
+498,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.211341142654419,success
+499,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.65028429031372,success
+500,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",17.186182975769043,success
+501,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",13.823870658874512,success
+502,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.31653881072998,success
+503,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",13.246326923370361,success
+504,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",14.312375783920288,success
+505,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",21.808794498443604,success
+506,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",18.06210160255432,success
+507,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.894506931304932,success
+508,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",16.397773027420044,success
+509,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",16.788711547851562,success
+510,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.181184768676758,success
+511,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.039018392562866,success
+512,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",16.100207805633545,success
+513,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",13.48872971534729,success
+514,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",15.166214227676392,success
+515,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.035645246505737,success
+516,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",14.7716965675354,success
+517,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",16.576939582824707,success
+518,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.000200748443604,success
+519,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",15.291461706161499,success
+520,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.76170301437378,success
+521,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",14.928969144821167,success
+522,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.22874402999878,success
+523,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",16.85659670829773,success
+524,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.065920114517212,success
+525,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",23.903332710266113,success
+526,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",24.404115438461304,success
+528,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",14.929490089416504,success
+529,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",17.04849147796631,success
+530,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",16.94642424583435,success
+531,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.430030822753906,success
+532,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",16.533073902130127,success
+533,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",16.98120379447937,success
+534,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",22.21009659767151,success
+535,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",19.71923017501831,success
+536,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",16.896944761276245,success
+537,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",16.489107370376587,success
+538,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.898948431015015,success
+539,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.77578330039978,success
+540,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",15.597387790679932,success
+541,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.506126165390015,success
+542,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.484329223632812,success
+543,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",13.686615467071533,success
+544,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",19.81312370300293,success
+545,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",17.84999442100525,success
+546,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",22.602312803268433,success
+547,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",16.7749080657959,success
+548,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.217670679092407,success
+549,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",22.317883014678955,success
+550,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",23.23411250114441,success
+551,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",18.73302960395813,success
+552,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",13.707216501235962,success
+553,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",16.39549469947815,success
+554,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",16.074860334396362,success
+555,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",19.12234115600586,success
+556,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",23.850591897964478,success
+557,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",14.733390808105469,success
+558,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",17.964406967163086,success
+559,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.035265922546387,success
+560,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",16.58027410507202,success
+561,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",17.45799684524536,success
+562,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.337127447128296,success
+563,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",18.185019493103027,success
+564,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",20.26752233505249,success
+565,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",17.567296504974365,success
+566,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.088399648666382,success
+567,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",15.736100673675537,success
+568,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.297255516052246,success
+569,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",19.506288528442383,success
+570,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",18.155030250549316,success
+571,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",21.5223331451416,success
+572,Gemma 3:1B,gemma3:1b,C,B,False,"B
+",19.653782844543457,success
+573,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",17.26587700843811,success
+574,Gemma 3:1B,gemma3:1b,B,D,False,"D
+",14.420512914657593,success
+575,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.714311361312866,success
+576,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.829626083374023,success
+577,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",19.804177045822144,success
+578,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",14.582441091537476,success
+579,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.530437469482422,success
+580,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.677298545837402,success
+581,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",21.180518627166748,success
+582,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",15.107297897338867,success
+583,Gemma 3:1B,gemma3:1b,C,B,False,"B
+",16.335501670837402,success
+584,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",20.23385214805603,success
+585,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",19.351800680160522,success
+586,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",14.157382249832153,success
+587,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.05520224571228,success
+588,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",19.771662950515747,success
+589,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",13.28777003288269,success
+590,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.081860542297363,success
+591,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",14.914059400558472,success
+592,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",24.362491130828857,success
+593,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",19.549426555633545,success
+594,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",18.061519622802734,success
+595,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.606635570526123,success
+596,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",24.46230173110962,success
+597,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",21.92040491104126,success
+598,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",18.28749656677246,success
+599,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",15.851963758468628,success
+600,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.582268953323364,success
+601,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.844221353530884,success
+602,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",23.10038137435913,success
+603,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",18.35446071624756,success
+604,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",18.39746904373169,success
+605,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",18.156766891479492,success
+606,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",25.62273406982422,success
+607,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",29.901362419128418,success
+608,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",20.149608373641968,success
+609,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",14.044391870498657,success
+610,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.846699953079224,success
+611,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.723700046539307,success
+612,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",18.593127012252808,success
+613,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",20.32651972770691,success
+614,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",13.868508100509644,success
+615,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",15.40059518814087,success
+616,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",15.577484369277954,success
+617,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.27253532409668,success
+618,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",25.65141248703003,success
+619,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",16.86300778388977,success
+620,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",13.79996132850647,success
+621,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",22.05263876914978,success
+622,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.08106255531311,success
+623,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",16.735422134399414,success
+624,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",20.385345220565796,success
+625,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",24.768231630325317,success
+626,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",17.87706685066223,success
+627,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",18.40027165412903,success
+628,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.950238466262817,success
+629,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",19.880813121795654,success
+630,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",19.768818140029907,success
+631,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",21.92984437942505,success
+632,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",21.07923698425293,success
+633,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",19.749200582504272,success
+634,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",20.91251254081726,success
+635,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",23.073609352111816,success
+636,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",14.733866214752197,success
+637,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",20.016119480133057,success
+638,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",12.45457410812378,success
+639,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",22.584630250930786,success
+640,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.144364833831787,success
+641,Gemma 3:1B,gemma3:1b,C,B,False,"B
+",13.51849102973938,success
+642,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",30.111030101776123,success
+643,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.74876308441162,success
+644,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",29.729039907455444,success
+645,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",14.499513149261475,success
+646,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.024181127548218,success
+647,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",18.27470850944519,success
+648,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",19.967509984970093,success
+649,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",18.014365434646606,success
+650,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",17.207468509674072,success
+651,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",19.400534629821777,success
+652,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",17.834350109100342,success
+653,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",16.866874933242798,success
+654,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.283053874969482,success
+655,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.619545459747314,success
+656,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",16.425212144851685,success
+657,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",31.263280868530273,success
+658,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",17.08640694618225,success
+659,Gemma 3:1B,gemma3:1b,C,D,False,"D
+",17.06979751586914,success
+661,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",18.435385942459106,success
+662,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",18.103437900543213,success
+663,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",19.3619327545166,success
+664,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",20.87119174003601,success
+665,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.557923555374146,success
+666,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.586395978927612,success
+667,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",21.303752422332764,success
+668,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",24.749799013137817,success
+669,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.924405574798584,success
+670,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",12.399912118911743,success
+671,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.171868801116943,success
+672,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",15.291637659072876,success
+673,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",19.07191562652588,success
+674,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.97882342338562,success
+675,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",18.943971395492554,success
+676,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",17.255541801452637,success
+677,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",17.92215871810913,success
+678,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",17.097848653793335,success
+679,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",19.452653408050537,success
+680,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.864017486572266,success
+681,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",13.672209978103638,success
+682,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",23.69657301902771,success
+683,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",16.716180562973022,success
+684,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",17.781563758850098,success
+685,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.857758522033691,success
+686,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",14.221134185791016,success
+687,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.84612250328064,success
+688,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",21.861043214797974,success
+689,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.655664443969727,success
+690,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",14.429801940917969,success
+691,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",18.932781219482422,success
+692,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",16.777299165725708,success
+693,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",16.563742876052856,success
+694,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.253452062606812,success
+695,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.70471477508545,success
+696,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",19.31136679649353,success
+697,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",18.814756870269775,success
+698,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",16.912185668945312,success
+699,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",19.031712293624878,success
+700,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.003614902496338,success
+701,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",12.86032247543335,success
+702,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",17.680980443954468,success
+703,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.937849998474121,success
+704,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.97978901863098,success
+705,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",16.052072286605835,success
+706,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",21.93157386779785,success
+707,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",17.217252016067505,success
+708,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",14.810368061065674,success
+709,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.185446977615356,success
+710,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",20.874041318893433,success
+711,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",19.98083257675171,success
+712,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",17.00255012512207,success
+713,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.541269063949585,success
+714,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.394068241119385,success
+715,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.98000192642212,success
+716,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",25.858906984329224,success
+717,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",17.703914642333984,success
+718,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",13.19611406326294,success
+720,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",21.48530149459839,success
+721,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",16.481580018997192,success
+722,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",18.30166530609131,success
+723,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",20.04068374633789,success
+724,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",14.119766235351562,success
+725,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",13.593674182891846,success
+726,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",26.682859420776367,success
+727,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",16.595561027526855,success
+728,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",12.745086669921875,success
+729,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",21.225300073623657,success
+730,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",15.732469320297241,success
+731,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",26.30661106109619,success
+732,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.410733461380005,success
+733,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.399594068527222,success
+734,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",21.462175846099854,success
+735,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",21.227456092834473,success
+736,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.385203838348389,success
+737,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",16.236936807632446,success
+738,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",12.884955167770386,success
+739,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.308415412902832,success
+740,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",13.980717897415161,success
+741,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",14.782896280288696,success
+742,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",21.535227298736572,success
+743,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",17.83040738105774,success
+744,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",18.000176668167114,success
+745,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.24187421798706,success
+746,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.55025839805603,success
+747,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.176769018173218,success
+748,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",22.96379518508911,success
+749,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.73712706565857,success
+750,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.839888572692871,success
+751,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.852380752563477,success
+752,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.814430952072144,success
+753,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",13.246413469314575,success
+754,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.035951614379883,success
+755,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",11.85422134399414,success
+756,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",18.672589540481567,success
+757,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.079632043838501,success
+758,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",16.41858172416687,success
+759,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",19.880176067352295,success
+760,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",13.828258752822876,success
+761,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.5371572971344,success
+762,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",14.1478111743927,success
+763,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",16.998791694641113,success
+764,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",13.506099939346313,success
+765,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",12.60762357711792,success
+766,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",16.937489986419678,success
+767,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.945709705352783,success
+768,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.12558889389038,success
+769,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",16.345028400421143,success
+770,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",15.455958843231201,success
+771,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",18.229130744934082,success
+772,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",13.78263235092163,success
+773,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",11.603763580322266,success
+774,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.063344478607178,success
+775,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",23.24089002609253,success
+776,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.52656865119934,success
+777,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.68468427658081,success
+778,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",18.35274863243103,success
+779,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.961281299591064,success
+780,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.259917736053467,success
+781,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",15.492490530014038,success
+782,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",12.904135942459106,success
+783,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.194145679473877,success
+784,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",16.026779413223267,success
+785,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.759226560592651,success
+786,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",14.244971513748169,success
+787,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.904512405395508,success
+788,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.032350063323975,success
+789,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.861509323120117,success
+790,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.049154043197632,success
+791,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",16.051798582077026,success
+792,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.893154621124268,success
+793,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",14.245303392410278,success
+794,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",22.525120735168457,success
+795,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.05804991722107,success
+796,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",13.256301403045654,success
+797,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.212099075317383,success
+798,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",12.794459342956543,success
+799,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.022916793823242,success
+800,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",13.022825241088867,success
+801,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",13.118998050689697,success
+802,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",11.330761671066284,success
+803,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.475321531295776,success
+804,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",14.461688995361328,success
+805,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",13.346267461776733,success
+806,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",11.863109827041626,success
+807,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",18.488858938217163,success
+808,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.43953847885132,success
+809,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.917891263961792,success
+810,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",11.473399877548218,success
+811,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",12.777387619018555,success
+812,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.631441593170166,success
+813,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",23.15450692176819,success
+814,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",12.626189708709717,success
+815,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.844513177871704,success
+816,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.555876016616821,success
+817,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",14.766629457473755,success
+818,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",13.549983024597168,success
+819,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.378950357437134,success
+820,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",13.694454193115234,success
+821,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",11.025100708007812,success
+822,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",19.761953592300415,success
+823,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",11.918654918670654,success
+824,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",13.835800886154175,success
+825,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",20.999032020568848,success
+826,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.18801975250244,success
+827,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",19.35444402694702,success
+828,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",11.080412864685059,success
+829,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",12.465250492095947,success
+830,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",12.396118640899658,success
+831,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",20.768112659454346,success
+832,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",26.89370036125183,success
+833,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",14.704997301101685,success
+834,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",10.421753406524658,success
+835,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",11.983373641967773,success
+836,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",11.48929214477539,success
+837,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",10.535664558410645,success
+838,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",13.918341159820557,success
+839,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",13.462209939956665,success
+840,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",12.11470341682434,success
+841,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",13.09254503250122,success
+842,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",13.55902910232544,success
+843,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",16.533703804016113,success
+844,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.476650476455688,success
+845,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",10.930662155151367,success
+846,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.325891494750977,success
+847,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",11.818613767623901,success
+848,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",14.853428602218628,success
+850,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",13.939431428909302,success
+851,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",11.707478761672974,success
+852,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",16.89195489883423,success
+853,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",12.078155994415283,success
+854,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",9.593261003494263,success
+855,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",18.556732892990112,success
+856,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",13.45957636833191,success
+857,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.842257022857666,success
+858,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.244109153747559,success
+859,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.975282669067383,success
+860,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.436689615249634,success
+861,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.128838539123535,success
+862,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",15.049695491790771,success
+863,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",19.5362331867218,success
+864,Gemma 3:1B,gemma3:1b,A,C,False,"C
+",11.93435549736023,success
+865,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",14.059774398803711,success
+866,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",11.965341329574585,success
+867,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",14.008436918258667,success
+868,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.032099485397339,success
+869,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",14.366421461105347,success
+870,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",11.877352237701416,success
+871,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.834962606430054,success
+872,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",17.885913848876953,success
+873,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",13.650804042816162,success
+874,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.895974159240723,success
+875,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",11.828897953033447,success
+876,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",29.29522967338562,success
+877,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",14.80084776878357,success
+878,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",13.518452882766724,success
+879,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",14.958851099014282,success
+880,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.937552690505981,success
+881,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",14.79136848449707,success
+882,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",14.367503643035889,success
+883,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",14.807329177856445,success
+884,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",15.95510983467102,success
+886,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.728132009506226,success
+887,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",16.996572256088257,success
+888,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",14.631291151046753,success
+889,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",12.362178325653076,success
+890,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.299009799957275,success
+891,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",13.573797464370728,success
+892,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",16.19104242324829,success
+893,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",23.661093950271606,success
+894,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",15.80782437324524,success
+895,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.216535329818726,success
+896,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",13.659808158874512,success
+897,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.959307670593262,success
+898,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.084134101867676,success
+899,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",14.542410612106323,success
+900,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",12.085540056228638,success
+901,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.922845125198364,success
+902,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",21.258328437805176,success
+903,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",15.70237421989441,success
+904,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",16.19646143913269,success
+905,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.545105934143066,success
+906,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",16.53378462791443,success
+907,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.80884051322937,success
+908,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",25.408840894699097,success
+909,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",15.788177490234375,success
+910,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.025877952575684,success
+911,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",17.096630096435547,success
+912,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",13.43714690208435,success
+913,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",12.826453924179077,success
+914,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",12.381048202514648,success
+915,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.76402735710144,success
+916,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",11.987486600875854,success
+917,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.567837476730347,success
+918,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",12.40671682357788,success
+919,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",13.34640622138977,success
+920,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",13.539746284484863,success
+921,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",11.928276777267456,success
+922,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",11.724829912185669,success
+923,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",12.607430219650269,success
+924,Gemma 3:1B,gemma3:1b,A,B,False,"B
+",11.87151288986206,success
+925,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",14.172440767288208,success
+926,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",12.926793575286865,success
+928,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",16.179467916488647,success
+929,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",13.87148666381836,success
+930,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",13.041737794876099,success
+931,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",14.6906418800354,success
+932,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",12.550617218017578,success
+933,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",11.605894327163696,success
+934,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",15.463791847229004,success
+935,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",14.553230047225952,success
+936,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",11.964776039123535,success
+937,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",12.169273853302002,success
+938,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",18.26866865158081,success
+939,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",20.118760347366333,success
+940,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",11.694277048110962,success
+941,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",15.744257926940918,success
+942,Gemma 3:1B,gemma3:1b,A,D,False,"D
+",21.87428593635559,success
+943,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",14.555678606033325,success
+944,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.725389957427979,success
+945,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.720866441726685,success
+946,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.18481683731079,success
+947,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",13.889126539230347,success
+948,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",14.54998517036438,success
+949,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",13.832014560699463,success
+950,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",13.652300357818604,success
+951,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",16.305930614471436,success
+952,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",12.50282096862793,success
+953,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.1487877368927,success
+954,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.91550350189209,success
+955,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",12.33984661102295,success
+956,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.426949977874756,success
+957,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.971550941467285,success
+958,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",14.698922872543335,success
+959,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",16.760029792785645,success
+960,Gemma 3:1B,gemma3:1b,D,B,False,"B
+",17.984644412994385,success
+961,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",18.782291650772095,success
+962,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",16.20152473449707,success
+963,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",16.08048677444458,success
+964,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.481870889663696,success
+965,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.44787859916687,success
+966,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",16.653977394104004,success
+967,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",12.862874984741211,success
+968,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",13.673001766204834,success
+969,Gemma 3:1B,gemma3:1b,B,C,False,"C
+",20.129390239715576,success
+970,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.168601274490356,success
+971,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.991713762283325,success
+972,Gemma 3:1B,gemma3:1b,B,A,False,"A
+",17.6039981842041,success
+973,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",15.056145906448364,success
+974,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",28.372130393981934,success
+975,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",16.204198360443115,success
+976,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",17.396146059036255,success
+977,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.816936731338501,success
+978,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.012151956558228,success
+979,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",16.59644389152527,success
+980,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",15.517289638519287,success
+981,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.29339599609375,success
+982,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",16.815058708190918,success
+983,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",13.228666067123413,success
+984,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",14.179381132125854,success
+985,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",15.259361267089844,success
+986,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",12.308027267456055,success
+987,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",13.957326650619507,success
+988,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",17.932191133499146,success
+989,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",15.17835283279419,success
+990,Gemma 3:1B,gemma3:1b,D,C,False,"C
+",12.258849620819092,success
+991,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",14.616230010986328,success
+992,Gemma 3:1B,gemma3:1b,A,A,True,"A
+",15.848719358444214,success
+993,Gemma 3:1B,gemma3:1b,D,D,True,"D
+",15.249553680419922,success
+994,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",16.776561975479126,success
+995,Gemma 3:1B,gemma3:1b,B,B,True,"B
+",10.926674365997314,success
+996,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",17.17878222465515,success
+997,Gemma 3:1B,gemma3:1b,D,A,False,"A
+",13.223350048065186,success
+998,Gemma 3:1B,gemma3:1b,C,A,False,"A
+",14.755348682403564,success
+999,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",15.493491411209106,success
+1000,Gemma 3:1B,gemma3:1b,C,C,True,"C
+",16.745568990707397,success
+849,Gemma 3:1B,gemma3:1b,D,C,False,"C
+
+**Explanation:**
+
+The passage states: “Solutions of ionic compounds and melted ionic compounds conduct electricity, but solid materials do not.”  This directly relates to the concept of conductivity – the ability of a substance to conduct electric current.  Therefore, the correct answer is C.
+",19.01117515563965,success

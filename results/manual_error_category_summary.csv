@@ -1,0 +1,11 @@
+model,error_category,count
+Gemma 3:1B,Concept confusion,2
+Gemma 3:1B,Factual recall error,1
+Gemma 3:1B,Terminology confusion,2
+Llama 3.2:1B,Concept confusion,1
+Llama 3.2:1B,Context or interpretation error,1
+Llama 3.2:1B,Factual recall error,2
+Llama 3.2:1B,Terminology confusion,1
+Qwen 2.5:1.5B,Concept confusion,2
+Qwen 2.5:1.5B,Context or interpretation error,1
+Qwen 2.5:1.5B,Factual recall error,2

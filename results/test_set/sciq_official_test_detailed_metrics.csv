@@ -1,0 +1,4 @@
+Model,Total Questions,Correct,Incorrect,Accuracy (%),Balanced Accuracy (%),Macro Precision (%),Macro Recall (%),Macro F1 (%),Weighted F1 (%),Mean Latency (s),Median Latency (s),Total Inference Time (min)
+Gemma 3:1B,991,694,297,70.03,70.398,72.712,70.398,69.869,69.815,2.988,2.925,49.348
+Llama 3.2:1B,991,706,285,71.241,70.785,76.815,70.785,70.324,70.44,3.277,2.957,54.12
+Qwen 2.5:1.5B,991,871,120,87.891,87.824,88.257,87.824,87.879,87.896,3.299,2.767,54.495

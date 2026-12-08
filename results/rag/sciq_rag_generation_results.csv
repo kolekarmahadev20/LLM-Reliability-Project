@@ -1,0 +1,413 @@
+question,model,condition,raw_response,predicted_option,correct_option,is_correct,latency_seconds,status,error
+"An alpha particle, which is emitted during alpha decay, consists of two protons and what else?",qwen2.5:1.5b,Without RAG,2,2.0,2,True,10.796133199997712,success,
+"An alpha particle, which is emitted during alpha decay, consists of two protons and what else?",qwen2.5:1.5b,With RAG,2,2.0,2,True,10.327413599996362,success,
+An environment reaches its carrying capacity when the number of individual births in it equal the number of what else?,qwen2.5:1.5b,Without RAG,4,4.0,4,True,8.169762899997295,success,
+An environment reaches its carrying capacity when the number of individual births in it equal the number of what else?,qwen2.5:1.5b,With RAG,4.,4.0,4,True,6.9453189999912865,success,
+Burning fossil fuels releases what into the atmosphere?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,4.7281600999995135,success,
+Burning fossil fuels releases what into the atmosphere?,qwen2.5:1.5b,With RAG,2. carbon dioxide,2.0,2,True,7.568908500004909,success,
+"Because most gas particles in the atmosphere are concentrated close to earth's surface, air pressure is greatest where?",qwen2.5:1.5b,Without RAG,1,1.0,1,True,3.5574989000015194,success,
+"Because most gas particles in the atmosphere are concentrated close to earth's surface, air pressure is greatest where?",qwen2.5:1.5b,With RAG,1,1.0,1,True,6.256560900001205,success,
+"Earthquakes, which may occur on california’s abundant faults, can also trigger what?",qwen2.5:1.5b,Without RAG,3,3.0,3,True,3.06125179999799,success,
+"Earthquakes, which may occur on california’s abundant faults, can also trigger what?",qwen2.5:1.5b,With RAG,3,3.0,3,True,4.889217500007362,success,
+Electron capture occurs when an inner shell electron combines with a proton and is converted into what?,qwen2.5:1.5b,Without RAG,1,1.0,1,True,2.942261000003782,success,
+Electron capture occurs when an inner shell electron combines with a proton and is converted into what?,qwen2.5:1.5b,With RAG,4,4.0,1,False,4.048747099994216,success,
+Displacement is the separation between a beginning position and what other place?,qwen2.5:1.5b,Without RAG,1,1.0,1,True,2.8625923999934457,success,
+Displacement is the separation between a beginning position and what other place?,qwen2.5:1.5b,With RAG,1,1.0,1,True,5.726571100007277,success,
+"Ground collapse, associated with chambers of what substance, leads to formation of a caldera?",qwen2.5:1.5b,Without RAG,4,4.0,4,True,2.975484399998095,success,
+"Ground collapse, associated with chambers of what substance, leads to formation of a caldera?",qwen2.5:1.5b,With RAG,4. magma,4.0,4,True,4.904592699997011,success,
+"In solids, particles can't overcome the force of attraction between them because they lack what?",qwen2.5:1.5b,Without RAG,4,4.0,2,False,3.117784499991103,success,
+"In solids, particles can't overcome the force of attraction between them because they lack what?",qwen2.5:1.5b,With RAG,2. kinetic energy,2.0,2,True,6.092339800001355,success,
+Iceland is made up of a series of?,qwen2.5:1.5b,Without RAG,3,3.0,3,True,2.8729940000048373,success,
+Iceland is made up of a series of?,qwen2.5:1.5b,With RAG,3,3.0,3,True,4.827245000007679,success,
+Oxygen and glucose are both reactants in the process of,qwen2.5:1.5b,Without RAG,3,3.0,3,True,2.887429299997166,success,
+Oxygen and glucose are both reactants in the process of,qwen2.5:1.5b,With RAG,3,3.0,3,True,5.014045000003534,success,
+"Melting glaciers, rising temperatures and droughts are all impacts of what?",qwen2.5:1.5b,Without RAG,3,3.0,3,True,3.055264700000407,success,
+"Melting glaciers, rising temperatures and droughts are all impacts of what?",qwen2.5:1.5b,With RAG,3,3.0,3,True,5.8943339999968885,success,
+How can one dimensional vectors be added?,qwen2.5:1.5b,Without RAG,3,3.0,3,True,2.8602499999979045,success,
+How can one dimensional vectors be added?,qwen2.5:1.5b,With RAG,3,3.0,3,True,7.9019300999934785,success,
+The binary halides are an important subclass of what?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,2.8620968000032008,success,
+The binary halides are an important subclass of what?,qwen2.5:1.5b,With RAG,2,2.0,2,True,6.189715200001956,success,
+Slabs of continents moving around on earth's surface is called what?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,3.2490208000090206,success,
+Slabs of continents moving around on earth's surface is called what?,qwen2.5:1.5b,With RAG,2. plate tectonics,2.0,2,True,6.2694755000120495,success,
+Research that focuses on understanding basic properties and processes without concern for the usefulness of this understanding is known as what kind of research?,qwen2.5:1.5b,Without RAG,4,4.0,4,True,3.09761100000469,success,
+Research that focuses on understanding basic properties and processes without concern for the usefulness of this understanding is known as what kind of research?,qwen2.5:1.5b,With RAG,4. pure research,4.0,4,True,10.535545999999158,success,
+Wearing clothes that trap air next to your body on a cold day helps you retain what type of energy?,qwen2.5:1.5b,Without RAG,3,3.0,3,True,3.0931157000013627,success,
+Wearing clothes that trap air next to your body on a cold day helps you retain what type of energy?,qwen2.5:1.5b,With RAG,3,3.0,3,True,6.743669799994677,success,
+"The numbers and types of species living in what groups generally change through time, a process called ecological succession?",qwen2.5:1.5b,Without RAG,4,4.0,4,True,2.948594100002083,success,
+"The numbers and types of species living in what groups generally change through time, a process called ecological succession?",qwen2.5:1.5b,With RAG,4,4.0,4,True,7.719183199995314,success,
+The rising and sinking of warm and cooler material is called what?,qwen2.5:1.5b,Without RAG,3,3.0,3,True,3.082063300011214,success,
+The rising and sinking of warm and cooler material is called what?,qwen2.5:1.5b,With RAG,3,3.0,3,True,5.430116199990152,success,
+What are the most common forms of lasers today made of?,qwen2.5:1.5b,Without RAG,4,4.0,4,True,2.948775900003966,success,
+What are the most common forms of lasers today made of?,qwen2.5:1.5b,With RAG,4.,4.0,4,True,8.660053100000368,success,
+What are the simplest type of carbon-based compounds?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,2.9595433000067715,success,
+What are the simplest type of carbon-based compounds?,qwen2.5:1.5b,With RAG,2.,2.0,2,True,4.500952699992922,success,
+"What are thin, very small tail-like projections that extend outward from the cell body that allow protists to move?",qwen2.5:1.5b,Without RAG,2,2.0,2,True,3.0807316999998875,success,
+"What are thin, very small tail-like projections that extend outward from the cell body that allow protists to move?",qwen2.5:1.5b,With RAG,2. cilia,2.0,2,True,5.943800099994405,success,
+What are the organelles where the process of photosynthesis takes place in plants and algae.,qwen2.5:1.5b,Without RAG,2,2.0,2,True,3.0384262000006856,success,
+What are the organelles where the process of photosynthesis takes place in plants and algae.,qwen2.5:1.5b,With RAG,2. chloroplasts,2.0,2,True,6.175514400005341,success,
+What are the outer planets of the solar system made of?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,3.1780654000031063,success,
+What are the outer planets of the solar system made of?,qwen2.5:1.5b,With RAG,2. gases,2.0,2,True,7.2033196999982465,success,
+The nitrogenous bases found in nucleotides are classified as pyrimidines or what?,qwen2.5:1.5b,Without RAG,1,1.0,1,True,4.109685000003083,success,
+The nitrogenous bases found in nucleotides are classified as pyrimidines or what?,qwen2.5:1.5b,With RAG,1,1.0,1,True,6.623632000002544,success,
+The production and transport of gametes is performed by what type of organs?,qwen2.5:1.5b,Without RAG,1,1.0,1,True,3.5325051999971038,success,
+The production and transport of gametes is performed by what type of organs?,qwen2.5:1.5b,With RAG,1,1.0,1,True,6.355885799988755,success,
+What is an individual living creature called?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,2.8257770000054734,success,
+What is an individual living creature called?,qwen2.5:1.5b,With RAG,2. organism,2.0,2,True,6.321476899989648,success,
+What happens to a cell's efficiency as it grows in size?,qwen2.5:1.5b,Without RAG,4,4.0,3,False,2.935653900000034,success,
+What happens to a cell's efficiency as it grows in size?,qwen2.5:1.5b,With RAG,3. decreases,3.0,3,True,6.162988299998688,success,
+What gives the order of electron filling in an atom?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,3.157409599996754,success,
+What gives the order of electron filling in an atom?,qwen2.5:1.5b,With RAG,2. aufbau principle,2.0,2,True,10.165509700003895,success,
+What gas is actually a waste product of photosynthesis?,qwen2.5:1.5b,Without RAG,1,1.0,3,False,3.057974600000307,success,
+What gas is actually a waste product of photosynthesis?,qwen2.5:1.5b,With RAG,3,3.0,3,True,7.725554200005718,success,
+What does k stand for on the periodic table?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,2.763821500004269,success,
+What does k stand for on the periodic table?,qwen2.5:1.5b,With RAG,2. potassium,2.0,2,True,6.754321699991124,success,
+What do the process of moving air into and out of the lungs better known as?,qwen2.5:1.5b,Without RAG,4.,4.0,4,True,3.19142250000732,success,
+What do the process of moving air into and out of the lungs better known as?,qwen2.5:1.5b,With RAG,4. breathing,4.0,4,True,6.7746466000098735,success,
+What prevents an object from moving in a straight line at a constant speed?,qwen2.5:1.5b,Without RAG,3,3.0,2,False,3.2370880999951623,success,
+What prevents an object from moving in a straight line at a constant speed?,qwen2.5:1.5b,With RAG,2. force,2.0,2,True,6.413265099996352,success,
+What process affecting genes or chromosomes causes genetic disorders?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,3.1490886000101455,success,
+What process affecting genes or chromosomes causes genetic disorders?,qwen2.5:1.5b,With RAG,2. mutation,2.0,2,True,5.117954100001953,success,
+What property is a property that depends on the amount of matter in a sample?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,3.6903772999939974,success,
+What property is a property that depends on the amount of matter in a sample?,qwen2.5:1.5b,With RAG,2,2.0,2,True,9.250967599989963,success,
+What is the form of logical thinking that uses related observations to arrive at a general conclusion called?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,4.6916349999955855,success,
+What is the form of logical thinking that uses related observations to arrive at a general conclusion called?,qwen2.5:1.5b,With RAG,2,2.0,2,True,11.943490700010443,success,
+What occurs when a sperm and an egg fuse?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,3.1501379999972414,success,
+What occurs when a sperm and an egg fuse?,qwen2.5:1.5b,With RAG,2. fertilization,2.0,2,True,7.8168567000102485,success,
+What part of the body does caffeine stimulate?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,3.0138211000012234,success,
+What part of the body does caffeine stimulate?,qwen2.5:1.5b,With RAG,2,2.0,2,True,8.939672199994675,success,
+What is the term for the flow of charge that a voltage source creates?,qwen2.5:1.5b,Without RAG,1,1.0,1,True,3.1608505999902263,success,
+What is the term for the flow of charge that a voltage source creates?,qwen2.5:1.5b,With RAG,1,1.0,1,True,9.050120700005209,success,
+What is the division of the cytoplasm in eukaryotic cells?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,3.058015400005388,success,
+What is the division of the cytoplasm in eukaryotic cells?,qwen2.5:1.5b,With RAG,2. cytokinesis,2.0,2,True,6.876910399994813,success,
+"Which kind of rocks contain felsic minerals, typically contain aluminum and sodium and are high in silica?",qwen2.5:1.5b,Without RAG,1,1.0,1,True,3.9228847000049427,success,
+"Which kind of rocks contain felsic minerals, typically contain aluminum and sodium and are high in silica?",qwen2.5:1.5b,With RAG,1,1.0,1,True,5.161781899994821,success,
+"When you burn wood into ash or burn a marshmallow to become brown and crispy, it is impossible to undo.  this change is known as what?",qwen2.5:1.5b,Without RAG,4,4.0,4,True,3.543012500012992,success,
+"When you burn wood into ash or burn a marshmallow to become brown and crispy, it is impossible to undo.  this change is known as what?",qwen2.5:1.5b,With RAG,4. chemical change,4.0,4,True,5.040896799997427,success,
+Why did woolly mammoths began to go extinct thousands of years ago?,qwen2.5:1.5b,Without RAG,2,2.0,2,True,3.125210199999856,success,
+Why did woolly mammoths began to go extinct thousands of years ago?,qwen2.5:1.5b,With RAG,2. hunting by humans,2.0,2,True,11.625835900005768,success,
+What system do trees need to transport nutrients?,qwen2.5:1.5b,Without RAG,1,1.0,1,True,3.119489699995029,success,
+What system do trees need to transport nutrients?,qwen2.5:1.5b,With RAG,1,1.0,1,True,7.667622000008123,success,
+What type of chains do unsaturated fatty acids have?,qwen2.5:1.5b,Without RAG,4,4.0,3,False,3.0456802000117023,success,
+What type of chains do unsaturated fatty acids have?,qwen2.5:1.5b,With RAG,3,3.0,3,True,5.6066113999986555,success,
+What type of power is generated by splitting uranium atoms?,qwen2.5:1.5b,Without RAG,1,1.0,1,True,2.8354765999974916,success,
+What type of power is generated by splitting uranium atoms?,qwen2.5:1.5b,With RAG,1,1.0,1,True,5.62963939999463,success,
+When a binary acid only has one acidic hydrogen it is known as what?,qwen2.5:1.5b,Without RAG,4,4.0,4,True,3.156389099996886,success,
+When a binary acid only has one acidic hydrogen it is known as what?,qwen2.5:1.5b,With RAG,4. monoprotic,4.0,4,True,6.843130499997642,success,
+What type of tissue makes up the brain and the nerves that connect the brain to all parts of the body?,qwen2.5:1.5b,Without RAG,4,4.0,4,True,3.297980200004531,success,
+What type of tissue makes up the brain and the nerves that connect the brain to all parts of the body?,qwen2.5:1.5b,With RAG,4. nervous tissue,4.0,4,True,5.113646499987226,success,
+What is an organic compound that is the primary component of natural gas?,qwen2.5:1.5b,Without RAG,1,1.0,1,True,2.913635399992927,success,
+What is an organic compound that is the primary component of natural gas?,qwen2.5:1.5b,With RAG,1. Methane,1.0,1,True,6.3352832999953534,success,
+What is considered to be the most common intrusive igneous rock?,qwen2.5:1.5b,Without RAG,4,4.0,1,False,2.879310500007705,success,
+What is considered to be the most common intrusive igneous rock?,qwen2.5:1.5b,With RAG,4,4.0,1,False,5.518898599999375,success,
+"An alpha particle, which is emitted during alpha decay, consists of two protons and what else?",llama3.2:1b,Without RAG,1,1.0,2,False,11.384483300003922,success,
+"An alpha particle, which is emitted during alpha decay, consists of two protons and what else?",llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+2. two neutrons",2.0,2,True,11.38226479999139,success,
+An environment reaches its carrying capacity when the number of individual births in it equal the number of what else?,llama3.2:1b,Without RAG,1,1.0,4,False,5.2209197000047425,success,
+An environment reaches its carrying capacity when the number of individual births in it equal the number of what else?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+1. homes",1.0,4,False,12.800200300000142,success,
+Burning fossil fuels releases what into the atmosphere?,llama3.2:1b,Without RAG,2,2.0,2,True,16.01833859999897,success,
+Burning fossil fuels releases what into the atmosphere?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+2. carbon dioxide",2.0,2,True,42.7590315000125,success,
+"Because most gas particles in the atmosphere are concentrated close to earth's surface, air pressure is greatest where?",llama3.2:1b,Without RAG,1,1.0,1,True,10.163786399993114,success,
+"Because most gas particles in the atmosphere are concentrated close to earth's surface, air pressure is greatest where?",llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+1. at sea level",1.0,1,True,11.069965800008504,success,
+"Earthquakes, which may occur on california’s abundant faults, can also trigger what?",llama3.2:1b,Without RAG,1,1.0,3,False,4.553690100001404,success,
+"Earthquakes, which may occur on california’s abundant faults, can also trigger what?",llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+1. floods
+
+According to Passage 2",1.0,3,False,7.935467200004496,success,
+Electron capture occurs when an inner shell electron combines with a proton and is converted into what?,llama3.2:1b,Without RAG,1. neutron,1.0,1,True,3.4794787999999244,success,
+Electron capture occurs when an inner shell electron combines with a proton and is converted into what?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+1. neutron
+
+Electron capture is a process",1.0,1,True,6.565475399998832,success,
+Displacement is the separation between a beginning position and what other place?,llama3.2:1b,Without RAG,1,1.0,1,True,3.8455991000082577,success,
+Displacement is the separation between a beginning position and what other place?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+3. current position",3.0,1,False,9.193688200000906,success,
+"Ground collapse, associated with chambers of what substance, leads to formation of a caldera?",llama3.2:1b,Without RAG,1,1.0,4,False,3.4605225999985123,success,
+"Ground collapse, associated with chambers of what substance, leads to formation of a caldera?",llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+2. lava
+
+The passage states that ""During",2.0,4,False,7.6824974000046495,success,
+"In solids, particles can't overcome the force of attraction between them because they lack what?",llama3.2:1b,Without RAG,1,1.0,2,False,4.3964369000023,success,
+"In solids, particles can't overcome the force of attraction between them because they lack what?",llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+2. kinetic energy
+
+According to Passage 1",2.0,2,True,10.235758899987559,success,
+Iceland is made up of a series of?,llama3.2:1b,Without RAG,1,1.0,3,False,4.175346299991361,success,
+Iceland is made up of a series of?,llama3.2:1b,With RAG,3. volcanoes,3.0,3,True,7.245900199995958,success,
+Oxygen and glucose are both reactants in the process of,llama3.2:1b,Without RAG,1.,1.0,3,False,4.125252499987255,success,
+Oxygen and glucose are both reactants in the process of,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+3. cellular respiration",3.0,3,True,8.345914600009564,success,
+"Melting glaciers, rising temperatures and droughts are all impacts of what?",llama3.2:1b,Without RAG,1,1.0,3,False,4.525402800005395,success,
+"Melting glaciers, rising temperatures and droughts are all impacts of what?",llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+3. global warming",3.0,3,True,11.837365700004739,success,
+How can one dimensional vectors be added?,llama3.2:1b,Without RAG,1.,1.0,3,False,5.474079999999958,success,
+How can one dimensional vectors be added?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+1. incrementally
+
+This is because vectors in",1.0,3,False,1829.0549647000007,success,
+The binary halides are an important subclass of what?,llama3.2:1b,Without RAG,1,1.0,2,False,6.847501500000362,success,
+The binary halides are an important subclass of what?,llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+2. salts
+
+The passage states that hal",2.0,2,True,11.151528799993685,success,
+Slabs of continents moving around on earth's surface is called what?,llama3.2:1b,Without RAG,2. plate tectonics,2.0,2,True,4.700667700002668,success,
+Slabs of continents moving around on earth's surface is called what?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+2. plate tectonics",2.0,2,True,10.578090099996189,success,
+Research that focuses on understanding basic properties and processes without concern for the usefulness of this understanding is known as what kind of research?,llama3.2:1b,Without RAG,1.,1.0,4,False,5.104722100004437,success,
+Research that focuses on understanding basic properties and processes without concern for the usefulness of this understanding is known as what kind of research?,llama3.2:1b,With RAG,1.,1.0,4,False,15.11426339999889,success,
+Wearing clothes that trap air next to your body on a cold day helps you retain what type of energy?,llama3.2:1b,Without RAG,1.,1.0,3,False,4.299349200009601,success,
+Wearing clothes that trap air next to your body on a cold day helps you retain what type of energy?,llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+3. thermal energy
+
+The passage explains that",3.0,3,True,11.860384100000374,success,
+"The numbers and types of species living in what groups generally change through time, a process called ecological succession?",llama3.2:1b,Without RAG,1.,1.0,4,False,6.142408500003512,success,
+"The numbers and types of species living in what groups generally change through time, a process called ecological succession?",llama3.2:1b,With RAG,1.,1.0,4,False,10.944078200001968,success,
+The rising and sinking of warm and cooler material is called what?,llama3.2:1b,Without RAG,"The correct answer is:
+
+3. convection",3.0,3,True,4.901831900002435,success,
+The rising and sinking of warm and cooler material is called what?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+3. convection",3.0,3,True,9.673455700001796,success,
+What are the most common forms of lasers today made of?,llama3.2:1b,Without RAG,1,1.0,4,False,4.116579999987152,success,
+What are the most common forms of lasers today made of?,llama3.2:1b,With RAG,"Based on the information provided, the most common forms of lasers today made of are:
+
+1. light",1.0,4,False,13.655520799991791,success,
+What are the simplest type of carbon-based compounds?,llama3.2:1b,Without RAG,1.,1.0,2,False,4.666285500003141,success,
+What are the simplest type of carbon-based compounds?,llama3.2:1b,With RAG,"Based on the context, the simplest type of carbon-based compounds are hydrocarbons.",2.0,2,True,6.830334900005255,success,
+"What are thin, very small tail-like projections that extend outward from the cell body that allow protists to move?",llama3.2:1b,Without RAG,2. cilia,2.0,2,True,4.587730499988538,success,
+"What are thin, very small tail-like projections that extend outward from the cell body that allow protists to move?",llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+2. cilia",2.0,2,True,10.179113699996378,success,
+What are the organelles where the process of photosynthesis takes place in plants and algae.,llama3.2:1b,Without RAG,2.,2.0,2,True,3.5621040999976685,success,
+What are the organelles where the process of photosynthesis takes place in plants and algae.,llama3.2:1b,With RAG,2. chloroplasts,2.0,2,True,7.574240600006306,success,
+What are the outer planets of the solar system made of?,llama3.2:1b,Without RAG,1.,1.0,2,False,3.5710289000126068,success,
+What are the outer planets of the solar system made of?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+2. gases",2.0,2,True,8.809769399988,success,
+The nitrogenous bases found in nucleotides are classified as pyrimidines or what?,llama3.2:1b,Without RAG,1,1.0,1,True,3.783939699991606,success,
+The nitrogenous bases found in nucleotides are classified as pyrimidines or what?,llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+1. purines",1.0,1,True,8.814765900009661,success,
+The production and transport of gametes is performed by what type of organs?,llama3.2:1b,Without RAG,1.,1.0,1,True,3.3099098000093363,success,
+The production and transport of gametes is performed by what type of organs?,llama3.2:1b,With RAG,I would choose option 1.,1.0,1,True,8.003287600004114,success,
+What is an individual living creature called?,llama3.2:1b,Without RAG,2. organism,2.0,2,True,3.2998230999946827,success,
+What is an individual living creature called?,llama3.2:1b,With RAG,2. organism,2.0,2,True,7.648805999997421,success,
+What happens to a cell's efficiency as it grows in size?,llama3.2:1b,Without RAG,1.,1.0,3,False,3.4391487000102643,success,
+What happens to a cell's efficiency as it grows in size?,llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+1. splits in half
+
+This is because",1.0,3,False,8.23736500000814,success,
+What gives the order of electron filling in an atom?,llama3.2:1b,Without RAG,2. aufbau principle,2.0,2,True,3.543640099989716,success,
+What gives the order of electron filling in an atom?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+2. Aufbau principle",2.0,2,True,12.989220200004638,success,
+What gas is actually a waste product of photosynthesis?,llama3.2:1b,Without RAG,1.,1.0,3,False,3.4915761000011116,success,
+What gas is actually a waste product of photosynthesis?,llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+3. oxygen",3.0,3,True,10.079472400000668,success,
+What does k stand for on the periodic table?,llama3.2:1b,Without RAG,2.,2.0,2,True,5.172296100005042,success,
+What does k stand for on the periodic table?,llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+2. potassium",2.0,2,True,9.750728400002117,success,
+What do the process of moving air into and out of the lungs better known as?,llama3.2:1b,Without RAG,"The correct answer is:
+
+4. breathing",4.0,4,True,4.697307599999476,success,
+What do the process of moving air into and out of the lungs better known as?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+1. consuming",1.0,4,False,10.733063199993921,success,
+What prevents an object from moving in a straight line at a constant speed?,llama3.2:1b,Without RAG,The correct answer is option 3: friction.,3.0,2,False,4.224762999991071,success,
+What prevents an object from moving in a straight line at a constant speed?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+2. force
+
+According to the passage, """,2.0,2,True,9.166264300001785,success,
+What process affecting genes or chromosomes causes genetic disorders?,llama3.2:1b,Without RAG,2. mutation,2.0,2,True,5.490833899995778,success,
+What process affecting genes or chromosomes causes genetic disorders?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+2. mutation",2.0,2,True,7.771750400002929,success,
+What property is a property that depends on the amount of matter in a sample?,llama3.2:1b,Without RAG,1.,1.0,2,False,3.123494599989499,success,
+What property is a property that depends on the amount of matter in a sample?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+2. extensive",2.0,2,True,8.741937999991933,success,
+What is the form of logical thinking that uses related observations to arrive at a general conclusion called?,llama3.2:1b,Without RAG,1.,1.0,2,False,3.3727063999976963,success,
+What is the form of logical thinking that uses related observations to arrive at a general conclusion called?,llama3.2:1b,With RAG,2.,2.0,2,True,13.027394999997341,success,
+What occurs when a sperm and an egg fuse?,llama3.2:1b,Without RAG,2. fertilization,2.0,2,True,3.3120900000067195,success,
+What occurs when a sperm and an egg fuse?,llama3.2:1b,With RAG,"Based on the context provided, the correct answer is:
+
+2. fertilization",2.0,2,True,9.242883400002029,success,
+What part of the body does caffeine stimulate?,llama3.2:1b,Without RAG,1.,1.0,2,False,3.218240699992748,success,
+What part of the body does caffeine stimulate?,llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+1. autonomic nervous system
+
+The passage",1.0,2,False,11.964363999999478,success,
+What is the term for the flow of charge that a voltage source creates?,llama3.2:1b,Without RAG,"The correct answer is:
+
+1. current",1.0,1,True,4.136960000003455,success,
+What is the term for the flow of charge that a voltage source creates?,llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+1. current",1.0,1,True,11.17348190001212,success,
+What is the division of the cytoplasm in eukaryotic cells?,llama3.2:1b,Without RAG,"The correct answer is:
+
+2. cytokinesis",2.0,2,True,3.937177800005884,success,
+What is the division of the cytoplasm in eukaryotic cells?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+2. cytokinesis",2.0,2,True,8.005265500003588,success,
+"Which kind of rocks contain felsic minerals, typically contain aluminum and sodium and are high in silica?",llama3.2:1b,Without RAG,1.,1.0,1,True,4.411187600009725,success,
+"Which kind of rocks contain felsic minerals, typically contain aluminum and sodium and are high in silica?",llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+1. felsic igneous",1.0,1,True,9.293562000006204,success,
+"When you burn wood into ash or burn a marshmallow to become brown and crispy, it is impossible to undo.  this change is known as what?",llama3.2:1b,Without RAG,"The correct answer is:
+
+2. physical change",2.0,4,False,15.788886499998625,success,
+"When you burn wood into ash or burn a marshmallow to become brown and crispy, it is impossible to undo.  this change is known as what?",llama3.2:1b,With RAG,"Based on the context, I would choose:
+
+2. physical change",2.0,4,False,6.306539700002759,success,
+Why did woolly mammoths began to go extinct thousands of years ago?,llama3.2:1b,Without RAG,1,1.0,2,False,3.617645000005723,success,
+Why did woolly mammoths began to go extinct thousands of years ago?,llama3.2:1b,With RAG,I would choose option 2.,2.0,2,True,12.84869620000245,success,
+What system do trees need to transport nutrients?,llama3.2:1b,Without RAG,1. vascular,1.0,1,True,3182.3848969999963,success,
+What system do trees need to transport nutrients?,llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+1. vascular",1.0,1,True,63.93995179999911,success,
+What type of chains do unsaturated fatty acids have?,llama3.2:1b,Without RAG,1.,1.0,3,False,33.30982630001381,success,
+What type of chains do unsaturated fatty acids have?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+3. bent chains",3.0,3,True,28.78488579999248,success,
+What type of power is generated by splitting uranium atoms?,llama3.2:1b,Without RAG,,,1,False,,failed,500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate
+What type of power is generated by splitting uranium atoms?,llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+1. nuclear power",1.0,1,True,78.28392349999922,success,
+When a binary acid only has one acidic hydrogen it is known as what?,llama3.2:1b,Without RAG,1.,1.0,4,False,48.13158339999791,success,
+When a binary acid only has one acidic hydrogen it is known as what?,llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+2. triprotic
+
+This is because",2.0,4,False,12.493940899992594,success,
+What type of tissue makes up the brain and the nerves that connect the brain to all parts of the body?,llama3.2:1b,Without RAG,1.,1.0,4,False,4.121467799996026,success,
+What type of tissue makes up the brain and the nerves that connect the brain to all parts of the body?,llama3.2:1b,With RAG,"Based on the context, the correct answer is:
+
+4. nervous tissue",4.0,4,True,7.862055499994312,success,
+What is an organic compound that is the primary component of natural gas?,llama3.2:1b,Without RAG,1,1.0,1,True,3.4478730999981053,success,
+What is an organic compound that is the primary component of natural gas?,llama3.2:1b,With RAG,"Based on the information provided, the correct answer is:
+
+1. methane",1.0,1,True,8.894582200009609,success,
+What is considered to be the most common intrusive igneous rock?,llama3.2:1b,Without RAG,1.,1.0,1,True,3.6966034000070067,success,
+What is considered to be the most common intrusive igneous rock?,llama3.2:1b,With RAG,"Based on the information provided, the most common intrusive igneous rock is option 1, granite.",1.0,1,True,8.120052600002964,success,
+"An alpha particle, which is emitted during alpha decay, consists of two protons and what else?",gemma3:1b,Without RAG,2,2.0,2,True,9.207087899994804,success,
+"An alpha particle, which is emitted during alpha decay, consists of two protons and what else?",gemma3:1b,With RAG,2,2.0,2,True,7.62329519999912,success,
+An environment reaches its carrying capacity when the number of individual births in it equal the number of what else?,gemma3:1b,Without RAG,2,2.0,4,False,3.1490078999922844,success,
+An environment reaches its carrying capacity when the number of individual births in it equal the number of what else?,gemma3:1b,With RAG,2,2.0,4,False,6.23952640000789,success,
+Burning fossil fuels releases what into the atmosphere?,gemma3:1b,Without RAG,2,2.0,2,True,4.071083600007114,success,
+Burning fossil fuels releases what into the atmosphere?,gemma3:1b,With RAG,2,2.0,2,True,9.497706499998458,success,
+"Because most gas particles in the atmosphere are concentrated close to earth's surface, air pressure is greatest where?",gemma3:1b,Without RAG,3,3.0,1,False,4.450749199997517,success,
+"Because most gas particles in the atmosphere are concentrated close to earth's surface, air pressure is greatest where?",gemma3:1b,With RAG,1,1.0,1,True,11.411482899988187,success,
+"Earthquakes, which may occur on california’s abundant faults, can also trigger what?",gemma3:1b,Without RAG,2,2.0,3,False,5.756312500001513,success,
+"Earthquakes, which may occur on california’s abundant faults, can also trigger what?",gemma3:1b,With RAG,3,3.0,3,True,7.2214530000055674,success,
+Electron capture occurs when an inner shell electron combines with a proton and is converted into what?,gemma3:1b,Without RAG,2,2.0,1,False,5.9863477000035346,success,
+Electron capture occurs when an inner shell electron combines with a proton and is converted into what?,gemma3:1b,With RAG,2,2.0,1,False,4.131468100007623,success,
+Displacement is the separation between a beginning position and what other place?,gemma3:1b,Without RAG,2,2.0,1,False,3.1287654000043403,success,
+Displacement is the separation between a beginning position and what other place?,gemma3:1b,With RAG,2,2.0,1,False,5.957068600007915,success,
+"Ground collapse, associated with chambers of what substance, leads to formation of a caldera?",gemma3:1b,Without RAG,2,2.0,4,False,3.279827499995008,success,
+"Ground collapse, associated with chambers of what substance, leads to formation of a caldera?",gemma3:1b,With RAG,2,2.0,4,False,4.575071100000059,success,
+"In solids, particles can't overcome the force of attraction between them because they lack what?",gemma3:1b,Without RAG,3,3.0,2,False,3.3361257999931695,success,
+"In solids, particles can't overcome the force of attraction between them because they lack what?",gemma3:1b,With RAG,3,3.0,2,False,5.742843299987726,success,
+Iceland is made up of a series of?,gemma3:1b,Without RAG,2,2.0,3,False,3.7042311999975936,success,
+Iceland is made up of a series of?,gemma3:1b,With RAG,3,3.0,3,True,8.353119500010507,success,
+Oxygen and glucose are both reactants in the process of,gemma3:1b,Without RAG,3,3.0,3,True,4.725764000002528,success,
+Oxygen and glucose are both reactants in the process of,gemma3:1b,With RAG,3,3.0,3,True,5.015560799991363,success,
+"Melting glaciers, rising temperatures and droughts are all impacts of what?",gemma3:1b,Without RAG,3,3.0,3,True,3.2471384999953443,success,
+"Melting glaciers, rising temperatures and droughts are all impacts of what?",gemma3:1b,With RAG,3,3.0,3,True,6.5307016000006115,success,
+How can one dimensional vectors be added?,gemma3:1b,Without RAG,3,3.0,3,True,3.084575799992308,success,
+How can one dimensional vectors be added?,gemma3:1b,With RAG,2,2.0,3,False,8.471754700003657,success,
+The binary halides are an important subclass of what?,gemma3:1b,Without RAG,2,2.0,2,True,3.5208875999960583,success,
+The binary halides are an important subclass of what?,gemma3:1b,With RAG,2,2.0,2,True,6.162951899998006,success,
+Slabs of continents moving around on earth's surface is called what?,gemma3:1b,Without RAG,2,2.0,2,True,3.4745854000066174,success,
+Slabs of continents moving around on earth's surface is called what?,gemma3:1b,With RAG,2,2.0,2,True,5.805282699991949,success,
+Research that focuses on understanding basic properties and processes without concern for the usefulness of this understanding is known as what kind of research?,gemma3:1b,Without RAG,3,3.0,4,False,3.4914432000077795,success,
+Research that focuses on understanding basic properties and processes without concern for the usefulness of this understanding is known as what kind of research?,gemma3:1b,With RAG,3,3.0,4,False,10.182987199994386,success,
+Wearing clothes that trap air next to your body on a cold day helps you retain what type of energy?,gemma3:1b,Without RAG,3,3.0,3,True,3.532019100006437,success,
+Wearing clothes that trap air next to your body on a cold day helps you retain what type of energy?,gemma3:1b,With RAG,3,3.0,3,True,8.394232399994507,success,
+"The numbers and types of species living in what groups generally change through time, a process called ecological succession?",gemma3:1b,Without RAG,2,2.0,4,False,4.100815600002534,success,
+"The numbers and types of species living in what groups generally change through time, a process called ecological succession?",gemma3:1b,With RAG,2,2.0,4,False,7.821103700000094,success,
+The rising and sinking of warm and cooler material is called what?,gemma3:1b,Without RAG,2,2.0,3,False,3.4564156999986153,success,
+The rising and sinking of warm and cooler material is called what?,gemma3:1b,With RAG,3,3.0,3,True,6.05895460001193,success,
+What are the most common forms of lasers today made of?,gemma3:1b,Without RAG,2,2.0,4,False,3.814089999999851,success,
+What are the most common forms of lasers today made of?,gemma3:1b,With RAG,4,4.0,4,True,8.065115600009449,success,
+What are the simplest type of carbon-based compounds?,gemma3:1b,Without RAG,2,2.0,2,True,3.1153100000083214,success,
+What are the simplest type of carbon-based compounds?,gemma3:1b,With RAG,2,2.0,2,True,3.997466100001475,success,
+"What are thin, very small tail-like projections that extend outward from the cell body that allow protists to move?",gemma3:1b,Without RAG,2,2.0,2,True,3.430303200002527,success,
+"What are thin, very small tail-like projections that extend outward from the cell body that allow protists to move?",gemma3:1b,With RAG,2,2.0,2,True,5.755556699994486,success,
+What are the organelles where the process of photosynthesis takes place in plants and algae.,gemma3:1b,Without RAG,2,2.0,2,True,3.3185905999998795,success,
+What are the organelles where the process of photosynthesis takes place in plants and algae.,gemma3:1b,With RAG,2,2.0,2,True,5.469557500007795,success,
+What are the outer planets of the solar system made of?,gemma3:1b,Without RAG,2,2.0,2,True,3.7392734000022756,success,
+What are the outer planets of the solar system made of?,gemma3:1b,With RAG,2,2.0,2,True,5.984367500001099,success,
+The nitrogenous bases found in nucleotides are classified as pyrimidines or what?,gemma3:1b,Without RAG,2,2.0,1,False,3.5635901000059675,success,
+The nitrogenous bases found in nucleotides are classified as pyrimidines or what?,gemma3:1b,With RAG,2,2.0,1,False,6.429111399993417,success,
+The production and transport of gametes is performed by what type of organs?,gemma3:1b,Without RAG,1,1.0,1,True,4.293848200002685,success,
+The production and transport of gametes is performed by what type of organs?,gemma3:1b,With RAG,1,1.0,1,True,6.4337467000004835,success,
+What is an individual living creature called?,gemma3:1b,Without RAG,2,2.0,2,True,5.950162099994486,success,
+What is an individual living creature called?,gemma3:1b,With RAG,2,2.0,2,True,6.3330463000020245,success,
+What happens to a cell's efficiency as it grows in size?,gemma3:1b,Without RAG,2,2.0,3,False,3.950605699996231,success,
+What happens to a cell's efficiency as it grows in size?,gemma3:1b,With RAG,2,2.0,3,False,9.709969399991678,success,
+What gives the order of electron filling in an atom?,gemma3:1b,Without RAG,3,3.0,2,False,4.365336499991827,success,
+What gives the order of electron filling in an atom?,gemma3:1b,With RAG,2,2.0,2,True,9.412233499999274,success,
+What gas is actually a waste product of photosynthesis?,gemma3:1b,Without RAG,1,1.0,3,False,3.362766599995666,success,
+What gas is actually a waste product of photosynthesis?,gemma3:1b,With RAG,3,3.0,3,True,7.288023400004022,success,
+What does k stand for on the periodic table?,gemma3:1b,Without RAG,2,2.0,2,True,3.3770527000015136,success,
+What does k stand for on the periodic table?,gemma3:1b,With RAG,2,2.0,2,True,6.9192790999950375,success,
+What do the process of moving air into and out of the lungs better known as?,gemma3:1b,Without RAG,4,4.0,4,True,3.501737900005537,success,
+What do the process of moving air into and out of the lungs better known as?,gemma3:1b,With RAG,4,4.0,4,True,6.651933799992548,success,
+What prevents an object from moving in a straight line at a constant speed?,gemma3:1b,Without RAG,2,2.0,2,True,3.92683370001032,success,
+What prevents an object from moving in a straight line at a constant speed?,gemma3:1b,With RAG,2,2.0,2,True,5.702833599993028,success,
+What process affecting genes or chromosomes causes genetic disorders?,gemma3:1b,Without RAG,2,2.0,2,True,3.777490399996168,success,
+What process affecting genes or chromosomes causes genetic disorders?,gemma3:1b,With RAG,2,2.0,2,True,4.85017410000728,success,
+What property is a property that depends on the amount of matter in a sample?,gemma3:1b,Without RAG,4,4.0,2,False,4.909615599986864,success,
+What property is a property that depends on the amount of matter in a sample?,gemma3:1b,With RAG,2,2.0,2,True,7.45950549999543,success,
+What is the form of logical thinking that uses related observations to arrive at a general conclusion called?,gemma3:1b,Without RAG,2,2.0,2,True,3.9620510999957332,success,
+What is the form of logical thinking that uses related observations to arrive at a general conclusion called?,gemma3:1b,With RAG,2,2.0,2,True,14.960768300006748,success,
+What occurs when a sperm and an egg fuse?,gemma3:1b,Without RAG,2,2.0,2,True,5.168607100000372,success,
+What occurs when a sperm and an egg fuse?,gemma3:1b,With RAG,2,2.0,2,True,7.87575759999163,success,
+What part of the body does caffeine stimulate?,gemma3:1b,Without RAG,2,2.0,2,True,4.249800999998115,success,
+What part of the body does caffeine stimulate?,gemma3:1b,With RAG,2,2.0,2,True,8.596160700006294,success,
+What is the term for the flow of charge that a voltage source creates?,gemma3:1b,Without RAG,2,2.0,1,False,3.6364284999872325,success,
+What is the term for the flow of charge that a voltage source creates?,gemma3:1b,With RAG,1,1.0,1,True,8.783788700005971,success,
+What is the division of the cytoplasm in eukaryotic cells?,gemma3:1b,Without RAG,2,2.0,2,True,3.85383589999401,success,
+What is the division of the cytoplasm in eukaryotic cells?,gemma3:1b,With RAG,2,2.0,2,True,5.438533400010783,success,
+"Which kind of rocks contain felsic minerals, typically contain aluminum and sodium and are high in silica?",gemma3:1b,Without RAG,2,2.0,1,False,3.85958990000654,success,
+"Which kind of rocks contain felsic minerals, typically contain aluminum and sodium and are high in silica?",gemma3:1b,With RAG,1,1.0,1,True,5.192094799989718,success,
+"When you burn wood into ash or burn a marshmallow to become brown and crispy, it is impossible to undo.  this change is known as what?",gemma3:1b,Without RAG,3,3.0,4,False,6.218452900007833,success,
+"When you burn wood into ash or burn a marshmallow to become brown and crispy, it is impossible to undo.  this change is known as what?",gemma3:1b,With RAG,3,3.0,4,False,6.32803530000092,success,
+Why did woolly mammoths began to go extinct thousands of years ago?,gemma3:1b,Without RAG,2,2.0,2,True,3.3398312000063015,success,
+Why did woolly mammoths began to go extinct thousands of years ago?,gemma3:1b,With RAG,2,2.0,2,True,11.210181999995257,success,
+What system do trees need to transport nutrients?,gemma3:1b,Without RAG,1,1.0,1,True,3.215387500007637,success,
+What system do trees need to transport nutrients?,gemma3:1b,With RAG,1,1.0,1,True,7.294288399993093,success,
+What type of chains do unsaturated fatty acids have?,gemma3:1b,Without RAG,2,2.0,3,False,3.6435654000088107,success,
+What type of chains do unsaturated fatty acids have?,gemma3:1b,With RAG,3,3.0,3,True,7.595176099988748,success,
+What type of power is generated by splitting uranium atoms?,gemma3:1b,Without RAG,1,1.0,1,True,3.4485416999959853,success,
+What type of power is generated by splitting uranium atoms?,gemma3:1b,With RAG,1,1.0,1,True,5.947570100004668,success,
+When a binary acid only has one acidic hydrogen it is known as what?,gemma3:1b,Without RAG,2,2.0,4,False,4.3459857999987435,success,
+When a binary acid only has one acidic hydrogen it is known as what?,gemma3:1b,With RAG,2,2.0,4,False,7.330006300006062,success,
+What type of tissue makes up the brain and the nerves that connect the brain to all parts of the body?,gemma3:1b,Without RAG,4,4.0,4,True,5.957118800011813,success,
+What type of tissue makes up the brain and the nerves that connect the brain to all parts of the body?,gemma3:1b,With RAG,4,4.0,4,True,6.149775199999567,success,
+What is an organic compound that is the primary component of natural gas?,gemma3:1b,Without RAG,1,1.0,1,True,3.320373800001107,success,
+What is an organic compound that is the primary component of natural gas?,gemma3:1b,With RAG,2,2.0,1,False,6.7591578000137815,success,
+What is considered to be the most common intrusive igneous rock?,gemma3:1b,Without RAG,4,4.0,1,False,3.208913599999505,success,
+What is considered to be the most common intrusive igneous rock?,gemma3:1b,With RAG,4,4.0,1,False,5.222708299988881,success,

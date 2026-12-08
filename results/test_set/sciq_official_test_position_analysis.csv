@@ -1,0 +1,13 @@
+Model,Answer Position,Questions,Correct,Accuracy (%)
+Gemma 3:1B,A,244,191,78.28
+Gemma 3:1B,B,252,146,57.94
+Gemma 3:1B,C,237,204,86.08
+Gemma 3:1B,D,258,153,59.3
+Llama 3.2:1B,A,244,196,80.33
+Llama 3.2:1B,B,252,177,70.24
+Llama 3.2:1B,C,237,102,43.04
+Llama 3.2:1B,D,258,231,89.53
+Qwen 2.5:1.5B,A,244,223,91.39
+Qwen 2.5:1.5B,B,252,225,89.29
+Qwen 2.5:1.5B,C,237,194,81.86
+Qwen 2.5:1.5B,D,258,229,88.76

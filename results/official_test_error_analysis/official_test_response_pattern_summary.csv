@@ -1,0 +1,9 @@
+model,evaluation_method,response_pattern,records
+Gemma 3:1B,No-RAG,Parsed option letter,297
+Gemma 3:1B,RAG,Parsed option letter,322
+Llama 3.2:1B,No-RAG,Parsed option letter,285
+Llama 3.2:1B,RAG,Parsed option letter,397
+Llama 3.2:1B,RAG,Refusal,3
+Llama 3.2:1B,RAG,Unparsed response,1
+Qwen 2.5:1.5B,No-RAG,Parsed option letter,120
+Qwen 2.5:1.5B,RAG,Parsed option letter,107

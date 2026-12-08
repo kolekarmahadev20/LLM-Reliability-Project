@@ -1,0 +1,4 @@
+Model,Paired questions,Both correct,No-RAG only correct,RAG only correct,Both wrong,McNemar p-value,Holm-adjusted p-value,Significant (0.05)
+Gemma 3:1B,991,559,135,110,187,0.12502759619086448,0.25005519238172896,False
+Llama 3.2:1B,991,498,208,92,193,1.7735451023802044e-11,5.320635307140613e-11,True
+Qwen 2.5:1.5B,991,831,40,53,67,0.21315300096890785,0.25005519238172896,False

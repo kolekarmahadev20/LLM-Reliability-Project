@@ -1,0 +1,4 @@
+model,installed_size_mb
+gemma3:1b,806
+llama3.2:1b,1300
+qwen2.5:1.5b,986

@@ -1,0 +1,7 @@
+model,evaluation_method,total_predictions,mapped_predictions,unmapped_predictions,correct_predictions,mapping_correct_predictions,mapping_label_agreements,mapping_label_disagreements
+Gemma 3:1B,No-RAG,991,991,0,694,694,991,0
+Gemma 3:1B,RAG,991,991,0,669,669,991,0
+Llama 3.2:1B,No-RAG,991,991,0,706,706,991,0
+Llama 3.2:1B,RAG,991,987,4,590,590,991,0
+Qwen 2.5:1.5B,No-RAG,991,991,0,871,871,991,0
+Qwen 2.5:1.5B,RAG,991,991,0,884,884,991,0

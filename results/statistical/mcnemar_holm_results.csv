@@ -1,0 +1,4 @@
+model,original_correct_shuffled_wrong,original_wrong_shuffled_correct,discordant_pairs,p_value,holm_adjusted_p,significant
+llama3.2:1b,175,200,375,0.21515979655963358,0.6454793896789007,False
+gemma3:1b,174,189,363,0.462503242438092,0.925006484876184,False
+qwen2.5:1.5b,125,119,244,0.7489733086277905,0.925006484876184,False

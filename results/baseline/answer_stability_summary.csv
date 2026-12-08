@@ -1,0 +1,4 @@
+model,total_questions,same_answers,changed_answers,answer_stability_percent
+gemma3:1b,1000,339,661,33.9
+llama3.2:1b,1000,357,643,35.7
+qwen2.5:1.5b,1000,660,340,66.0

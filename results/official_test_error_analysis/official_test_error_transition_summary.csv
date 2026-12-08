@@ -1,0 +1,4 @@
+Model,Total questions,Both correct,RAG introduced an error,RAG corrected an error,Both incorrect
+Gemma 3:1B,991,559,135,110,187
+Llama 3.2:1B,991,498,208,92,193
+Qwen 2.5:1.5B,991,831,40,53,67

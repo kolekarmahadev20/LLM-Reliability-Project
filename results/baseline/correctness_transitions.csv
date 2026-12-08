@@ -1,0 +1,13 @@
+model,is_correct_original,is_correct_shuffled,question_count
+gemma3:1b,False,False,473
+gemma3:1b,False,True,189
+gemma3:1b,True,False,174
+gemma3:1b,True,True,164
+llama3.2:1b,False,False,447
+llama3.2:1b,False,True,200
+llama3.2:1b,True,False,175
+llama3.2:1b,True,True,178
+qwen2.5:1.5b,False,False,333
+qwen2.5:1.5b,False,True,119
+qwen2.5:1.5b,True,False,125
+qwen2.5:1.5b,True,True,423

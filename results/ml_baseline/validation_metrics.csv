@@ -1,0 +1,2 @@
+model,validation_questions,accuracy,macro_precision,macro_recall,macro_f1
+TF-IDF + Logistic Regression,1000,27.6,27.75,27.67,27.59

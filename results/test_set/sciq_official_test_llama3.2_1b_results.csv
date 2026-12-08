@@ -1,0 +1,1008 @@
+question_id,model,model_tag,expected_answer,predicted_answer,correct,raw_response,latency_seconds,status
+1,Llama 3.2:1B,llama3.2:1b,D,D,True,D,62.1814968585968,success
+2,Llama 3.2:1B,llama3.2:1b,D,D,True,D,12.394205331802368,success
+3,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.410448789596558,success
+4,Llama 3.2:1B,llama3.2:1b,A,A,True,A. elevation,6.069625377655029,success
+5,Llama 3.2:1B,llama3.2:1b,D,D,True,D,7.017101764678955,success
+6,Llama 3.2:1B,llama3.2:1b,C,D,False,D,12.968701601028442,success
+7,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.133784055709839,success
+8,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.218885898590088,success
+9,Llama 3.2:1B,llama3.2:1b,A,A,True,A. highly viscous,3.6229352951049805,success
+10,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.324571132659912,success
+11,Llama 3.2:1B,llama3.2:1b,C,B,False,B,4.416180849075317,success
+12,Llama 3.2:1B,llama3.2:1b,A,A,True,A. insects,5.840302467346191,success
+13,Llama 3.2:1B,llama3.2:1b,A,A,True,A. sediments,11.520264863967896,success
+14,Llama 3.2:1B,llama3.2:1b,D,D,True,D,9.066455602645874,success
+15,Llama 3.2:1B,llama3.2:1b,D,D,True,D,4.9696736335754395,success
+16,Llama 3.2:1B,llama3.2:1b,D,D,True,D,16.935885190963745,success
+17,Llama 3.2:1B,llama3.2:1b,C,A,False,A. beaks,10.853805303573608,success
+18,Llama 3.2:1B,llama3.2:1b,C,D,False,D,7.819695711135864,success
+19,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. Micas and quartz.",5.7482008934021,success
+20,Llama 3.2:1B,llama3.2:1b,C,C,True,C,16.083935499191284,success
+21,Llama 3.2:1B,llama3.2:1b,C,C,True,C,11.17656946182251,success
+22,Llama 3.2:1B,llama3.2:1b,A,A,True,A. plant,18.32995080947876,success
+23,Llama 3.2:1B,llama3.2:1b,C,D,False,D,24.066988945007324,success
+24,Llama 3.2:1B,llama3.2:1b,A,A,True,A. bone fractures,53.10843539237976,success
+25,Llama 3.2:1B,llama3.2:1b,D,B,False,B,4.826175928115845,success
+26,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.879272222518921,success
+27,Llama 3.2:1B,llama3.2:1b,B,B,True,B,4.245107650756836,success
+28,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8197619915008545,success
+29,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0440070629119873,success
+30,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8929355144500732,success
+31,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7623958587646484,success
+32,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.818755865097046,success
+33,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7485575675964355,success
+34,Llama 3.2:1B,llama3.2:1b,A,A,True,A. fight-or-flight,3.328190326690674,success
+35,Llama 3.2:1B,llama3.2:1b,A,A,True,A. vestibular system,3.279775857925415,success
+36,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.809516429901123,success
+37,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.822444438934326,success
+38,Llama 3.2:1B,llama3.2:1b,A,A,True,A. perennials,3.099573850631714,success
+39,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.8562374114990234,success
+40,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.791736602783203,success
+41,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.862457036972046,success
+42,Llama 3.2:1B,llama3.2:1b,B,A,False,The correct option is A. ionic bonds.,3.426084280014038,success
+43,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.0096449851989746,success
+44,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.903449058532715,success
+45,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.827148199081421,success
+46,Llama 3.2:1B,llama3.2:1b,B,A,False,A. tsunamis,3.255643844604492,success
+47,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8477468490600586,success
+48,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.873978853225708,success
+49,Llama 3.2:1B,llama3.2:1b,B,A,False,A. mutation,2.9848389625549316,success
+50,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9069695472717285,success
+51,Llama 3.2:1B,llama3.2:1b,A,A,True,A. analytical balance,3.321619987487793,success
+52,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.0173213481903076,success
+53,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.871309995651245,success
+54,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.866941213607788,success
+55,Llama 3.2:1B,llama3.2:1b,A,A,True,A. rods and cones,3.4676947593688965,success
+56,Llama 3.2:1B,llama3.2:1b,A,A,True,A. abiotic factors,3.4163215160369873,success
+57,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9104669094085693,success
+58,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.994569778442383,success
+59,Llama 3.2:1B,llama3.2:1b,A,A,True,A. central nervous,3.3084871768951416,success
+60,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.8320436477661133,success
+61,Llama 3.2:1B,llama3.2:1b,A,A,True,The correct option is A. pi bonds.,3.5307750701904297,success
+62,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8922784328460693,success
+63,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.953022003173828,success
+64,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.770190715789795,success
+65,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8230037689208984,success
+66,Llama 3.2:1B,llama3.2:1b,A,A,True,A. ovarian,3.227097988128662,success
+67,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8834261894226074,success
+69,Llama 3.2:1B,llama3.2:1b,B,A,False,A. gravity,3.11818790435791,success
+70,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,2.975741386413574,success
+71,Llama 3.2:1B,llama3.2:1b,A,A,True,A. a neutral one,3.6009578704833984,success
+72,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8586041927337646,success
+73,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9449303150177,success
+74,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9256203174591064,success
+75,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8719229698181152,success
+76,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.91819429397583,success
+77,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.067328453063965,success
+78,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.215771436691284,success
+79,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9764466285705566,success
+80,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,3.0141115188598633,success
+81,Llama 3.2:1B,llama3.2:1b,A,A,True,A. nucleus,2.916248321533203,success
+82,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.912745237350464,success
+83,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7783455848693848,success
+84,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.045595645904541,success
+85,Llama 3.2:1B,llama3.2:1b,D,D,True,D.,3.017397403717041,success
+86,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9381611347198486,success
+87,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.1698505878448486,success
+88,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.89216685295105,success
+89,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,2.87762451171875,success
+90,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9579131603240967,success
+91,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8395450115203857,success
+92,Llama 3.2:1B,llama3.2:1b,A,A,True,A. continental drift,3.146477460861206,success
+93,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.842643976211548,success
+94,Llama 3.2:1B,llama3.2:1b,A,A,True,A. tendons,3.0778894424438477,success
+95,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7314367294311523,success
+96,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9263956546783447,success
+97,Llama 3.2:1B,llama3.2:1b,A,A,True,A. energy,2.9637880325317383,success
+98,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.881195306777954,success
+99,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.996527910232544,success
+100,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9165291786193848,success
+101,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.837548017501831,success
+102,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.914903402328491,success
+103,Llama 3.2:1B,llama3.2:1b,C,A,False,A. newborn,3.0227396488189697,success
+104,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8816468715667725,success
+105,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.833883047103882,success
+106,Llama 3.2:1B,llama3.2:1b,A,A,True,A. kinetic,2.913510322570801,success
+107,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8474347591400146,success
+108,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8288848400115967,success
+109,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.836327314376831,success
+110,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.751918077468872,success
+111,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.884765625,success
+112,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.901730537414551,success
+113,Llama 3.2:1B,llama3.2:1b,A,A,True,A. genetic drift,3.3006935119628906,success
+114,Llama 3.2:1B,llama3.2:1b,A,A,True,A. implantation,3.095623731613159,success
+115,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.990668296813965,success
+116,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.065119504928589,success
+117,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.2198715209960938,success
+118,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.81695818901062,success
+119,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9895505905151367,success
+120,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9716291427612305,success
+121,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9535164833068848,success
+122,Llama 3.2:1B,llama3.2:1b,B,A,False,A. yearly,3.039255142211914,success
+123,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.927708148956299,success
+124,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.051567554473877,success
+126,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9794375896453857,success
+127,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9417831897735596,success
+128,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.0339577198028564,success
+129,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.163696765899658,success
+130,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.0804879665374756,success
+131,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.913958787918091,success
+132,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.334627389907837,success
+133,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.1698389053344727,success
+134,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.846719980239868,success
+135,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.19155216217041,success
+136,Llama 3.2:1B,llama3.2:1b,A,A,True,A. acid rain,3.298586130142212,success
+137,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8972227573394775,success
+138,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8948798179626465,success
+139,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9585039615631104,success
+140,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8677783012390137,success
+141,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.0991406440734863,success
+142,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9721083641052246,success
+143,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8920249938964844,success
+144,Llama 3.2:1B,llama3.2:1b,D,B,False,B,3.0917115211486816,success
+145,Llama 3.2:1B,llama3.2:1b,A,A,True,A. helicase,3.171926975250244,success
+146,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9980266094207764,success
+147,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.993997812271118,success
+148,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.907457113265991,success
+149,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.914121627807617,success
+150,Llama 3.2:1B,llama3.2:1b,A,A,True,A. domains,3.3041791915893555,success
+151,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8168249130249023,success
+152,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7919750213623047,success
+153,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.85520601272583,success
+154,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8563568592071533,success
+155,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0748965740203857,success
+156,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.897562026977539,success
+157,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8611104488372803,success
+158,Llama 3.2:1B,llama3.2:1b,A,A,True,A. orbit,3.149970293045044,success
+159,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.813048839569092,success
+160,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0535266399383545,success
+161,Llama 3.2:1B,llama3.2:1b,A,A,True,A. fungi,3.1641032695770264,success
+162,Llama 3.2:1B,llama3.2:1b,D,D,True,The correct answer is D.,3.5379600524902344,success
+163,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.1957366466522217,success
+164,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.998110294342041,success
+165,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.1273458003997803,success
+166,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.035339117050171,success
+167,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8945703506469727,success
+168,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.173198699951172,success
+169,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.83445143699646,success
+170,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.966078281402588,success
+171,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.012784481048584,success
+172,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8916845321655273,success
+173,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.3075942993164062,success
+174,Llama 3.2:1B,llama3.2:1b,D,D,True,D.,3.1032493114471436,success
+175,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.979644536972046,success
+176,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.1696856021881104,success
+177,Llama 3.2:1B,llama3.2:1b,C,C,True,C. cytosol,3.6115095615386963,success
+178,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.98573899269104,success
+179,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8795535564422607,success
+180,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.0010225772857666,success
+181,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0392649173736572,success
+182,Llama 3.2:1B,llama3.2:1b,A,A,True,A. digestion,3.1414315700531006,success
+183,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.2038516998291016,success
+184,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.863739252090454,success
+185,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.987189531326294,success
+186,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.976496696472168,success
+187,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8969357013702393,success
+188,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.8049795627593994,success
+189,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.1717984676361084,success
+190,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9129278659820557,success
+191,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.000511407852173,success
+192,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8463449478149414,success
+193,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.840310573577881,success
+194,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.060728073120117,success
+195,Llama 3.2:1B,llama3.2:1b,A,A,True,A. pericardial cavity,3.6205666065216064,success
+196,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.998873710632324,success
+197,Llama 3.2:1B,llama3.2:1b,C,A,False,A. crust,2.9517297744750977,success
+198,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.125917673110962,success
+199,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9609620571136475,success
+200,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.993361711502075,success
+201,Llama 3.2:1B,llama3.2:1b,C,B,False,B,3.4833199977874756,success
+202,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9741995334625244,success
+203,Llama 3.2:1B,llama3.2:1b,A,A,True,A. desiccation and predators,3.7546730041503906,success
+204,Llama 3.2:1B,llama3.2:1b,A,A,True,A. wind,2.988095760345459,success
+205,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.943233013153076,success
+206,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8321919441223145,success
+207,Llama 3.2:1B,llama3.2:1b,A,A,True,A. chromosomes,3.121169090270996,success
+208,Llama 3.2:1B,llama3.2:1b,A,A,True,A. marsupial,3.137531280517578,success
+209,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.009220600128174,success
+210,Llama 3.2:1B,llama3.2:1b,A,A,True,A. it increases it,3.2831757068634033,success
+211,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.848588705062866,success
+212,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.897024154663086,success
+213,Llama 3.2:1B,llama3.2:1b,A,A,True,The correct option is A. protons and electrons.,3.8370237350463867,success
+214,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9425199031829834,success
+215,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The lattice energy is usually the most important energy factor in determining the stability of ionic compounds.",4.603054523468018,success
+216,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.850975513458252,success
+217,Llama 3.2:1B,llama3.2:1b,D,B,False,B,3.0037593841552734,success
+218,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8933918476104736,success
+219,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9673874378204346,success
+220,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.768146276473999,success
+221,Llama 3.2:1B,llama3.2:1b,A,A,True,A. axis,3.46635103225708,success
+222,Llama 3.2:1B,llama3.2:1b,A,A,True,A. intraspecific competition,3.5133988857269287,success
+223,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.996770143508911,success
+224,Llama 3.2:1B,llama3.2:1b,A,A,True,A. light,3.101724147796631,success
+225,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9667351245880127,success
+226,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9386441707611084,success
+227,Llama 3.2:1B,llama3.2:1b,C,D,False,D. disperse,3.2077481746673584,success
+228,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8161306381225586,success
+229,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.0052075386047363,success
+230,Llama 3.2:1B,llama3.2:1b,A,A,True,A. concave lens,3.29398775100708,success
+231,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.913548231124878,success
+232,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8841938972473145,success
+233,Llama 3.2:1B,llama3.2:1b,A,A,True,A. increases,3.1478524208068848,success
+234,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9339609146118164,success
+235,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.0317747592926025,success
+236,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+Enzymes can catalyze up to several million reactions per minute.",4.237593412399292,success
+237,Llama 3.2:1B,llama3.2:1b,A,A,True,The correct option is A. neurons.,3.506741762161255,success
+238,Llama 3.2:1B,llama3.2:1b,B,C,False,The correct answer is C. two.,3.3835322856903076,success
+239,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.062495231628418,success
+240,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9117271900177,success
+241,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.002135992050171,success
+242,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.880298376083374,success
+243,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0082380771636963,success
+244,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.09940505027771,success
+245,Llama 3.2:1B,llama3.2:1b,C,B,False,The correct option is B. shell.,3.4815895557403564,success
+246,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0593018531799316,success
+247,Llama 3.2:1B,llama3.2:1b,A,A,True,A. kinetic energy,3.204378604888916,success
+248,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.0271832942962646,success
+249,Llama 3.2:1B,llama3.2:1b,B,A,False,A. both do,3.113882303237915,success
+250,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.0831570625305176,success
+251,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9925854206085205,success
+252,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.9933362007141113,success
+253,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.0186610221862793,success
+254,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.850956439971924,success
+255,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.843657970428467,success
+256,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.9188859462738037,success
+257,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8648362159729004,success
+258,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.856248378753662,success
+259,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8626630306243896,success
+260,Llama 3.2:1B,llama3.2:1b,A,D,False,D,3.060419797897339,success
+261,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.983287811279297,success
+262,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9082040786743164,success
+263,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7941346168518066,success
+264,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.0839951038360596,success
+265,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.929069995880127,success
+266,Llama 3.2:1B,llama3.2:1b,A,A,True,A. friction,3.021334648132324,success
+267,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.964052200317383,success
+268,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.051555871963501,success
+269,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8983006477355957,success
+270,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.804755449295044,success
+271,Llama 3.2:1B,llama3.2:1b,A,A,True,A. visible light,3.0838515758514404,success
+272,Llama 3.2:1B,llama3.2:1b,A,A,True,A. linnaean system,3.4331204891204834,success
+273,Llama 3.2:1B,llama3.2:1b,B,A,False,A. four meters,3.31595778465271,success
+274,Llama 3.2:1B,llama3.2:1b,A,A,True,A. solution,2.972020149230957,success
+275,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8827168941497803,success
+276,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8146026134490967,success
+277,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9264540672302246,success
+278,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.176448106765747,success
+279,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.0353827476501465,success
+280,Llama 3.2:1B,llama3.2:1b,B,A,False,A. gas,3.007004499435425,success
+281,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9226229190826416,success
+282,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8841681480407715,success
+283,Llama 3.2:1B,llama3.2:1b,A,A,True,A. biology,3.0028231143951416,success
+284,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.9087305068969727,success
+285,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,3.002729654312134,success
+286,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.905555248260498,success
+287,Llama 3.2:1B,llama3.2:1b,A,A,True,A. fungi,3.2728209495544434,success
+288,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.215282917022705,success
+289,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9396917819976807,success
+290,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.870535373687744,success
+291,Llama 3.2:1B,llama3.2:1b,A,A,True,A. metabolic pathway,3.3265695571899414,success
+292,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.245208978652954,success
+293,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.021949291229248,success
+294,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8611040115356445,success
+295,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.962430000305176,success
+296,Llama 3.2:1B,llama3.2:1b,A,A,True,A. vaginal secretions,3.2089996337890625,success
+297,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0624098777770996,success
+298,Llama 3.2:1B,llama3.2:1b,B,A,False,A. type,3.1126606464385986,success
+299,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.851851224899292,success
+300,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.991546392440796,success
+301,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.1912472248077393,success
+302,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.86122989654541,success
+303,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.913830041885376,success
+304,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9958159923553467,success
+305,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.2337231636047363,success
+306,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.893312692642212,success
+307,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.83471941947937,success
+308,Llama 3.2:1B,llama3.2:1b,A,D,False,D,3.29974627494812,success
+309,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.915682554244995,success
+310,Llama 3.2:1B,llama3.2:1b,A,A,True,A. amniota,3.2663681507110596,success
+311,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.873843193054199,success
+312,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.910586357116699,success
+313,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.8653523921966553,success
+314,Llama 3.2:1B,llama3.2:1b,C,A,False,A. 4 months,3.30454683303833,success
+315,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.865844249725342,success
+316,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.016770362854004,success
+317,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8578262329101562,success
+318,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0094821453094482,success
+320,Llama 3.2:1B,llama3.2:1b,A,A,True,A. exothermic,3.4292099475860596,success
+321,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.86210298538208,success
+322,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.949547290802002,success
+323,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.925539970397949,success
+324,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9179763793945312,success
+325,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.3411154747009277,success
+326,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9704318046569824,success
+327,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.990447521209717,success
+328,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9080302715301514,success
+329,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9192492961883545,success
+330,Llama 3.2:1B,llama3.2:1b,A,A,True,A. dissolved solute,3.2829952239990234,success
+331,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.5858700275421143,success
+332,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.923383951187134,success
+333,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.014599561691284,success
+334,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9275026321411133,success
+335,Llama 3.2:1B,llama3.2:1b,A,A,True,A. pressure,2.979660987854004,success
+336,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.853184223175049,success
+337,Llama 3.2:1B,llama3.2:1b,D,D,True,The correct answer is D. two.,3.349306344985962,success
+338,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9314019680023193,success
+339,Llama 3.2:1B,llama3.2:1b,A,A,True,A. tissue,2.97066330909729,success
+340,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7692019939422607,success
+341,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8272054195404053,success
+342,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9111838340759277,success
+343,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.860386610031128,success
+344,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.897707223892212,success
+345,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,2.8094482421875,success
+346,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct answer is C. protons.,3.2976644039154053,success
+347,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.8097684383392334,success
+348,Llama 3.2:1B,llama3.2:1b,A,A,True,A. scales,2.947885751724243,success
+349,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0802958011627197,success
+350,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.829885959625244,success
+351,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.6911089420318604,success
+352,Llama 3.2:1B,llama3.2:1b,B,A,False,A. natural,2.9518215656280518,success
+353,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,3.0392045974731445,success
+354,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8733971118927,success
+355,Llama 3.2:1B,llama3.2:1b,D,A,False,A. 75%,3.218897819519043,success
+356,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.81088924407959,success
+357,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8387722969055176,success
+358,Llama 3.2:1B,llama3.2:1b,D,D,True,D. shingles,2.9909939765930176,success
+359,Llama 3.2:1B,llama3.2:1b,A,A,True,A. solvent,2.947913646697998,success
+360,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7810792922973633,success
+361,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.7833609580993652,success
+362,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.9350907802581787,success
+363,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7238059043884277,success
+364,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8929030895233154,success
+365,Llama 3.2:1B,llama3.2:1b,A,A,True,A. four haploid cells,3.206993341445923,success
+366,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.846071720123291,success
+367,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7402219772338867,success
+368,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9009952545166016,success
+369,Llama 3.2:1B,llama3.2:1b,A,A,True,A. impermeable rock,3.1835901737213135,success
+370,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8620336055755615,success
+371,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.836063861846924,success
+372,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.190720319747925,success
+373,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.771764039993286,success
+374,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.883852958679199,success
+375,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.853536367416382,success
+376,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.786423683166504,success
+377,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.796837329864502,success
+378,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7690207958221436,success
+379,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7775914669036865,success
+380,Llama 3.2:1B,llama3.2:1b,A,A,True,A. hemodialysis,3.252931833267212,success
+381,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.828101396560669,success
+382,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C. cytosol.,3.3865017890930176,success
+383,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.789365768432617,success
+384,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.807465076446533,success
+385,Llama 3.2:1B,llama3.2:1b,A,A,True,A. microwaves,3.087704658508301,success
+386,Llama 3.2:1B,llama3.2:1b,A,A,True,The correct answer is A. right lobe.,3.502072811126709,success
+387,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8605763912200928,success
+388,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.774678945541382,success
+389,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,2.9053995609283447,success
+390,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.84352970123291,success
+391,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.807044744491577,success
+392,Llama 3.2:1B,llama3.2:1b,A,A,True,A. birds,2.9752297401428223,success
+393,Llama 3.2:1B,llama3.2:1b,C,D,False,The correct answer is D. 1.,3.312135696411133,success
+394,Llama 3.2:1B,llama3.2:1b,A,A,True,A. remission,2.942495584487915,success
+395,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.767364740371704,success
+396,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8055267333984375,success
+397,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.799561023712158,success
+398,Llama 3.2:1B,llama3.2:1b,A,A,True,A. alternation of generation,3.145491361618042,success
+399,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.770674705505371,success
+400,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.233691453933716,success
+401,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,2.8881850242614746,success
+402,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7502353191375732,success
+403,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.087282419204712,success
+404,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9039366245269775,success
+405,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.751253128051758,success
+406,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8997509479522705,success
+407,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.016268014907837,success
+408,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.787668228149414,success
+409,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.821949005126953,success
+410,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7003653049468994,success
+411,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. metals and nonmetals.",3.812757968902588,success
+412,Llama 3.2:1B,llama3.2:1b,A,A,True,"A,",2.832237958908081,success
+413,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.740853786468506,success
+414,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8179893493652344,success
+415,Llama 3.2:1B,llama3.2:1b,A,A,True,A. radio telescopes,3.2576823234558105,success
+416,Llama 3.2:1B,llama3.2:1b,A,A,True,A. dna,2.893541097640991,success
+417,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.718268632888794,success
+418,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.844587802886963,success
+419,Llama 3.2:1B,llama3.2:1b,A,A,True,A. base,2.9244561195373535,success
+420,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7407050132751465,success
+421,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.832897901535034,success
+422,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8132572174072266,success
+423,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.852952480316162,success
+424,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.970813512802124,success
+425,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7597103118896484,success
+426,Llama 3.2:1B,llama3.2:1b,A,A,True,A. homologous,3.2528738975524902,success
+427,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9372470378875732,success
+428,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,2.996347665786743,success
+429,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0407958030700684,success
+430,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8520941734313965,success
+431,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9525668621063232,success
+432,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,3.124347686767578,success
+433,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.299025297164917,success
+434,Llama 3.2:1B,llama3.2:1b,D,D,True,D. they are lower,3.237670421600342,success
+435,Llama 3.2:1B,llama3.2:1b,A,A,True,A. sexual reproduction,3.1183955669403076,success
+436,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.81213641166687,success
+437,Llama 3.2:1B,llama3.2:1b,C,A,False,A. rain,3.074650526046753,success
+438,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.965872287750244,success
+439,Llama 3.2:1B,llama3.2:1b,A,A,True,A. comets,3.2006919384002686,success
+440,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.9607532024383545,success
+441,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9469215869903564,success
+442,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8155100345611572,success
+443,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. solute and solvent.",3.872528076171875,success
+444,Llama 3.2:1B,llama3.2:1b,C,A,False,A. eight,2.896789312362671,success
+445,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct answer is C. electrons.,3.3687829971313477,success
+446,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8675200939178467,success
+447,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.806954860687256,success
+448,Llama 3.2:1B,llama3.2:1b,A,A,True,A. exothermic process,3.4243006706237793,success
+449,Llama 3.2:1B,llama3.2:1b,A,A,True,A. melatonin,3.152332067489624,success
+450,Llama 3.2:1B,llama3.2:1b,A,A,True,A. energy,2.9230291843414307,success
+451,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.034615993499756,success
+452,Llama 3.2:1B,llama3.2:1b,A,D,False,D,3.2835745811462402,success
+453,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8326256275177,success
+454,Llama 3.2:1B,llama3.2:1b,C,C,True,C. amino acid,3.064225912094116,success
+455,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.1652588844299316,success
+456,Llama 3.2:1B,llama3.2:1b,B,A,False,A. amino acids,3.03029203414917,success
+457,Llama 3.2:1B,llama3.2:1b,B,A,False,A. darwin,3.3567545413970947,success
+458,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8185107707977295,success
+459,Llama 3.2:1B,llama3.2:1b,A,A,True,A. organ,2.9864537715911865,success
+460,Llama 3.2:1B,llama3.2:1b,A,A,True,A. it will float,3.4018683433532715,success
+461,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8240392208099365,success
+462,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.082301378250122,success
+463,Llama 3.2:1B,llama3.2:1b,A,A,True,A. isotopes,3.085022449493408,success
+464,Llama 3.2:1B,llama3.2:1b,A,A,True,A. solvent,3.0076687335968018,success
+465,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.8139235973358154,success
+466,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.0313289165496826,success
+467,Llama 3.2:1B,llama3.2:1b,B,D,False,D. simple,3.045931100845337,success
+468,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.100008010864258,success
+469,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.837998151779175,success
+471,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9259486198425293,success
+472,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,3.083178997039795,success
+473,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.907926559448242,success
+474,Llama 3.2:1B,llama3.2:1b,A,A,True,A. proteins,2.9270951747894287,success
+475,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,3.0752811431884766,success
+476,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,2.900458574295044,success
+477,Llama 3.2:1B,llama3.2:1b,A,A,True,A. seamounts,3.3853888511657715,success
+478,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9639034271240234,success
+479,Llama 3.2:1B,llama3.2:1b,D,D,True,D. wave function,3.3338866233825684,success
+480,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9923558235168457,success
+481,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8891727924346924,success
+482,Llama 3.2:1B,llama3.2:1b,A,A,True,A. preventive vaccinations,3.0373950004577637,success
+483,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,2.894845962524414,success
+484,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9379725456237793,success
+485,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.956902027130127,success
+486,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.739015817642212,success
+487,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.766782522201538,success
+488,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.899121046066284,success
+489,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,2.934147357940674,success
+490,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.045213222503662,success
+491,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.850242853164673,success
+492,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.819361686706543,success
+493,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8265085220336914,success
+494,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.8867669105529785,success
+495,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8728580474853516,success
+496,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.0304393768310547,success
+497,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,2.8543195724487305,success
+498,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.986163377761841,success
+499,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.866877555847168,success
+500,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7949275970458984,success
+501,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9512455463409424,success
+502,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,3.16441011428833,success
+503,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8170700073242188,success
+504,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.809342384338379,success
+505,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8090925216674805,success
+506,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.955071449279785,success
+507,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7612547874450684,success
+508,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7553229331970215,success
+509,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7351884841918945,success
+510,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.819565773010254,success
+511,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.973503589630127,success
+512,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8326950073242188,success
+513,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.752824306488037,success
+514,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8830502033233643,success
+515,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9131855964660645,success
+516,Llama 3.2:1B,llama3.2:1b,D,D,True,D. producers,2.9580342769622803,success
+517,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8376946449279785,success
+518,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.016205072402954,success
+519,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.812832832336426,success
+520,Llama 3.2:1B,llama3.2:1b,C,A,False,"A
+
+The correct answer is A. Prokaryotic and eukaryotic.",4.163098573684692,success
+521,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8803322315216064,success
+522,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8753647804260254,success
+523,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8424437046051025,success
+524,Llama 3.2:1B,llama3.2:1b,A,A,True,A. biotic and abiotic,3.411428451538086,success
+525,Llama 3.2:1B,llama3.2:1b,A,A,True,A. genetic code,3.0804038047790527,success
+526,Llama 3.2:1B,llama3.2:1b,A,A,True,A. vaccine,3.0311965942382812,success
+528,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7941763401031494,success
+529,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.000481128692627,success
+530,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.0884811878204346,success
+531,Llama 3.2:1B,llama3.2:1b,A,A,True,A. capillary,3.044217586517334,success
+532,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.823758125305176,success
+533,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7653708457946777,success
+534,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.1738696098327637,success
+535,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7391233444213867,success
+536,Llama 3.2:1B,llama3.2:1b,B,A,False,A. stays the same,3.0670852661132812,success
+537,Llama 3.2:1B,llama3.2:1b,C,C,True,C. deceleration,3.2032241821289062,success
+538,Llama 3.2:1B,llama3.2:1b,A,A,True,A. vector,2.90818452835083,success
+539,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8913464546203613,success
+540,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.913612127304077,success
+541,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.779513359069824,success
+542,Llama 3.2:1B,llama3.2:1b,D,A,False,A. cool air mass,3.082139730453491,success
+543,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8686697483062744,success
+544,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7726831436157227,success
+545,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7936575412750244,success
+546,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8815531730651855,success
+547,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,2.8728013038635254,success
+548,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.922579765319824,success
+549,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.856494426727295,success
+550,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8822264671325684,success
+551,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.6943750381469727,success
+552,Llama 3.2:1B,llama3.2:1b,A,A,True,A. newton (n),3.3625845909118652,success
+553,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.857525110244751,success
+554,Llama 3.2:1B,llama3.2:1b,A,A,True,A. stem cells,3.14286208152771,success
+555,Llama 3.2:1B,llama3.2:1b,C,A,False,"A
+
+The correct answer is A. two percent.",3.5844480991363525,success
+556,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.97479248046875,success
+557,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.987924098968506,success
+558,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.86850905418396,success
+559,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.708831548690796,success
+560,Llama 3.2:1B,llama3.2:1b,B,A,False,A. steadily,2.8712806701660156,success
+561,Llama 3.2:1B,llama3.2:1b,C,A,False,A. vents it,3.0637168884277344,success
+562,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.010209560394287,success
+563,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9737865924835205,success
+564,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.7467448711395264,success
+565,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7845661640167236,success
+566,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.975518226623535,success
+567,Llama 3.2:1B,llama3.2:1b,B,A,False,The correct answer is A. 900.,3.3191041946411133,success
+568,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8709945678710938,success
+569,Llama 3.2:1B,llama3.2:1b,A,A,True,A. covalent,3.7729644775390625,success
+570,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.751560688018799,success
+571,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.879754066467285,success
+572,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.6848316192626953,success
+573,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8447234630584717,success
+574,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.949429512023926,success
+575,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.9539694786071777,success
+576,Llama 3.2:1B,llama3.2:1b,A,A,True,A. dna,2.9394161701202393,success
+577,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.809391975402832,success
+578,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7859859466552734,success
+579,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,2.9223594665527344,success
+580,Llama 3.2:1B,llama3.2:1b,A,A,True,A. abrasion,2.959272623062134,success
+581,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.8447718620300293,success
+582,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0136845111846924,success
+583,Llama 3.2:1B,llama3.2:1b,C,A,False,A. Every 48 hours,3.1410982608795166,success
+584,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8707995414733887,success
+585,Llama 3.2:1B,llama3.2:1b,C,A,False,A. reduce size and number of cells,3.480128288269043,success
+586,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.868269920349121,success
+587,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.814358711242676,success
+588,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8630549907684326,success
+589,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7723941802978516,success
+590,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.80303955078125,success
+591,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8125076293945312,success
+592,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.897115707397461,success
+593,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8878400325775146,success
+594,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.7909152507781982,success
+595,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,3.024542808532715,success
+596,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.867696762084961,success
+597,Llama 3.2:1B,llama3.2:1b,A,A,True,A. amoebozoans,3.4553487300872803,success
+598,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.850057363510132,success
+599,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8529934883117676,success
+600,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8129398822784424,success
+601,Llama 3.2:1B,llama3.2:1b,A,A,True,A. one,2.864316701889038,success
+602,Llama 3.2:1B,llama3.2:1b,A,A,True,A. 6,3.005220413208008,success
+603,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.732776165008545,success
+604,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8479409217834473,success
+605,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.858240842819214,success
+606,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.777500629425049,success
+607,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.7876064777374268,success
+608,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7467737197875977,success
+609,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9608559608459473,success
+610,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.854264974594116,success
+611,Llama 3.2:1B,llama3.2:1b,A,A,True,A. monotreme,3.063131332397461,success
+612,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.804584264755249,success
+613,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.6956329345703125,success
+614,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.7071869373321533,success
+615,Llama 3.2:1B,llama3.2:1b,B,A,False,A. frames,2.899380922317505,success
+616,Llama 3.2:1B,llama3.2:1b,A,A,True,A. potential energy,3.0156848430633545,success
+617,Llama 3.2:1B,llama3.2:1b,B,B,True,B.,2.8849072456359863,success
+618,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.762969732284546,success
+619,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7685303688049316,success
+620,Llama 3.2:1B,llama3.2:1b,A,C,False,C,2.75791597366333,success
+621,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.1295506954193115,success
+622,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.697844982147217,success
+623,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8940064907073975,success
+624,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.2996439933776855,success
+625,Llama 3.2:1B,llama3.2:1b,A,A,True,A. camouflage,2.84261417388916,success
+626,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7457449436187744,success
+627,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.7138638496398926,success
+628,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.7507734298706055,success
+629,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.770524501800537,success
+630,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.7119534015655518,success
+631,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.835904598236084,success
+632,Llama 3.2:1B,llama3.2:1b,A,A,True,A. oxygen,2.974595308303833,success
+633,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.726935386657715,success
+634,Llama 3.2:1B,llama3.2:1b,A,A,True,A. two,3.0054783821105957,success
+635,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9164466857910156,success
+636,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7377326488494873,success
+637,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.777280569076538,success
+638,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8767216205596924,success
+639,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.844214677810669,success
+640,Llama 3.2:1B,llama3.2:1b,A,A,True,A. solute,3.143672227859497,success
+641,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.9482243061065674,success
+642,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7442502975463867,success
+643,Llama 3.2:1B,llama3.2:1b,A,C,False,The correct answer is C.,3.151704788208008,success
+644,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8610029220581055,success
+645,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.79581880569458,success
+646,Llama 3.2:1B,llama3.2:1b,C,A,False,A. chlorophyll,3.0954296588897705,success
+647,Llama 3.2:1B,llama3.2:1b,A,A,True,A. pole,2.907538414001465,success
+648,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.919551134109497,success
+649,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,2.878700017929077,success
+650,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7766764163970947,success
+651,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7567031383514404,success
+652,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.7983648777008057,success
+653,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7675423622131348,success
+654,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8781721591949463,success
+655,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8099617958068848,success
+656,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7600815296173096,success
+657,Llama 3.2:1B,llama3.2:1b,A,A,True,A. ventricle,3.0937023162841797,success
+658,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7986083030700684,success
+659,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.0183234214782715,success
+661,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7569949626922607,success
+662,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8375020027160645,success
+663,Llama 3.2:1B,llama3.2:1b,A,A,True,A. the cochlea,3.1262004375457764,success
+664,Llama 3.2:1B,llama3.2:1b,C,C,True,C. auxin,3.108520984649658,success
+665,Llama 3.2:1B,llama3.2:1b,A,A,True,A correct answer is A. an ovary.,3.404750347137451,success
+666,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.842606544494629,success
+667,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.782522439956665,success
+668,Llama 3.2:1B,llama3.2:1b,C,D,False,D. added,2.8349111080169678,success
+669,Llama 3.2:1B,llama3.2:1b,A,A,True,A. carbohydrates,2.903791666030884,success
+670,Llama 3.2:1B,llama3.2:1b,A,A,True,A. scales,2.9253478050231934,success
+671,Llama 3.2:1B,llama3.2:1b,A,A,True,A. heart,2.869185209274292,success
+672,Llama 3.2:1B,llama3.2:1b,A,A,True,A. simple,2.907637357711792,success
+673,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.816657781600952,success
+674,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7658462524414062,success
+675,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.747248888015747,success
+676,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.7622146606445312,success
+677,Llama 3.2:1B,llama3.2:1b,B,A,False,A. earth,2.972266674041748,success
+678,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.77038311958313,success
+679,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8950657844543457,success
+680,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.7926700115203857,success
+681,Llama 3.2:1B,llama3.2:1b,C,C,True,C. solids,2.93315052986145,success
+682,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.763577699661255,success
+683,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.783179998397827,success
+684,Llama 3.2:1B,llama3.2:1b,D,A,False,A. at one-two locations,3.1354410648345947,success
+685,Llama 3.2:1B,llama3.2:1b,A,A,True,A. galaxies,2.8710038661956787,success
+686,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7532899379730225,success
+687,Llama 3.2:1B,llama3.2:1b,D,D,True,D. mechanical,2.848914623260498,success
+688,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.85278582572937,success
+689,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,3.3994140625,success
+690,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9092159271240234,success
+691,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.3097777366638184,success
+692,Llama 3.2:1B,llama3.2:1b,A,A,True,A. by dna ligase,3.4961888790130615,success
+693,Llama 3.2:1B,llama3.2:1b,A,D,False,D. mirrors,3.035097360610962,success
+694,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8354201316833496,success
+695,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.960247039794922,success
+696,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.855863571166992,success
+697,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.2312192916870117,success
+698,Llama 3.2:1B,llama3.2:1b,A,A,True,A. orbitals,3.2507669925689697,success
+699,Llama 3.2:1B,llama3.2:1b,D,B,False,The correct answer is B. current.,3.846644401550293,success
+700,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8544201850891113,success
+701,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.963636636734009,success
+702,Llama 3.2:1B,llama3.2:1b,B,B,True,B.,3.0580663681030273,success
+703,Llama 3.2:1B,llama3.2:1b,A,A,True,A. small intestine,3.0416247844696045,success
+704,Llama 3.2:1B,llama3.2:1b,A,A,True,A. uv light,3.0611977577209473,success
+705,Llama 3.2:1B,llama3.2:1b,B,A,False,The correct option is A. Seven.,3.440830945968628,success
+706,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7929513454437256,success
+707,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.1336612701416016,success
+708,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.900751829147339,success
+709,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8579039573669434,success
+710,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.933135747909546,success
+711,Llama 3.2:1B,llama3.2:1b,D,A,False,A. bacteria,3.256539821624756,success
+712,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8147616386413574,success
+713,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.0699310302734375,success
+714,Llama 3.2:1B,llama3.2:1b,A,A,True,A. electrochemical process,3.222856044769287,success
+715,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,2.826920509338379,success
+716,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9720780849456787,success
+717,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.91377854347229,success
+718,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8334131240844727,success
+720,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8833577632904053,success
+721,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.997601270675659,success
+722,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8543803691864014,success
+723,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.8664112091064453,success
+724,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0987119674682617,success
+725,Llama 3.2:1B,llama3.2:1b,C,A,False,A. coefficients,2.967977285385132,success
+726,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.806943893432617,success
+727,Llama 3.2:1B,llama3.2:1b,D,D,True,D. nuclear,2.947768211364746,success
+728,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.759302854537964,success
+729,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C.,3.339890480041504,success
+730,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.9074931144714355,success
+731,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.9240822792053223,success
+732,Llama 3.2:1B,llama3.2:1b,A,A,True,A. cancer,3.0683434009552,success
+733,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7569479942321777,success
+734,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.838693857192993,success
+735,Llama 3.2:1B,llama3.2:1b,A,A,True,A. muscle,3.1307601928710938,success
+736,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+Deterministic equations are the two simplest models of population growth, which describe the rate of change in the size of a population over time.",5.306670665740967,success
+737,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.83559250831604,success
+738,Llama 3.2:1B,llama3.2:1b,B,A,False,A. electricity,2.9477248191833496,success
+739,Llama 3.2:1B,llama3.2:1b,A,A,True,A. hydrogen bonding,3.0257787704467773,success
+740,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9189352989196777,success
+741,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,3.098980188369751,success
+742,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7777013778686523,success
+743,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.859328508377075,success
+744,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8656575679779053,success
+745,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.888338565826416,success
+746,Llama 3.2:1B,llama3.2:1b,A,A,True,A. abdomen,3.064807653427124,success
+747,Llama 3.2:1B,llama3.2:1b,C,C,True,C. axis,2.9064440727233887,success
+748,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.858433485031128,success
+749,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.806424379348755,success
+750,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.909834861755371,success
+751,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.134202718734741,success
+752,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.824923276901245,success
+753,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8198091983795166,success
+754,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.8682663440704346,success
+755,Llama 3.2:1B,llama3.2:1b,A,A,True,A. safety precaution,3.154233455657959,success
+756,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C. pH.,3.366377353668213,success
+757,Llama 3.2:1B,llama3.2:1b,A,A,True,A. white blood cells,3.2769320011138916,success
+758,Llama 3.2:1B,llama3.2:1b,A,A,True,A. leaves,2.9467687606811523,success
+759,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.811387300491333,success
+760,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.881484270095825,success
+761,Llama 3.2:1B,llama3.2:1b,A,A,True,A. hand,3.043684482574463,success
+762,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8005294799804688,success
+763,Llama 3.2:1B,llama3.2:1b,A,A,True,A. chloroplasts,3.242419958114624,success
+764,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8394205570220947,success
+765,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.8305485248565674,success
+766,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.9365110397338867,success
+767,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.9087915420532227,success
+768,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.7777047157287598,success
+769,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.936105966567993,success
+770,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.866058826446533,success
+771,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.109779119491577,success
+772,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7753560543060303,success
+773,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.8903567790985107,success
+774,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.8442070484161377,success
+775,Llama 3.2:1B,llama3.2:1b,B,A,False,A. no treatment needed,3.3773374557495117,success
+776,Llama 3.2:1B,llama3.2:1b,A,A,True,A. as decomposers,3.1765482425689697,success
+777,Llama 3.2:1B,llama3.2:1b,A,A,True,A. logistic growth,3.084055185317993,success
+778,Llama 3.2:1B,llama3.2:1b,C,C,True,C. meninges,3.1222331523895264,success
+779,Llama 3.2:1B,llama3.2:1b,A,A,True,A. move,3.0472793579101562,success
+780,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.8254494667053223,success
+781,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.813401937484741,success
+782,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9394261837005615,success
+783,Llama 3.2:1B,llama3.2:1b,A,A,True,A. transform plate boundary,3.3334360122680664,success
+784,Llama 3.2:1B,llama3.2:1b,A,A,True,A. friction,2.8926055431365967,success
+785,Llama 3.2:1B,llama3.2:1b,A,A,True,A. lymph capillaries,3.291425943374634,success
+786,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,2.8707480430603027,success
+787,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.854280471801758,success
+788,Llama 3.2:1B,llama3.2:1b,A,A,True,A. solvent,3.1366138458251953,success
+789,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8056857585906982,success
+790,Llama 3.2:1B,llama3.2:1b,A,A,True,A. flowers,2.9310953617095947,success
+791,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8702383041381836,success
+792,Llama 3.2:1B,llama3.2:1b,B,A,False,A. stable,3.078859567642212,success
+793,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9789397716522217,success
+794,Llama 3.2:1B,llama3.2:1b,B,B,True,The correct answer is B. two.,3.3780789375305176,success
+795,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.7918479442596436,success
+796,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.7539637088775635,success
+797,Llama 3.2:1B,llama3.2:1b,A,D,False,D,3.0788300037384033,success
+798,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9395413398742676,success
+799,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.9676201343536377,success
+800,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.916886568069458,success
+801,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.034271240234375,success
+802,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0623888969421387,success
+803,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.97111177444458,success
+804,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0091514587402344,success
+805,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8718454837799072,success
+806,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9304933547973633,success
+807,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.876455068588257,success
+808,Llama 3.2:1B,llama3.2:1b,D,A,False,The correct option is A. prime.,3.5375118255615234,success
+809,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.0404045581817627,success
+810,Llama 3.2:1B,llama3.2:1b,A,A,True,A. heredity,3.2357802391052246,success
+811,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.835639238357544,success
+812,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.949202537536621,success
+813,Llama 3.2:1B,llama3.2:1b,A,A,True,A. complex placenta,3.395020008087158,success
+814,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8810932636260986,success
+815,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9101686477661133,success
+816,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,2.926483631134033,success
+817,Llama 3.2:1B,llama3.2:1b,D,D,True,D. condense,3.075575590133667,success
+818,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.0318703651428223,success
+819,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.954423666000366,success
+820,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.846743583679199,success
+821,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8188164234161377,success
+822,Llama 3.2:1B,llama3.2:1b,A,B,False,B,2.9066789150238037,success
+823,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8755898475646973,success
+824,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.906951904296875,success
+825,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9723713397979736,success
+826,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,2.936185836791992,success
+827,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,3.495816707611084,success
+828,Llama 3.2:1B,llama3.2:1b,A,A,True,A. open and globular,3.451805591583252,success
+829,Llama 3.2:1B,llama3.2:1b,A,A,True,A. pollinators,3.3305532932281494,success
+830,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.950296401977539,success
+831,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.9667139053344727,success
+832,Llama 3.2:1B,llama3.2:1b,A,D,False,D. resist weight,3.5125043392181396,success
+833,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.9717230796813965,success
+834,Llama 3.2:1B,llama3.2:1b,A,A,True,A. membrane,3.1930153369903564,success
+835,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9598515033721924,success
+836,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.0119876861572266,success
+837,Llama 3.2:1B,llama3.2:1b,A,A,True,A. sensory nerve cells,3.1441328525543213,success
+838,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.115671396255493,success
+839,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0085768699645996,success
+840,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.954606294631958,success
+841,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9135782718658447,success
+842,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.056642770767212,success
+843,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.2344815731048584,success
+844,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.1368892192840576,success
+845,Llama 3.2:1B,llama3.2:1b,A,D,False,D,3.033172845840454,success
+846,Llama 3.2:1B,llama3.2:1b,A,A,True,A. sperm,3.464992046356201,success
+847,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,3.031947135925293,success
+848,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.1737759113311768,success
+849,Llama 3.2:1B,llama3.2:1b,D,D,True,The correct option is D.,3.573688268661499,success
+850,Llama 3.2:1B,llama3.2:1b,B,B,True,B. octet rule,3.346248149871826,success
+851,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.070721387863159,success
+852,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.314011812210083,success
+853,Llama 3.2:1B,llama3.2:1b,A,D,False,D. learned,3.1962881088256836,success
+854,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.874274730682373,success
+855,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.1462550163269043,success
+856,Llama 3.2:1B,llama3.2:1b,D,D,True,D.,3.133704423904419,success
+857,Llama 3.2:1B,llama3.2:1b,C,D,False,D,3.0782558917999268,success
+858,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.1537082195281982,success
+859,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.962794065475464,success
+860,Llama 3.2:1B,llama3.2:1b,A,A,True,A. active glaciers,3.2477598190307617,success
+861,Llama 3.2:1B,llama3.2:1b,A,A,True,A. carbon,3.1157913208007812,success
+862,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0075275897979736,success
+863,Llama 3.2:1B,llama3.2:1b,A,A,True,A. the liver,3.1261303424835205,success
+864,Llama 3.2:1B,llama3.2:1b,A,D,False,D. neutral,3.115539312362671,success
+865,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,3.0432791709899902,success
+866,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9542977809906006,success
+867,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9656364917755127,success
+868,Llama 3.2:1B,llama3.2:1b,A,A,True,A. electricity,3.1208062171936035,success
+869,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,3.0297937393188477,success
+870,Llama 3.2:1B,llama3.2:1b,A,D,False,D,2.988420248031616,success
+871,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.1873321533203125,success
+872,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9518680572509766,success
+873,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.878103256225586,success
+874,Llama 3.2:1B,llama3.2:1b,A,A,True,A. plants,3.184872627258301,success
+875,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.001803398132324,success
+876,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.310333728790283,success
+877,Llama 3.2:1B,llama3.2:1b,B,B,True,B. scientific skepticism,4.184043645858765,success
+878,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.104745864868164,success
+879,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.991297721862793,success
+880,Llama 3.2:1B,llama3.2:1b,A,A,True,A. north and south,3.2583463191986084,success
+881,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8475241661071777,success
+882,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.843048334121704,success
+883,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9688310623168945,success
+884,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.883787155151367,success
+886,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.182281494140625,success
+887,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.144580125808716,success
+888,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9025192260742188,success
+889,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9041671752929688,success
+890,Llama 3.2:1B,llama3.2:1b,A,A,True,A. decomposers,3.3737480640411377,success
+891,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0072274208068848,success
+892,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.866129159927368,success
+893,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,3.3413665294647217,success
+894,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.8534095287323,success
+895,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.0289785861968994,success
+896,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.388385772705078,success
+897,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.0508930683135986,success
+898,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.943049192428589,success
+899,Llama 3.2:1B,llama3.2:1b,B,A,False,A. symbiosis,3.3310728073120117,success
+900,Llama 3.2:1B,llama3.2:1b,A,A,True,A. kinetic theory,3.1930720806121826,success
+901,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.958493947982788,success
+902,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.945256233215332,success
+903,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.993281126022339,success
+904,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.95393967628479,success
+905,Llama 3.2:1B,llama3.2:1b,D,B,False,B,2.95996356010437,success
+906,Llama 3.2:1B,llama3.2:1b,A,A,True,A. hydrogen,2.957233190536499,success
+907,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9728260040283203,success
+908,Llama 3.2:1B,llama3.2:1b,A,A,True,A. porous,3.2217280864715576,success
+909,Llama 3.2:1B,llama3.2:1b,C,A,False,A. energy,3.3309686183929443,success
+910,Llama 3.2:1B,llama3.2:1b,A,A,True,A. tetrahedral,3.2189178466796875,success
+911,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9492838382720947,success
+912,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.9507124423980713,success
+913,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.862309455871582,success
+914,Llama 3.2:1B,llama3.2:1b,A,A,True,A. orbit the earth,3.297213315963745,success
+915,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.0012309551239014,success
+916,Llama 3.2:1B,llama3.2:1b,C,A,False,A. water,2.9597675800323486,success
+917,Llama 3.2:1B,llama3.2:1b,A,A,True,A - ideal,3.003507614135742,success
+918,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9359118938446045,success
+919,Llama 3.2:1B,llama3.2:1b,B,A,False,A. six,3.1696038246154785,success
+920,Llama 3.2:1B,llama3.2:1b,D,D,True,D. energy,3.233097553253174,success
+921,Llama 3.2:1B,llama3.2:1b,A,D,False,D,3.4483373165130615,success
+922,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.8461740016937256,success
+923,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9342634677886963,success
+924,Llama 3.2:1B,llama3.2:1b,A,A,True,A. slowly,3.0456302165985107,success
+925,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.88757586479187,success
+926,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.077535390853882,success
+928,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.8688483238220215,success
+929,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.9533612728118896,success
+930,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.958427667617798,success
+931,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.039039373397827,success
+932,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.1537206172943115,success
+933,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.1446127891540527,success
+934,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.0484049320220947,success
+935,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.0467967987060547,success
+936,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.017932891845703,success
+937,Llama 3.2:1B,llama3.2:1b,C,C,True,C,2.9027087688446045,success
+938,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.8816986083984375,success
+939,Llama 3.2:1B,llama3.2:1b,B,A,False,A. psychology,3.053040027618408,success
+940,Llama 3.2:1B,llama3.2:1b,C,A,False,A. earth,3.089754343032837,success
+941,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.901256561279297,success
+942,Llama 3.2:1B,llama3.2:1b,A,D,False,D,3.3379909992218018,success
+943,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9489288330078125,success
+944,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.1736671924591064,success
+945,Llama 3.2:1B,llama3.2:1b,D,B,False,B,3.6609013080596924,success
+946,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0425868034362793,success
+947,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.4008758068084717,success
+948,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.899202585220337,success
+949,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.662424087524414,success
+950,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.919278144836426,success
+951,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.1111843585968018,success
+952,Llama 3.2:1B,llama3.2:1b,D,B,False,The correct answer is B. 3.,3.5816729068756104,success
+953,Llama 3.2:1B,llama3.2:1b,A,A,True,A. metamorphosis,3.3876776695251465,success
+954,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9486165046691895,success
+955,Llama 3.2:1B,llama3.2:1b,B,A,False,A. cells,3.355419397354126,success
+956,Llama 3.2:1B,llama3.2:1b,A,A,True,A. temperature,3.111586809158325,success
+957,Llama 3.2:1B,llama3.2:1b,A,A,True,A. going dormant,3.4382452964782715,success
+958,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9316389560699463,success
+959,Llama 3.2:1B,llama3.2:1b,B,A,False,A. eating plants or sediments,3.581031322479248,success
+960,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.996349811553955,success
+961,Llama 3.2:1B,llama3.2:1b,C,B,False,B,3.2041678428649902,success
+962,Llama 3.2:1B,llama3.2:1b,A,A,True,A. formula,3.0626745223999023,success
+963,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.948307514190674,success
+964,Llama 3.2:1B,llama3.2:1b,A,A,True,A. oviparous,3.403998374938965,success
+965,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.031043291091919,success
+966,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.2746009826660156,success
+967,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.9254796504974365,success
+968,Llama 3.2:1B,llama3.2:1b,C,A,False,A. evolution,3.2254583835601807,success
+969,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.117067575454712,success
+970,Llama 3.2:1B,llama3.2:1b,B,B,True,B,2.957413673400879,success
+971,Llama 3.2:1B,llama3.2:1b,C,B,False,B,2.7976841926574707,success
+972,Llama 3.2:1B,llama3.2:1b,B,D,False,D,2.970214366912842,success
+973,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9516918659210205,success
+974,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9988722801208496,success
+975,Llama 3.2:1B,llama3.2:1b,A,A,True,A. electromagnetic,4.304145097732544,success
+976,Llama 3.2:1B,llama3.2:1b,A,A,True,A. blood type,4.098237991333008,success
+977,Llama 3.2:1B,llama3.2:1b,A,B,False,B,3.5707590579986572,success
+978,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.995800018310547,success
+979,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9212207794189453,success
+980,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.1004085540771484,success
+981,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.4578192234039307,success
+982,Llama 3.2:1B,llama3.2:1b,A,A,True,A. electrons,3.051567792892456,success
+983,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8769874572753906,success
+984,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9502012729644775,success
+985,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.609659194946289,success
+986,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.5122852325439453,success
+987,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,3.5914928913116455,success
+988,Llama 3.2:1B,llama3.2:1b,B,D,False,D,3.8314223289489746,success
+989,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.8436925411224365,success
+990,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.528028726577759,success
+991,Llama 3.2:1B,llama3.2:1b,A,A,True,A. photosynthesis,3.4855847358703613,success
+992,Llama 3.2:1B,llama3.2:1b,A,A,True,A. blood pressure,3.1767702102661133,success
+993,Llama 3.2:1B,llama3.2:1b,D,D,True,D,3.0109925270080566,success
+994,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.9068987369537354,success
+995,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.038505792617798,success
+996,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.9532930850982666,success
+997,Llama 3.2:1B,llama3.2:1b,D,D,True,D,2.8914647102355957,success
+998,Llama 3.2:1B,llama3.2:1b,C,A,False,A. living thing,3.1527106761932373,success
+999,Llama 3.2:1B,llama3.2:1b,C,D,False,D,2.820396661758423,success
+1000,Llama 3.2:1B,llama3.2:1b,C,C,True,C,3.166928291320801,success

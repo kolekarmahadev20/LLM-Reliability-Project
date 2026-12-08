@@ -1,0 +1,521 @@
+question_id,model,predicted_answer,correct_answer,correct,response_time,model_response,status
+0,llama3.2:1b,B,B,True,18.666544675827026,The correct option is B.,success
+1,llama3.2:1b,B,B,True,30.514363765716553,The correct option is B.,success
+2,llama3.2:1b,D,D,True,7.5354180335998535,D,success
+3,llama3.2:1b,D,D,True,3.581547260284424,The correct option is D. population.,success
+4,llama3.2:1b,A,A,True,3.3567755222320557,The correct option is A. enzymes.,success
+5,llama3.2:1b,B,C,False,3.0268094539642334,B,success
+6,llama3.2:1b,C,C,True,3.835160970687866,The correct option is C. microlensing.,success
+7,llama3.2:1b,B,B,True,3.475111484527588,The correct answer is B. grounding.,success
+8,llama3.2:1b,A,A,True,3.418998956680298,The correct option is A. matter.,success
+9,llama3.2:1b,A,D,False,3.4935152530670166,The correct option is A. homes.,success
+10,llama3.2:1b,A,A,True,3.532768726348877,The correct option is A. pseudopods.,success
+11,llama3.2:1b,A,B,False,3.6097214221954346,The correct option is A. One.,success
+12,llama3.2:1b,D,D,True,3.46826171875,The correct option is D. nucleus.,success
+13,llama3.2:1b,B,D,False,3.299705743789673,The correct option is B.,success
+14,llama3.2:1b,B,B,True,3.6470141410827637,The correct option is B. suspension.,success
+15,llama3.2:1b,A,A,True,3.572786569595337,The correct option is A.,success
+16,llama3.2:1b,C,C,True,3.45865535736084,The correct option is C.,success
+17,llama3.2:1b,D,D,True,3.1610798835754395,D,success
+18,llama3.2:1b,D,D,True,4.020246505737305,The correct answer is D. critical density.,success
+19,llama3.2:1b,A,A,True,2.9972567558288574,A. embryo,success
+20,llama3.2:1b,A,B,False,3.4867942333221436,The correct option is A. genes.,success
+21,llama3.2:1b,B,B,True,3.9400250911712646,The correct option is B.,success
+22,llama3.2:1b,C,C,True,3.456031084060669,The correct option is C. ammonia.,success
+23,llama3.2:1b,D,D,True,5.035303831100464,"The correct answer is D. energy.
+
+Ultraviolet light has higher frequencies and shorter wavelengths than visible light, which means it has more energy.",success
+24,llama3.2:1b,D,D,True,3.5961828231811523,The correct option is D. digestive system.,success
+25,llama3.2:1b,D,D,True,3.394995927810669,The correct option is D.,success
+26,llama3.2:1b,C,C,True,3.6379640102386475,The correct option is C. adhesion.,success
+27,llama3.2:1b,A,A,True,3.7184948921203613,The correct option is A. twice a year.,success
+28,llama3.2:1b,D,D,True,4.004560470581055,The correct option is D. covalent bonds.,success
+29,llama3.2:1b,C,D,False,3.3088204860687256,The correct option is C. location.,success
+30,llama3.2:1b,A,A,True,3.665580987930298,The correct answer is A. the sinuses.,success
+31,llama3.2:1b,D,D,True,3.2841031551361084,D,success
+32,llama3.2:1b,B,D,False,3.452207326889038,The correct option is B.,success
+33,llama3.2:1b,C,C,True,6.643675804138184,"The correct answer is C. half.
+
+In sexual reproduction, plants pass on half of their alleles to their offspring. This is because each parent contributes one allele to the offspring, and the offspring inherits one allele from each parent.",success
+34,llama3.2:1b,A,B,False,3.4035069942474365,The correct option is A. kinetic.,success
+35,llama3.2:1b,A,D,False,3.4968814849853516,The correct option is A. light.,success
+36,llama3.2:1b,B,B,True,3.568056106567383,The correct option is B.,success
+37,llama3.2:1b,B,C,False,3.661726474761963,B,success
+38,llama3.2:1b,A,B,False,3.7813353538513184,The correct option is A. deductive logic.,success
+39,llama3.2:1b,A,A,True,3.3115479946136475,The correct option is A. mechanical.,success
+40,llama3.2:1b,D,D,True,2.989950656890869,D,success
+41,llama3.2:1b,A,A,True,3.6247947216033936,The correct option is A. nonvascular.,success
+42,llama3.2:1b,C,C,True,3.6373579502105713,The correct option is C. immune response.,success
+43,llama3.2:1b,A,A,True,3.60709285736084,The correct answer is A. magnetic field.,success
+44,llama3.2:1b,B,B,True,2.9033894538879395,B,success
+45,llama3.2:1b,D,C,False,3.738403081893921,The correct option is D. atomic mass.,success
+46,llama3.2:1b,D,D,True,3.6125385761260986,The correct option is D. electrons.,success
+47,llama3.2:1b,A,A,True,3.4739270210266113,The correct option is A. gas.,success
+48,llama3.2:1b,B,B,True,3.0962703227996826,B,success
+49,llama3.2:1b,D,D,True,3.2195770740509033,D,success
+50,llama3.2:1b,C,C,True,3.685482978820801,The correct option is C. negative feedback.,success
+51,llama3.2:1b,A,A,True,3.6844191551208496,The correct option is A. oxygen.,success
+52,llama3.2:1b,D,D,True,3.553748369216919,The correct option is D. antibodies.,success
+53,llama3.2:1b,A,A,True,3.539785861968994,The correct answer is A. green.,success
+54,llama3.2:1b,A,A,True,3.4220261573791504,A. biotechnology,success
+55,llama3.2:1b,D,D,True,3.675595283508301,The correct option is D. incomplete or complete.,success
+56,llama3.2:1b,C,B,False,3.4278481006622314,The correct option is C. magnetic.,success
+57,llama3.2:1b,C,C,True,3.4682488441467285,The correct option is C. density.,success
+58,llama3.2:1b,A,A,True,3.6785671710968018,The correct option is A. glycolysis.,success
+59,llama3.2:1b,D,B,False,4.82114052772522,"The correct answer is D. velocity.
+
+One-dimensional sinusoidal waves are characterized by their wavelength, frequency, and velocity.",success
+60,llama3.2:1b,D,D,True,2.9777133464813232,D,success
+61,llama3.2:1b,A,A,True,3.835144519805908,The correct option is A. chordates.,success
+62,llama3.2:1b,C,C,True,3.809861421585083,The correct option is C. oncolytic viruses.,success
+63,llama3.2:1b,A,A,True,3.480134963989258,The correct option is A. vascular.,success
+64,llama3.2:1b,B,B,True,3.4536244869232178,The correct option is B.,success
+65,llama3.2:1b,A,A,True,3.5200650691986084,The correct option is A. sea animals.,success
+66,llama3.2:1b,A,A,True,3.350796699523926,A. amphibians,success
+67,llama3.2:1b,A,D,False,3.869946241378784,The correct answer is A. lower.,success
+68,llama3.2:1b,A,A,True,3.698838233947754,The correct option is A. matter.,success
+69,llama3.2:1b,D,D,True,3.1272761821746826,D,success
+70,llama3.2:1b,A,D,False,3.644786834716797,The correct option is A. surface tension.,success
+71,llama3.2:1b,A,A,True,3.493213415145874,A. homeostasis,success
+72,llama3.2:1b,D,C,False,3.365528106689453,The correct option is D. ones.,success
+73,llama3.2:1b,C,C,True,3.5942482948303223,The correct option is C. chromosomes.,success
+74,llama3.2:1b,C,A,False,3.2938125133514404,The correct option is C. pH.,success
+75,llama3.2:1b,C,C,True,3.452953338623047,The correct answer is C. polar.,success
+76,llama3.2:1b,B,B,True,3.066739797592163,B,success
+77,llama3.2:1b,A,A,True,3.853144407272339,The correct answer is A. hydrogen (h).,success
+78,llama3.2:1b,B,B,True,3.0225226879119873,B,success
+79,llama3.2:1b,A,A,True,3.348083257675171,A. angle of incidence,success
+80,llama3.2:1b,A,A,True,3.7690162658691406,The correct option is A. movement.,success
+81,llama3.2:1b,B,B,True,3.4237821102142334,B,success
+82,llama3.2:1b,C,C,True,3.4342241287231445,The correct option is C.,success
+83,llama3.2:1b,A,C,False,3.965724229812622,The correct option is A. floods.,success
+84,llama3.2:1b,B,B,True,3.12919545173645,B,success
+85,llama3.2:1b,D,D,True,3.140873670578003,D,success
+86,llama3.2:1b,C,C,True,5.100509405136108,The correct option is C. global warming.,success
+87,llama3.2:1b,A,A,True,4.243420600891113,The correct option is A. reproductive.,success
+88,llama3.2:1b,A,A,True,3.27987003326416,A. nuclear power,success
+89,llama3.2:1b,B,B,True,3.6165244579315186,The correct option is B. gases.,success
+90,llama3.2:1b,B,B,True,3.0106329917907715,B,success
+91,llama3.2:1b,A,A,True,3.579699993133545,The correct option is A. function.,success
+92,llama3.2:1b,C,C,True,3.4955685138702393,The correct option is C.,success
+93,llama3.2:1b,C,C,True,4.6507790088653564,The correct answer is C. thermal energy.,success
+94,llama3.2:1b,A,A,True,4.186803102493286,The correct option is A. bloodsucking apparatuses.,success
+95,llama3.2:1b,C,C,True,3.375993013381958,The correct option is C.,success
+96,llama3.2:1b,C,C,True,3.805100679397583,The correct option is C. carbohydrates.,success
+97,llama3.2:1b,A,A,True,3.7566983699798584,The correct answer is A. vertebal column.,success
+98,llama3.2:1b,A,B,False,3.560387134552002,The correct option is A. the small tissue.,success
+99,llama3.2:1b,B,C,False,3.6624345779418945,The correct option is B. cell wall.,success
+100,llama3.2:1b,C,C,True,4.7063610553741455,The correct option is C. adenosine triphosphate (ATP).,success
+101,llama3.2:1b,B,B,True,3.3717384338378906,The correct option is B.,success
+102,llama3.2:1b,C,C,True,3.793182373046875,The correct option is C. amino acids.,success
+103,llama3.2:1b,B,B,True,3.7552506923675537,The correct answer is B. suspension feeders.,success
+104,llama3.2:1b,D,D,True,3.768282651901245,The correct option is D. alloy.,success
+105,llama3.2:1b,B,B,True,3.5144612789154053,The correct option is B. plants.,success
+106,llama3.2:1b,C,C,True,3.4763898849487305,The correct option is C.,success
+107,llama3.2:1b,D,D,True,3.854992151260376,The correct option is D. x and y.,success
+108,llama3.2:1b,C,C,True,3.9690561294555664,The correct answer is C. secondary pollutant.,success
+109,llama3.2:1b,A,C,False,3.7123470306396484,The correct option is A. nervous system.,success
+110,llama3.2:1b,D,D,True,3.40608286857605,D,success
+111,llama3.2:1b,B,B,True,3.5549824237823486,The correct option is B. plants.,success
+112,llama3.2:1b,D,D,True,3.791337251663208,The correct option is D. evaporation.,success
+113,llama3.2:1b,A,D,False,3.8205912113189697,The correct answer is A. scorching.,success
+114,llama3.2:1b,A,A,True,3.0698740482330322,A. shrinking,success
+115,llama3.2:1b,D,D,True,3.4107179641723633,The correct option is D.,success
+116,llama3.2:1b,A,C,False,3.899442195892334,The correct answer is A.,success
+117,llama3.2:1b,A,D,False,3.7856273651123047,The correct option is A. oxygen and rainfall.,success
+118,llama3.2:1b,C,C,True,3.614555597305298,The correct option is C. carbon compounds.,success
+119,llama3.2:1b,D,D,True,3.838738203048706,The correct option is D. range.,success
+120,llama3.2:1b,A,C,False,4.5483105182647705,The correct option is A. Decrease body fat.,success
+121,llama3.2:1b,A,A,True,3.673546075820923,The correct option is A. aerobic.,success
+122,llama3.2:1b,A,A,True,3.5340077877044678,The correct option is A.,success
+123,llama3.2:1b,B,B,True,3.8861851692199707,The correct option is B. radioisotopes.,success
+124,llama3.2:1b,B,B,True,3.7374660968780518,The correct answer is B. wavelength.,success
+125,llama3.2:1b,B,B,True,3.553088903427124,The correct answer is B.,success
+126,llama3.2:1b,B,B,True,3.624539375305176,The correct option is B.,success
+127,llama3.2:1b,B,B,True,4.018841028213501,The correct option is B. gluconeogenesis.,success
+128,llama3.2:1b,A,A,True,3.137052297592163,A. fossils,success
+129,llama3.2:1b,D,D,True,3.161830186843872,D,success
+130,llama3.2:1b,C,C,True,3.6195755004882812,The correct option is C. convection.,success
+131,llama3.2:1b,B,B,True,3.5604190826416016,The correct option is B. extensive.,success
+132,llama3.2:1b,A,A,True,4.4187681674957275,The correct option is A. human papilloma virus.,success
+133,llama3.2:1b,D,D,True,3.547189950942993,The correct option is D.,success
+134,llama3.2:1b,B,B,True,3.0782272815704346,B.,success
+135,llama3.2:1b,A,A,True,3.610605239868164,The correct option is A. stroma.,success
+136,llama3.2:1b,D,D,True,3.0480728149414062,D,success
+137,llama3.2:1b,D,B,False,3.546067237854004,The correct option is D. ions.,success
+138,llama3.2:1b,D,D,True,3.240309953689575,D. nervous tissue,success
+139,llama3.2:1b,B,B,True,3.376718044281006,The correct option is B. wind.,success
+140,llama3.2:1b,D,D,True,3.7796590328216553,The correct option is D. lymph nodes.,success
+141,llama3.2:1b,B,B,True,3.050370693206787,B,success
+142,llama3.2:1b,D,D,True,2.990046739578247,D,success
+143,llama3.2:1b,A,D,False,3.5444955825805664,The correct answer is A. correlation.,success
+144,llama3.2:1b,B,B,True,3.551270008087158,The correct option is B.,success
+145,llama3.2:1b,C,C,True,3.1428539752960205,C,success
+146,llama3.2:1b,A,D,False,3.9131956100463867,The correct option is A. logarithmic growth.,success
+147,llama3.2:1b,D,C,False,3.30729341506958,D,success
+148,llama3.2:1b,B,B,True,3.078899621963501,B,success
+149,llama3.2:1b,C,C,True,3.315892219543457,The correct option is C.,success
+150,llama3.2:1b,B,C,False,3.7902958393096924,The correct option is B.,success
+151,llama3.2:1b,D,D,True,3.472184419631958,The correct option is D.,success
+152,llama3.2:1b,D,D,True,3.021390676498413,D,success
+153,llama3.2:1b,D,D,True,3.3542630672454834,The correct option is D.,success
+154,llama3.2:1b,A,A,True,3.230752468109131,A. population growth,success
+155,llama3.2:1b,A,A,True,3.2625036239624023,A. cell walls,success
+156,llama3.2:1b,A,A,True,3.8883159160614014,The correct option is A. purines.,success
+157,llama3.2:1b,A,A,True,3.7085325717926025,The correct answer is A. stable.,success
+158,llama3.2:1b,A,A,True,3.8236639499664307,The correct answer is A. apoprotein.,success
+159,llama3.2:1b,C,C,True,3.4587934017181396,The correct answer is C. force.,success
+160,llama3.2:1b,C,C,True,3.6185991764068604,The correct option is C.,success
+161,llama3.2:1b,D,D,True,3.5242855548858643,The correct option is D.,success
+162,llama3.2:1b,C,C,True,3.647606611251831,The correct option is C. gills.,success
+163,llama3.2:1b,D,D,True,3.0126898288726807,D,success
+164,llama3.2:1b,C,C,True,3.4762964248657227,The correct answer is C. thermal.,success
+165,llama3.2:1b,B,A,False,3.5243847370147705,The correct option is B. mixture.,success
+166,llama3.2:1b,B,B,True,3.59912371635437,The correct answer is B. conduction rate.,success
+167,llama3.2:1b,D,D,True,3.460406541824341,The correct answer is D. energy.,success
+168,llama3.2:1b,D,D,True,4.268057584762573,The correct option is D. eukaryotic.,success
+169,llama3.2:1b,C,C,True,3.7020857334136963,The correct option is C. catalysis.,success
+170,llama3.2:1b,A,A,True,3.7191364765167236,The correct option is A. activation.,success
+171,llama3.2:1b,B,D,False,3.446709156036377,The correct option is B. pink.,success
+172,llama3.2:1b,B,B,True,4.353822469711304,The correct option is B. chloroplasts.,success
+173,llama3.2:1b,D,D,True,3.5577001571655273,The correct option is D. evolution.,success
+174,llama3.2:1b,A,D,False,3.929734468460083,The correct option is A. CompoundCellular.,success
+175,llama3.2:1b,D,D,True,3.7452170848846436,The correct option is D. suture.,success
+176,llama3.2:1b,B,D,False,3.3158981800079346,The correct option is B. carbon.,success
+177,llama3.2:1b,A,A,True,3.6789422035217285,The correct option is A. nonrenewable.,success
+178,llama3.2:1b,C,C,True,3.6243417263031006,The correct option is C. magnetosphere.,success
+179,llama3.2:1b,B,B,True,2.970280170440674,B,success
+180,llama3.2:1b,B,B,True,3.002558946609497,B,success
+181,llama3.2:1b,D,A,False,5.950437068939209,"The correct answer is D. fats.
+
+Glyceraldehyde and glyceric acid are both derivatives of glycerol, which is a biochemical intermediate in the metabolism of fats.",success
+182,llama3.2:1b,A,C,False,3.6234686374664307,The correct answer is A. ground dropping.,success
+183,llama3.2:1b,D,D,True,2.931530475616455,D,success
+184,llama3.2:1b,A,A,True,3.340195417404175,A. fossil,success
+185,llama3.2:1b,C,C,True,3.579338550567627,The correct option is C. cardiovascular.,success
+186,llama3.2:1b,D,D,True,8.221451759338379,"The correct answer is D. electrons.
+
+Each atom, including F, has a tendency to gain, lose, or share electrons to achieve a stable electronic configuration. In the case of F, it has one bonding pair and three lone pairs, which are a result of its tendency to gain one electron to achieve a noble gas configuration.",success
+187,llama3.2:1b,D,D,True,3.773906946182251,The correct answer is D. ultraviolet.,success
+188,llama3.2:1b,D,D,True,3.776717185974121,The correct option is D. hertz.,success
+189,llama3.2:1b,B,B,True,3.3733012676239014,The correct option is B.,success
+190,llama3.2:1b,D,D,True,3.7936925888061523,The correct option is D. valence electrons.,success
+191,llama3.2:1b,B,B,True,3.6710782051086426,The correct option is B. aufbau principle.,success
+192,llama3.2:1b,A,A,True,3.7219722270965576,The correct option is A. the nucleolus.,success
+193,llama3.2:1b,D,D,True,3.6335158348083496,The correct option is D.,success
+194,llama3.2:1b,D,D,True,3.4835879802703857,The correct option is D.,success
+195,llama3.2:1b,D,D,True,2.9835703372955322,D,success
+196,llama3.2:1b,A,C,False,3.398737907409668,The correct option is A.,success
+197,llama3.2:1b,B,B,True,2.960222005844116,B,success
+198,llama3.2:1b,A,D,False,3.663250207901001,The correct option is A.,success
+199,llama3.2:1b,C,C,True,3.8177332878112793,The correct option is C. pharmacogenomics.,success
+200,llama3.2:1b,D,B,False,3.327327251434326,D,success
+201,llama3.2:1b,B,B,True,3.57089900970459,The correct answer is B. terminal speed.,success
+202,llama3.2:1b,A,D,False,3.0788559913635254,A.,success
+203,llama3.2:1b,D,D,True,2.8909051418304443,D,success
+204,llama3.2:1b,C,A,False,3.591989755630493,The correct option is C. touch.,success
+205,llama3.2:1b,A,A,True,3.667102098464966,The correct answer is A. laca.,success
+206,llama3.2:1b,A,B,False,3.5683257579803467,The correct option is A. latitude and longitude.,success
+207,llama3.2:1b,B,B,True,3.288895845413208,B,success
+208,llama3.2:1b,C,C,True,3.6129329204559326,The correct option is C. connective tissue.,success
+209,llama3.2:1b,D,D,True,2.915785789489746,D,success
+210,llama3.2:1b,A,A,True,3.377235174179077,The correct option is A. carbohydrates.,success
+211,llama3.2:1b,A,D,False,3.9254326820373535,The correct option is A. a nuclear catalyst.,success
+212,llama3.2:1b,D,D,True,3.505821466445923,The correct option is D.,success
+213,llama3.2:1b,A,A,True,4.204180955886841,The correct option is A. cell ' s metabolism.,success
+214,llama3.2:1b,D,B,False,4.747129440307617,D,success
+215,llama3.2:1b,D,D,True,4.208983898162842,D,success
+216,llama3.2:1b,A,A,True,4.036344766616821,The correct option is A. existing ones.,success
+217,llama3.2:1b,B,B,True,513.9678733348846,The correct option is B. fossil fuels.,success
+218,llama3.2:1b,A,A,True,4.812417268753052,A. photosynthesis,success
+219,llama3.2:1b,B,B,True,3.5034070014953613,The correct option is B. salts.,success
+220,llama3.2:1b,A,A,True,3.8636960983276367,The correct option is A.,success
+221,llama3.2:1b,A,A,True,3.699173927307129,The correct answer is A. starch.,success
+222,llama3.2:1b,A,A,True,4.956147193908691,The correct answer is A. igneous.,success
+223,llama3.2:1b,A,D,False,4.4677979946136475,The correct option is A. DNA.,success
+224,llama3.2:1b,A,A,True,3.5842196941375732,The correct answer is A. electrons.,success
+225,llama3.2:1b,B,B,True,4.233585596084595,The correct option is B. nucleotides.,success
+226,llama3.2:1b,C,C,True,6.063295125961304,The correct option is C. atom.,success
+227,llama3.2:1b,B,B,True,3.7511682510375977,The correct option is B. matter.,success
+228,llama3.2:1b,D,D,True,4.0246031284332275,The correct option is D.,success
+229,llama3.2:1b,A,C,False,3.6237869262695312,The correct option is A. microorganisms.,success
+230,llama3.2:1b,A,A,True,3.9562299251556396,The correct option is A. water-resistant properties.,success
+231,llama3.2:1b,B,B,True,3.714340925216675,The correct answer is B. wave frequency.,success
+232,llama3.2:1b,A,A,True,3.660893678665161,The correct option is A.,success
+233,llama3.2:1b,A,A,True,4.503102779388428,The correct option is A. plant seeds.,success
+234,llama3.2:1b,A,A,True,4.195171594619751,The correct option is A. dispersion.,success
+235,llama3.2:1b,C,C,True,4.118506193161011,C,success
+236,llama3.2:1b,B,B,True,4.724362373352051,The correct option is B. in the blood.,success
+237,llama3.2:1b,A,A,True,3.696251153945923,The correct answer is A. zero.,success
+238,llama3.2:1b,B,B,True,3.531076431274414,The correct option is B. species.,success
+239,llama3.2:1b,B,B,True,4.191969633102417,The correct option is B. herbivores.,success
+240,llama3.2:1b,A,A,True,3.2471861839294434,A. wetland,success
+241,llama3.2:1b,D,D,True,3.90531587600708,The correct option is D. oxygen.,success
+242,llama3.2:1b,A,C,False,3.762004852294922,The correct answer is A.,success
+243,llama3.2:1b,B,C,False,3.7421438694000244,The correct option is B. stationary phase.,success
+244,llama3.2:1b,C,C,True,3.5272233486175537,The correct option is C. reactions.,success
+245,llama3.2:1b,A,B,False,3.703275442123413,The correct answer is A. gravity.,success
+246,llama3.2:1b,C,C,True,3.39475679397583,The correct option is C. oogenesis.,success
+247,llama3.2:1b,C,C,True,3.7104034423828125,The correct option is C. water table.,success
+248,llama3.2:1b,D,D,True,3.7042224407196045,D. resistance,success
+249,llama3.2:1b,B,A,False,3.335233211517334,The correct option is B. membrane.,success
+250,llama3.2:1b,B,B,True,3.7216169834136963,The correct answer is B. electric conductors.,success
+251,llama3.2:1b,A,A,True,3.751129627227783,A.,success
+252,llama3.2:1b,A,A,True,3.1930124759674072,A. barometer,success
+253,llama3.2:1b,B,B,True,3.6389689445495605,The correct option is B. nuclides.,success
+254,llama3.2:1b,A,D,False,3.6694929599761963,The correct answer is A. too much only.,success
+255,llama3.2:1b,B,B,True,3.482271432876587,The correct option is B. valence electrons.,success
+256,llama3.2:1b,C,C,True,3.7054202556610107,The correct option is C.,success
+257,llama3.2:1b,A,A,True,3.3573827743530273,The correct answer is A. neutron.,success
+258,llama3.2:1b,B,B,True,2.878026247024536,B,success
+259,llama3.2:1b,C,C,True,3.5350215435028076,The correct option is C. blood vessels.,success
+260,llama3.2:1b,A,A,True,3.389055013656616,The correct option is A. semiconductor.,success
+261,llama3.2:1b,B,B,True,3.6519217491149902,The correct option is B. theoretical yield.,success
+262,llama3.2:1b,C,D,False,3.862581968307495,The correct option is C. defensive.,success
+263,llama3.2:1b,C,C,True,3.7585201263427734,The correct answer is C. external energy sources.,success
+264,llama3.2:1b,D,D,True,4.178128004074097,D. autotrophs,success
+265,llama3.2:1b,B,B,True,3.5179214477539062,The correct option is B. diffusion.,success
+266,llama3.2:1b,A,A,True,4.477036952972412,The correct option is A. breathing rate.,success
+267,llama3.2:1b,B,B,True,5.508987665176392,The correct answer is B. electron distribution.,success
+268,llama3.2:1b,A,A,True,5.007277488708496,A. entropy,success
+269,llama3.2:1b,A,C,False,6.7607262134552,"The correct answer is A. fructose or triglycerides.
+
+Excess proteins are converted into glucose or fructose, which can then be used by the body for energy or stored as fat.",success
+270,llama3.2:1b,B,B,True,3.7415456771850586,The correct answer is B. transverse wave.,success
+271,llama3.2:1b,D,D,True,3.5504965782165527,The correct option is D.,success
+272,llama3.2:1b,C,C,True,3.358330726623535,The correct option is C.,success
+273,llama3.2:1b,B,B,True,3.4371602535247803,The correct option is B.,success
+274,llama3.2:1b,A,A,True,3.563051462173462,The correct option is A. mid-ocean.,success
+275,llama3.2:1b,B,B,True,3.125859022140503,B,success
+276,llama3.2:1b,C,C,True,3.238741874694824,The correct option is C.,success
+277,llama3.2:1b,A,B,False,3.578403949737549,The correct option is A. vacuoles.,success
+278,llama3.2:1b,D,D,True,3.5699806213378906,The correct option is D. malleability.,success
+279,llama3.2:1b,A,A,True,3.268648386001587,The correct option is A. carbon.,success
+280,llama3.2:1b,A,D,False,3.3277699947357178,The correct option is A. five.,success
+281,llama3.2:1b,B,D,False,2.873929262161255,B,success
+282,llama3.2:1b,D,D,True,3.402778148651123,The correct option is D. temperature.,success
+283,llama3.2:1b,A,A,True,3.2835428714752197,The correct option is A. magnitude.,success
+284,llama3.2:1b,B,B,True,3.6167635917663574,The correct answer is B. lewis base.,success
+285,llama3.2:1b,A,D,False,3.4665329456329346,The correct option is A. vibrational.,success
+286,llama3.2:1b,D,C,False,3.592198133468628,D,success
+287,llama3.2:1b,A,A,True,3.386976718902588,The correct option is A. ice.,success
+288,llama3.2:1b,D,D,True,3.4393506050109863,The correct option is D.,success
+289,llama3.2:1b,A,B,False,3.6681790351867676,The correct option is A. birds and wind.,success
+290,llama3.2:1b,C,B,False,3.4590659141540527,The correct option is C. cancellation.,success
+291,llama3.2:1b,D,A,False,3.7492804527282715,D,success
+292,llama3.2:1b,C,C,True,4.139423131942749,The correct option is C.,success
+293,llama3.2:1b,A,A,True,3.2693252563476562,A. potential energy,success
+294,llama3.2:1b,D,D,True,4.065918922424316,D,success
+295,llama3.2:1b,D,A,False,3.375945806503296,The correct option is D. molecules.,success
+296,llama3.2:1b,D,D,True,3.324662446975708,The correct option is D.,success
+297,llama3.2:1b,D,D,True,4.053545951843262,The correct option is D.,success
+298,llama3.2:1b,D,D,True,4.086048364639282,The correct answer is D.,success
+299,llama3.2:1b,D,D,True,3.9762251377105713,D,success
+300,llama3.2:1b,D,D,True,3.9991650581359863,The correct option is D.,success
+301,llama3.2:1b,B,B,True,4.734270095825195,The correct option is B. replace another in a molecule.,success
+302,llama3.2:1b,C,C,True,6.216935396194458,"The correct answer is C. decreases.
+
+As a cell grows in size, its efficiency decreases due to the increased surface area to volume ratio, which can lead to a decrease in cell function and overall performance.",success
+303,llama3.2:1b,C,C,True,3.8484439849853516,The correct option is C. prefrontal cortex.,success
+304,llama3.2:1b,A,A,True,3.896378755569458,The correct option is A. catalytic converters.,success
+305,llama3.2:1b,B,B,True,3.4919161796569824,The correct option is B. vertebrates.,success
+306,llama3.2:1b,A,A,True,3.9230170249938965,The correct option is A. asexual reproduction.,success
+307,llama3.2:1b,A,B,False,3.667374849319458,The correct option is A. skeletal system.,success
+308,llama3.2:1b,B,B,True,3.7756481170654297,The correct answer is B. two neutrons.,success
+309,llama3.2:1b,C,C,True,3.5114781856536865,The correct option is C. solid state.,success
+310,llama3.2:1b,C,C,True,3.5921854972839355,The correct option is C. transform plate boundary.,success
+311,llama3.2:1b,A,A,True,3.475620746612549,The correct option is A. svs.,success
+312,llama3.2:1b,D,D,True,3.3695223331451416,The correct option is D. gas.,success
+313,llama3.2:1b,A,A,True,3.3160088062286377,The correct option is A.,success
+314,llama3.2:1b,A,A,True,3.6574666500091553,The correct option is A. three.,success
+315,llama3.2:1b,C,C,True,3.771804094314575,The correct answer is C. ethmoid.,success
+316,llama3.2:1b,B,B,True,3.246288299560547,The correct option is B.,success
+317,llama3.2:1b,C,C,True,3.5157630443573,The correct option is C. gas exchange.,success
+318,llama3.2:1b,C,C,True,3.698070764541626,The correct answer is C. ectothermy.,success
+319,llama3.2:1b,A,A,True,3.5137345790863037,The correct answer is A. sleep.,success
+320,llama3.2:1b,A,D,False,3.5790085792541504,The correct answer is A. applied research.,success
+321,llama3.2:1b,A,D,False,3.5679709911346436,The correct option is A. alkenes.,success
+322,llama3.2:1b,B,B,True,3.5335135459899902,The correct option is B. genes.,success
+323,llama3.2:1b,B,B,True,3.4696991443634033,The correct option is B. lobes.,success
+324,llama3.2:1b,C,C,True,3.7037007808685303,The correct option is C. form follows function.,success
+325,llama3.2:1b,D,D,True,3.1041007041931152,D,success
+326,llama3.2:1b,C,C,True,3.3876187801361084,The correct option is C.,success
+327,llama3.2:1b,B,B,True,2.8953890800476074,B,success
+328,llama3.2:1b,A,C,False,4.409089088439941,The correct option is A. Broken Chains.,success
+329,llama3.2:1b,A,C,False,3.111839532852173,A. physiology,success
+330,llama3.2:1b,A,A,True,3.0463101863861084,A. rusting,success
+331,llama3.2:1b,B,D,False,3.492828845977783,The correct option is B.,success
+332,llama3.2:1b,C,C,True,3.6612820625305176,The correct option is C. fly.,success
+333,llama3.2:1b,A,A,True,3.121025323867798,A. methane,success
+334,llama3.2:1b,D,D,True,3.339931011199951,The correct option is D.,success
+335,llama3.2:1b,C,C,True,4.128129720687866,The correct option is C. alkaline earth metals.,success
+336,llama3.2:1b,B,D,False,3.637448310852051,The correct option is B. division.,success
+337,llama3.2:1b,D,D,True,3.1360442638397217,D,success
+338,llama3.2:1b,D,D,True,3.1726038455963135,D,success
+339,llama3.2:1b,B,B,True,3.8703083992004395,The correct option is B. functions.,success
+340,llama3.2:1b,C,C,True,3.8476831912994385,The correct option is C. biosphere.,success
+341,llama3.2:1b,B,B,True,3.0504565238952637,B,success
+342,llama3.2:1b,A,A,True,3.8194990158081055,The correct answer is A. visible.,success
+343,llama3.2:1b,C,C,True,3.3518974781036377,The correct option is C.,success
+344,llama3.2:1b,A,A,True,3.4658303260803223,The correct option is A. meiosis.,success
+345,llama3.2:1b,D,D,True,6.333282947540283,"The correct option is D. lymphocyte.
+
+The binding of an antigen receptor to an epitope initiates events that activate the lymphocyte, which is a type of white blood cell that plays a key role in the immune system.",success
+346,llama3.2:1b,B,B,True,3.444969654083252,The correct option is B. desynchronized.,success
+347,llama3.2:1b,A,B,False,3.358238458633423,The correct answer is A. downward.,success
+348,llama3.2:1b,B,C,False,4.002665281295776,The correct option is B. protons.,success
+349,llama3.2:1b,C,C,True,3.499483346939087,The correct option is C. pressure.,success
+350,llama3.2:1b,A,A,True,3.622447967529297,The correct option is A. final position.,success
+351,llama3.2:1b,D,D,True,3.405397891998291,The correct option is D. mixture.,success
+352,llama3.2:1b,B,B,True,2.9408767223358154,B,success
+353,llama3.2:1b,A,A,True,3.212888717651367,A. thermodynamics,success
+354,llama3.2:1b,B,B,True,3.5043656826019287,The correct option is B. chromosome.,success
+355,llama3.2:1b,A,A,True,3.5191080570220947,The correct option is A. food allergies.,success
+356,llama3.2:1b,D,D,True,2.9980480670928955,D,success
+357,llama3.2:1b,C,D,False,2.916652202606201,C,success
+358,llama3.2:1b,B,B,True,3.5427513122558594,The correct option is B.,success
+359,llama3.2:1b,A,A,True,3.5606629848480225,The correct option is A. calories.,success
+360,llama3.2:1b,A,C,False,3.8790829181671143,The correct answer is A. cuticle.,success
+361,llama3.2:1b,C,C,True,3.409872531890869,The correct option is C.,success
+362,llama3.2:1b,A,A,True,3.509646415710449,The correct option is A. evolution.,success
+363,llama3.2:1b,D,D,True,3.6988015174865723,The correct option is D.,success
+364,llama3.2:1b,D,D,True,3.5858047008514404,The correct option is D.,success
+365,llama3.2:1b,D,D,True,4.032709121704102,The correct option is D.,success
+366,llama3.2:1b,D,D,True,3.267500877380371,The correct option is D.,success
+367,llama3.2:1b,B,B,True,3.0120716094970703,B,success
+368,llama3.2:1b,B,B,True,3.6127827167510986,The correct option is B. global winds.,success
+369,llama3.2:1b,A,A,True,3.2449727058410645,A. reproductive system,success
+370,llama3.2:1b,B,B,True,2.9353039264678955,B,success
+371,llama3.2:1b,B,B,True,3.4419400691986084,The correct option is B. amino.,success
+372,llama3.2:1b,B,B,True,3.12931752204895,B,success
+373,llama3.2:1b,D,D,True,4.041218042373657,The correct answer is D. monoprotic.,success
+374,llama3.2:1b,A,C,False,4.157247304916382,The correct option is A. telltale and anabolic.,success
+375,llama3.2:1b,A,A,True,3.3345069885253906,A. lifestyle diseases,success
+376,llama3.2:1b,D,D,True,3.835865020751953,The correct option is D. digestive system.,success
+377,llama3.2:1b,A,C,False,4.265183687210083,"The correct option is A. protons, electrons, and nucleus.",success
+378,llama3.2:1b,D,D,True,2.9334490299224854,D,success
+379,llama3.2:1b,B,B,True,3.47009015083313,The correct option is B. abrasion.,success
+380,llama3.2:1b,B,B,True,3.912510871887207,The correct answer is B. carbon rings.,success
+381,llama3.2:1b,B,B,True,3.6783125400543213,The correct option is B. microvilli.,success
+382,llama3.2:1b,C,C,True,3.303258180618286,The correct option is C.,success
+383,llama3.2:1b,D,C,False,3.506819486618042,The correct answer is D. low concentration.,success
+384,llama3.2:1b,A,A,True,3.132097005844116,A. atmospheric,success
+385,llama3.2:1b,A,A,True,3.2939834594726562,A. mammary,success
+386,llama3.2:1b,C,C,True,3.527824640274048,The correct option is C. energy conservation.,success
+387,llama3.2:1b,D,D,True,3.7784957885742188,The correct answer is D. reducing and reusing.,success
+388,llama3.2:1b,A,A,True,3.5652899742126465,The correct option is A. defense mechanism.,success
+389,llama3.2:1b,B,B,True,3.5362131595611572,The correct option is B. nerve impulses.,success
+390,llama3.2:1b,A,A,True,3.176298141479492,A. radiation,success
+391,llama3.2:1b,B,B,True,2.9969570636749268,B,success
+392,llama3.2:1b,C,C,True,3.242190361022949,C. the plasma membrane,success
+393,llama3.2:1b,D,B,False,2.8126182556152344,D,success
+394,llama3.2:1b,A,C,False,3.653271436691284,The correct option is A. methane.,success
+395,llama3.2:1b,B,B,True,3.5603489875793457,The correct option is B. theory.,success
+396,llama3.2:1b,B,B,True,3.0426025390625,B,success
+397,llama3.2:1b,A,A,True,3.1377720832824707,A.,success
+398,llama3.2:1b,A,A,True,3.6965508460998535,A. amino acid side chains,success
+399,llama3.2:1b,C,C,True,2.848285675048828,C,success
+400,llama3.2:1b,D,D,True,3.1742639541625977,D,success
+401,llama3.2:1b,C,C,True,2.8628385066986084,C,success
+402,llama3.2:1b,D,D,True,3.1416585445404053,D,success
+403,llama3.2:1b,D,C,False,2.985410213470459,D,success
+404,llama3.2:1b,D,D,True,3.8438820838928223,The correct answer is D. nurse cells.,success
+405,llama3.2:1b,C,C,True,3.374687433242798,The correct option is C. oxygen.,success
+406,llama3.2:1b,D,D,True,3.5740718841552734,The correct option is D.,success
+407,llama3.2:1b,A,A,True,3.113553285598755,A. photosynthesis,success
+408,llama3.2:1b,A,A,True,3.650679111480713,The correct answer is A. electrons.,success
+409,llama3.2:1b,B,B,True,3.534987688064575,The correct option is B.,success
+410,llama3.2:1b,B,B,True,3.652611494064331,The correct option is B. amino acids.,success
+411,llama3.2:1b,A,A,True,3.405202627182007,A. slower,success
+412,llama3.2:1b,B,B,True,3.6291964054107666,The correct option is B. elastic collisions.,success
+413,llama3.2:1b,B,B,True,3.0522615909576416,B,success
+414,llama3.2:1b,A,C,False,3.421048879623413,The correct option is A.,success
+415,llama3.2:1b,D,D,True,3.8700830936431885,The correct option is D. apomixis.,success
+416,llama3.2:1b,C,C,True,3.2986738681793213,The correct option is C.,success
+417,llama3.2:1b,A,A,True,3.5039756298065186,The correct option is A. torsion.,success
+418,llama3.2:1b,D,D,True,3.6262636184692383,The correct answer is D. blood.,success
+419,llama3.2:1b,A,A,True,2.9639742374420166,A. senses,success
+420,llama3.2:1b,A,B,False,3.742424488067627,The correct option is A. lower sea levels.,success
+421,llama3.2:1b,B,B,True,3.51570463180542,The correct option is B. isotopes.,success
+422,llama3.2:1b,D,D,True,3.285503387451172,D,success
+423,llama3.2:1b,A,A,True,3.5545008182525635,The correct option is A.,success
+424,llama3.2:1b,D,D,True,3.242157220840454,The correct option is D.,success
+425,llama3.2:1b,A,C,False,3.572333574295044,The correct option is A. document of results.,success
+426,llama3.2:1b,D,C,False,3.1784651279449463,The correct option is D.,success
+427,llama3.2:1b,B,B,True,3.831826686859131,The correct option is B. intercellular.,success
+428,llama3.2:1b,B,B,True,3.9529120922088623,The correct option is B. plate tectonics.,success
+429,llama3.2:1b,B,B,True,3.680734634399414,The correct answer is B. total negative charge.,success
+430,llama3.2:1b,A,D,False,4.151233673095703,The correct answer is A. reproduce.,success
+431,llama3.2:1b,C,C,True,4.1283323764801025,The correct option is C. tarsals.,success
+432,llama3.2:1b,D,D,True,2.889465093612671,D,success
+433,llama3.2:1b,B,B,True,3.080470085144043,B,success
+434,llama3.2:1b,B,B,True,3.763108015060425,The correct option is B. musculoskeletal system.,success
+435,llama3.2:1b,A,A,True,3.448279619216919,A. prolactin,success
+436,llama3.2:1b,D,D,True,4.178151369094849,The correct answer is D. anaerobic respiration.,success
+437,llama3.2:1b,B,A,False,3.873293876647949,The correct answer is B. nervous system.,success
+438,llama3.2:1b,C,C,True,3.3541524410247803,The correct option is C.,success
+439,llama3.2:1b,D,A,False,3.434155225753784,The correct option is D.,success
+440,llama3.2:1b,A,A,True,3.5501651763916016,The correct option is A. rocks.,success
+441,llama3.2:1b,C,C,True,8.20995807647705,"The correct answer is C. rolling friction.
+
+Rolling friction is the force that opposes the motion of an object rolling on a surface. When an object is on a wheel dolly, the rolling friction is reduced because the dolly's surface is in contact with the floor, allowing the object to roll more easily.",success
+442,llama3.2:1b,C,C,True,3.5829334259033203,The correct option is C. fermentation.,success
+443,llama3.2:1b,B,B,True,3.7770233154296875,The correct option is B. dormancy.,success
+444,llama3.2:1b,C,C,True,3.5628881454467773,The correct option is C.,success
+445,llama3.2:1b,B,C,False,5.0595619678497314,The correct option is B.,success
+446,llama3.2:1b,A,A,True,3.741858959197998,The correct option is A. homologous.,success
+447,llama3.2:1b,C,C,True,3.560600996017456,The correct option is C. gases.,success
+448,llama3.2:1b,D,D,True,2.9923319816589355,D,success
+449,llama3.2:1b,D,D,True,3.372676372528076,D,success
+450,llama3.2:1b,B,B,True,3.690884828567505,The correct option is B. chitin.,success
+451,llama3.2:1b,A,A,True,3.8990774154663086,The correct option is A. felsic igneous.,success
+452,llama3.2:1b,A,A,True,3.0146584510803223,A. respiratory illness,success
+453,llama3.2:1b,B,B,True,3.623136043548584,The correct option is B.,success
+454,llama3.2:1b,A,B,False,3.4134230613708496,The correct answer is A. cold.,success
+455,llama3.2:1b,D,D,True,3.3351564407348633,The correct option is D.,success
+456,llama3.2:1b,A,C,False,3.4590816497802734,The correct option is A. lava.,success
+457,llama3.2:1b,A,A,True,3.6216495037078857,The correct option is A. baryons.,success
+458,llama3.2:1b,D,D,True,3.4228391647338867,The correct option is D. electrons.,success
+459,llama3.2:1b,A,A,True,3.5056583881378174,The correct option is A. alternative.,success
+460,llama3.2:1b,A,C,False,3.6138384342193604,The correct option is A. incrementally.,success
+461,llama3.2:1b,A,A,True,3.3464865684509277,The correct option is A. blood.,success
+462,llama3.2:1b,D,D,True,2.9406259059906006,D,success
+463,llama3.2:1b,A,A,True,3.755146026611328,The correct option is A. carried through body.,success
+464,llama3.2:1b,B,C,False,3.8901007175445557,The correct option is B. systolic.,success
+465,llama3.2:1b,A,C,False,3.259398937225342,A. same concentrated,success
+466,llama3.2:1b,B,B,True,3.600111246109009,The correct option is B. pollen.,success
+467,llama3.2:1b,B,B,True,3.451765537261963,The correct option is B. carbohydrates.,success
+468,llama3.2:1b,A,A,True,3.8707034587860107,The correct answer is A. cloacal bladder.,success
+469,llama3.2:1b,D,D,True,3.2420523166656494,D,success
+470,llama3.2:1b,D,D,True,3.48256778717041,The correct option is D.,success
+471,llama3.2:1b,C,B,False,3.756078004837036,The correct option is C. friction.,success
+472,llama3.2:1b,D,D,True,3.726149559020996,The correct option is D. chitin.,success
+473,llama3.2:1b,B,B,True,3.4839725494384766,The correct answer is B.,success
+474,llama3.2:1b,D,D,True,3.298097610473633,D,success
+475,llama3.2:1b,A,D,False,3.599487543106079,The correct answer is A. freezing.,success
+476,llama3.2:1b,B,C,False,3.2305634021759033,B,success
+477,llama3.2:1b,B,B,True,3.6823060512542725,The correct option is B. central nervous system.,success
+478,llama3.2:1b,B,B,True,3.705230712890625,The correct option is B. fiber optics.,success
+479,llama3.2:1b,A,A,True,3.6043169498443604,The correct option is A. lipids.,success
+480,llama3.2:1b,D,B,False,3.148256778717041,D,success
+481,llama3.2:1b,B,B,True,3.691094160079956,The correct option is B. cytokinesis.,success
+482,llama3.2:1b,A,A,True,3.7490174770355225,The correct answer is A. iron-def.,success
+483,llama3.2:1b,B,B,True,3.606506824493408,The correct option is B. electron affinity.,success
+484,llama3.2:1b,B,B,True,3.5133371353149414,The correct option is B. erosion.,success
+485,llama3.2:1b,B,B,True,3.5805511474609375,The correct option is B. anaerobic.,success
+486,llama3.2:1b,C,C,True,3.476815700531006,The correct option is C. volcanoes.,success
+487,llama3.2:1b,A,A,True,3.1120762825012207,A. granite,success
+488,llama3.2:1b,D,D,True,4.0192954540252686,The correct option is D. downregulation.,success
+489,llama3.2:1b,A,C,False,3.5123653411865234,A. richter scale,success
+490,llama3.2:1b,A,B,False,3.3376824855804443,The correct option is A.,success
+491,llama3.2:1b,B,B,True,3.803412675857544,The correct option is B.,success
+492,llama3.2:1b,A,A,True,3.737973690032959,The correct option is A. filter feeders.,success
+493,llama3.2:1b,C,C,True,3.7940168380737305,The correct option is C. vesicle coats.,success
+494,llama3.2:1b,B,B,True,3.5528483390808105,The correct option is B. carbon dioxide.,success
+495,llama3.2:1b,B,B,True,3.547093391418457,B,success
+496,llama3.2:1b,A,C,False,5.820155382156372,"The correct option is A. thermal energy.
+
+All radioactive nuclides emit high-energy particles, which are typically in the form of alpha particles, beta particles, or gamma rays.",success
+497,llama3.2:1b,D,D,True,3.588153123855591,The correct option is D.,success
+498,llama3.2:1b,A,C,False,3.792966604232788,The correct option is A. skeletal muscle.,success
+499,llama3.2:1b,B,B,True,3.6946470737457275,The correct answer is B. higher to lower.,success

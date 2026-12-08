@@ -1,0 +1,4 @@
+model,total_questions,correct_answers,average_response_time,median_response_time,accuracy
+gemma3:1b,1000,338,4.45,4.1,33.800000000000004
+llama3.2:1b,1000,353,4.59,4.26,35.3
+qwen2.5:1.5b,1000,548,6.92,3.67,54.800000000000004

@@ -1,0 +1,1314 @@
+question_id,model,model_tag,expected_answer,predicted_answer,correct,raw_response,latency_seconds,status
+1,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",47.773921489715576,success
+2,Llama 3.2:1B,llama3.2:1b,D,D,True,D,4.370188474655151,success
+3,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,9.949684619903564,success
+4,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",4.9090776443481445,success
+5,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,4.7702765464782715,success
+6,Llama 3.2:1B,llama3.2:1b,C,B,False,B,6.113324403762817,success
+7,Llama 3.2:1B,llama3.2:1b,C,A,False,A. sperm only,6.3862199783325195,success
+8,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,9.64597225189209,success
+9,Llama 3.2:1B,llama3.2:1b,A,A,True,A. highly viscous,9.025116682052612,success
+10,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,3.8943159580230713,success
+11,Llama 3.2:1B,llama3.2:1b,C,B,False,B,4.633360862731934,success
+12,Llama 3.2:1B,llama3.2:1b,A,A,True,A. insects,7.117328643798828,success
+13,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",5.056884288787842,success
+14,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the information provided, the correct option is:
+
+D. male reproductive system",4.984377384185791,success
+15,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,5.219597101211548,success
+16,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.999280691146851,success
+17,Llama 3.2:1B,llama3.2:1b,C,A,False,A. beaks,4.685728311538696,success
+18,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",5.217926502227783,success
+19,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A.",9.580199480056763,success
+20,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct answer is C. humidity.,4.637425661087036,success
+21,Llama 3.2:1B,llama3.2:1b,C,D,False,D,15.534468650817871,success
+22,Llama 3.2:1B,llama3.2:1b,A,A,True,A. plant,6.101866960525513,success
+23,Llama 3.2:1B,llama3.2:1b,C,C,True,C,6.581662654876709,success
+24,Llama 3.2:1B,llama3.2:1b,A,A,True,A. bone fractures,5.84544563293457,success
+25,Llama 3.2:1B,llama3.2:1b,D,B,False,"Based on the retrieved scientific reference passage, the correct option is:
+
+B. in molecules
+
+This is because chemical energy is stored in the bonds between the atoms of compounds, and this energy is released when the bonds are broken, such as when wood burns.",7.210715293884277,success
+26,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,5.9778547286987305,success
+27,Llama 3.2:1B,llama3.2:1b,B,B,True,B,5.869367599487305,success
+28,Llama 3.2:1B,llama3.2:1b,D,A,False,A. spores,6.7084150314331055,success
+29,Llama 3.2:1B,llama3.2:1b,D,D,True,D,12.505203247070312,success
+30,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.456302165985107,success
+31,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,9.279449462890625,success
+32,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct answer is:
+
+C. thermal energy",5.635156869888306,success
+33,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.721129417419434,success
+34,Llama 3.2:1B,llama3.2:1b,A,A,True,A. fight-or-flight,18.649772882461548,success
+35,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,12.417855739593506,success
+36,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,18.795702934265137,success
+37,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct answer is C. joules.,25.17766237258911,success
+38,Llama 3.2:1B,llama3.2:1b,A,A,True,A. perennials,21.209308624267578,success
+39,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The products of photosynthesis are glucose and oxygen, and vice versa.",40.964829206466675,success
+40,Llama 3.2:1B,llama3.2:1b,A,A,True,A. dead organisms,22.172643423080444,success
+41,Llama 3.2:1B,llama3.2:1b,A,A,True,A. become red supergiants,24.062514543533325,success
+43,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,9.752730369567871,success
+44,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.038812637329102,success
+45,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The overall voltage of the battery is therefore the sum of the voltages of the individual cells.",53.502928256988525,success
+46,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,10.459894180297852,success
+47,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C. central nervous system.,30.745477199554443,success
+48,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the passage, the correct option is:
+
+D. enzymes",34.952744245529175,success
+49,Llama 3.2:1B,llama3.2:1b,B,A,False,A. mutation,20.80582880973816,success
+50,Llama 3.2:1B,llama3.2:1b,D,D,True,D,14.231390953063965,success
+51,Llama 3.2:1B,llama3.2:1b,A,A,True,A. analytical balance,24.970943450927734,success
+52,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,48.622233867645264,success
+53,Llama 3.2:1B,llama3.2:1b,C,D,False,D,36.17175889015198,success
+54,Llama 3.2:1B,llama3.2:1b,B,B,True,B,17.73277759552002,success
+55,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,20.189481258392334,success
+56,Llama 3.2:1B,llama3.2:1b,A,A,True,The correct answer is A. abiotic factors.,39.592464447021484,success
+57,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. nanoparticles.",43.79564881324768,success
+58,Llama 3.2:1B,llama3.2:1b,B,B,True,B,12.011320352554321,success
+59,Llama 3.2:1B,llama3.2:1b,A,A,True,"Based on the passage, the correct answer is:
+
+A. central nervous
+
+The passage states that sensory neurons ""carry information about the inside and outside environment to the brain,"" which indicates that they are transmitting information from sensory receptors to the central nervous system (CNS).",164.65028047561646,success
+60,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,14.885156869888306,success
+61,Llama 3.2:1B,llama3.2:1b,A,A,True,A. pi bonds,24.90961980819702,success
+62,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.877104043960571,success
+63,Llama 3.2:1B,llama3.2:1b,D,A,False,A. vertebrate,25.554893255233765,success
+64,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.005242824554443,success
+65,Llama 3.2:1B,llama3.2:1b,C,A,False,A. change,15.261274814605713,success
+66,Llama 3.2:1B,llama3.2:1b,A,A,True,A. ovarian,14.844732761383057,success
+67,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,11.687578678131104,success
+69,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",14.085371255874634,success
+70,Llama 3.2:1B,llama3.2:1b,A,A,True,A. metamorphosis,22.03263282775879,success
+71,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",16.228320837020874,success
+72,Llama 3.2:1B,llama3.2:1b,D,D,True,D,9.049259901046753,success
+73,Llama 3.2:1B,llama3.2:1b,B,B,True,B,16.48031210899353,success
+74,Llama 3.2:1B,llama3.2:1b,C,A,False,A. birth cycles,23.177424430847168,success
+75,Llama 3.2:1B,llama3.2:1b,C,C,True,C,15.754259824752808,success
+76,Llama 3.2:1B,llama3.2:1b,C,A,False,"Based on the passage, the correct option is:
+
+A. reptiles",38.064615964889526,success
+77,Llama 3.2:1B,llama3.2:1b,B,B,True,B,8.193721532821655,success
+78,Llama 3.2:1B,llama3.2:1b,C,C,True,C,8.473164558410645,success
+79,Llama 3.2:1B,llama3.2:1b,C,D,False,D,20.50856590270996,success
+80,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,12.790546655654907,success
+81,Llama 3.2:1B,llama3.2:1b,A,A,True,A. nucleus,14.038674592971802,success
+82,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,14.33919095993042,success
+83,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",13.900111198425293,success
+84,Llama 3.2:1B,llama3.2:1b,C,C,True,C,9.950503826141357,success
+85,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The atomic number is the number of protons in an atom's nucleus, which is the same for all atoms of the same element. The mass number is the sum of the number of protons and neutrons in an atom's nucleus.",126.77173495292664,success
+86,Llama 3.2:1B,llama3.2:1b,D,D,True,D,8.676912069320679,success
+87,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,11.612952947616577,success
+88,Llama 3.2:1B,llama3.2:1b,C,B,False,B,17.622504949569702,success
+89,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. sedimentary.",29.927544116973877,success
+90,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,13.503451108932495,success
+91,Llama 3.2:1B,llama3.2:1b,C,D,False,D,9.688721179962158,success
+92,Llama 3.2:1B,llama3.2:1b,A,A,True,The correct answer is A. continental drift.,27.665791511535645,success
+93,Llama 3.2:1B,llama3.2:1b,B,B,True,B,10.649756908416748,success
+94,Llama 3.2:1B,llama3.2:1b,A,A,True,The correct answer is A. tendons.,25.922790050506592,success
+95,Llama 3.2:1B,llama3.2:1b,B,B,True,B,8.38398790359497,success
+96,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is A. root and pollen.",35.76029324531555,success
+97,Llama 3.2:1B,llama3.2:1b,A,A,True,"A,",10.92581558227539,success
+98,Llama 3.2:1B,llama3.2:1b,D,D,True,The correct answer is D. notochord.,29.93030095100403,success
+99,Llama 3.2:1B,llama3.2:1b,D,D,True,D,15.601184129714966,success
+100,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is A. uteral and sperm.",36.70006847381592,success
+101,Llama 3.2:1B,llama3.2:1b,C,A,False,A. pons,32.85672354698181,success
+102,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct answer is:
+
+C. plates",35.12933897972107,success
+103,Llama 3.2:1B,llama3.2:1b,C,A,False,A. newborn,13.660720586776733,success
+104,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",13.696192979812622,success
+105,Llama 3.2:1B,llama3.2:1b,C,D,False,"Based on the provided scientific reference passages, the correct option is:
+
+D. fundamental units
+
+The passages state that base units have independent scales and cannot be described by a combination of any other base units, which implies that they are fundamental units.",114.51616358757019,success
+106,Llama 3.2:1B,llama3.2:1b,A,A,True,A. kinetic,12.849046230316162,success
+107,Llama 3.2:1B,llama3.2:1b,B,B,True,B,10.547932863235474,success
+108,Llama 3.2:1B,llama3.2:1b,D,D,True,D,8.037341356277466,success
+109,Llama 3.2:1B,llama3.2:1b,B,B,True,B,8.72081208229065,success
+110,Llama 3.2:1B,llama3.2:1b,B,B,True,B,13.069771766662598,success
+111,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.76244330406189,success
+112,Llama 3.2:1B,llama3.2:1b,C,A,False,A. umbilical,19.618361949920654,success
+113,Llama 3.2:1B,llama3.2:1b,A,A,True,A. genetic drift,23.961750984191895,success
+114,Llama 3.2:1B,llama3.2:1b,A,A,True,A. implantation,16.993335962295532,success
+115,Llama 3.2:1B,llama3.2:1b,B,B,True,B,11.92194652557373,success
+116,Llama 3.2:1B,llama3.2:1b,C,C,True,C,12.327382326126099,success
+117,Llama 3.2:1B,llama3.2:1b,C,A,False,A. Will break up,18.61569046974182,success
+118,Llama 3.2:1B,llama3.2:1b,C,B,False,B,11.403281688690186,success
+119,Llama 3.2:1B,llama3.2:1b,D,D,True,D,9.52538013458252,success
+120,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.778403520584106,success
+121,Llama 3.2:1B,llama3.2:1b,D,D,True,D,9.33607268333435,success
+122,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the passage, the correct option is:
+
+A. yearly",36.626495361328125,success
+123,Llama 3.2:1B,llama3.2:1b,D,B,False,B,10.856618881225586,success
+124,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the passage, the correct answer is:
+
+D. ethylene
+
+The passage states that circulating the air prevents ethylene from accumulating, and carbon dioxide inhibits the synthesis of new ethylene.",96.1274402141571,success
+126,Llama 3.2:1B,llama3.2:1b,C,D,False,D,21.523752450942993,success
+127,Llama 3.2:1B,llama3.2:1b,D,A,False,A. fertilizer plants,16.883992433547974,success
+128,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct answer is:
+
+B. ketones",39.82659864425659,success
+129,Llama 3.2:1B,llama3.2:1b,A,A,True,"Based on the passage, the correct answer is:
+
+A. prokaryotic cells",43.68620300292969,success
+130,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct answer is:
+
+B. ligaments",36.65297079086304,success
+131,Llama 3.2:1B,llama3.2:1b,C,C,True,C,10.249279022216797,success
+132,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,13.639334917068481,success
+133,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,13.112141847610474,success
+134,Llama 3.2:1B,llama3.2:1b,C,D,False,D,8.52632474899292,success
+135,Llama 3.2:1B,llama3.2:1b,D,D,True,D,14.443495988845825,success
+136,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B, C, or D",23.543187856674194,success
+137,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the passage, the correct answer is:
+
+D. decomposing dead organisms",41.19483542442322,success
+138,Llama 3.2:1B,llama3.2:1b,C,B,False,B,10.818634271621704,success
+139,Llama 3.2:1B,llama3.2:1b,C,A,False,"A
+
+The correct answer is A. large intestine.",31.593522310256958,success
+140,Llama 3.2:1B,llama3.2:1b,D,D,True,D,9.361271858215332,success
+141,Llama 3.2:1B,llama3.2:1b,B,B,True,B,15.010149478912354,success
+142,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,11.147388458251953,success
+143,Llama 3.2:1B,llama3.2:1b,C,C,True,C,21.630731105804443,success
+144,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,13.074774980545044,success
+145,Llama 3.2:1B,llama3.2:1b,A,A,True,A. helicase,17.657055616378784,success
+146,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,10.702921628952026,success
+147,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,11.924962282180786,success
+148,Llama 3.2:1B,llama3.2:1b,A,D,False,D,10.706630945205688,success
+149,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is A. old biomes.",38.9126763343811,success
+150,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. domains.",34.92891812324524,success
+151,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,14.242195129394531,success
+152,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, B",16.16413450241089,success
+153,Llama 3.2:1B,llama3.2:1b,D,A,False,A. covalent bonds,23.409486770629883,success
+154,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,13.477849245071411,success
+155,Llama 3.2:1B,llama3.2:1b,D,D,True,D,10.325289011001587,success
+156,Llama 3.2:1B,llama3.2:1b,D,A,False,A. non-covalent bonds,25.575773239135742,success
+157,Llama 3.2:1B,llama3.2:1b,D,A,False,A. elephant,20.269550561904907,success
+158,Llama 3.2:1B,llama3.2:1b,A,A,True,A. orbit,23.479657888412476,success
+159,Llama 3.2:1B,llama3.2:1b,D,D,True,D,8.604360580444336,success
+160,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,13.578734636306763,success
+161,Llama 3.2:1B,llama3.2:1b,A,A,True,A. fungi,16.344836950302124,success
+162,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct option is A. oceans, land, air.",42.93624210357666,success
+163,Llama 3.2:1B,llama3.2:1b,C,B,False,"Based on the passage, the correct answer is:
+
+B. storing electrical energy
+
+The passage states that ""Alternating Current (AC) is the flow of electric charge that periodically reverses direction."" This implies that AC is better suited for storing electrical energy, as it can be used to store energy in a capacitor or other energy storage device.",164.91951155662537,success
+164,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,14.881172895431519,success
+165,Llama 3.2:1B,llama3.2:1b,D,D,True,D,12.34753704071045,success
+166,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",13.539677858352661,success
+167,Llama 3.2:1B,llama3.2:1b,B,B,True,B,16.266814947128296,success
+168,Llama 3.2:1B,llama3.2:1b,D,D,True,D,15.637805461883545,success
+169,Llama 3.2:1B,llama3.2:1b,C,A,False,A. no intestines,20.16709804534912,success
+170,Llama 3.2:1B,llama3.2:1b,B,B,True,B,8.926087617874146,success
+171,Llama 3.2:1B,llama3.2:1b,B,B,True,B,12.091018438339233,success
+172,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.90439224243164,success
+173,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",15.592922449111938,success
+174,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,16.05478835105896,success
+175,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. bypass organs.",34.48335027694702,success
+176,Llama 3.2:1B,llama3.2:1b,C,D,False,D,9.715082168579102,success
+177,Llama 3.2:1B,llama3.2:1b,C,C,True,C,21.583560943603516,success
+178,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",16.050923109054565,success
+179,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",15.087620735168457,success
+180,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. groundwater.",33.77556109428406,success
+181,Llama 3.2:1B,llama3.2:1b,D,B,False,B,11.984713554382324,success
+182,Llama 3.2:1B,llama3.2:1b,A,A,True,A. digestion,15.588617086410522,success
+183,Llama 3.2:1B,llama3.2:1b,D,D,True,D,10.28546929359436,success
+184,Llama 3.2:1B,llama3.2:1b,C,B,False,B,9.332057476043701,success
+185,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct option is:
+
+C. digestive system",40.856313705444336,success
+186,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,22.123373985290527,success
+187,Llama 3.2:1B,llama3.2:1b,B,B,True,B,17.554906845092773,success
+188,Llama 3.2:1B,llama3.2:1b,C,B,False,B,14.266696691513062,success
+189,Llama 3.2:1B,llama3.2:1b,B,B,True,B,18.462337732315063,success
+190,Llama 3.2:1B,llama3.2:1b,D,A,False,A or D,14.778147220611572,success
+191,Llama 3.2:1B,llama3.2:1b,C,A,False,A. diffusion,19.38052487373352,success
+192,Llama 3.2:1B,llama3.2:1b,B,D,False,D,22.638251543045044,success
+193,Llama 3.2:1B,llama3.2:1b,B,B,True,B,11.914212465286255,success
+194,Llama 3.2:1B,llama3.2:1b,B,B,True,B,11.651796340942383,success
+195,Llama 3.2:1B,llama3.2:1b,A,A,True,A. pericardial cavity,41.73963522911072,success
+196,Llama 3.2:1B,llama3.2:1b,C,,False,I can't help with that.,26.96859073638916,success
+197,Llama 3.2:1B,llama3.2:1b,C,A,False,A. crust,16.716651439666748,success
+198,Llama 3.2:1B,llama3.2:1b,D,D,True,D,13.933594703674316,success
+199,Llama 3.2:1B,llama3.2:1b,D,D,True,D,11.54453706741333,success
+200,Llama 3.2:1B,llama3.2:1b,D,D,True,D,14.862467288970947,success
+201,Llama 3.2:1B,llama3.2:1b,C,B,False,B,12.501497268676758,success
+202,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. enzyme.",47.39490842819214,success
+203,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,12.290027379989624,success
+204,Llama 3.2:1B,llama3.2:1b,A,A,True,"A,",12.742275953292847,success
+205,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,25.37312340736389,success
+206,Llama 3.2:1B,llama3.2:1b,B,B,True,B,12.125426530838013,success
+207,Llama 3.2:1B,llama3.2:1b,A,A,True,A. chromosomes,16.17397427558899,success
+208,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,13.970547914505005,success
+209,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the passage, the correct answer is:
+
+A. destruction of nuclei
+
+The passage states that radioactive decay ""involves the breakdown of unstable elements into stable elements.""",110.58248519897461,success
+210,Llama 3.2:1B,llama3.2:1b,A,A,True,A. it increases it,29.690687656402588,success
+211,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,14.756837606430054,success
+212,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.671414375305176,success
+213,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, C",19.951046228408813,success
+214,Llama 3.2:1B,llama3.2:1b,D,D,True,D,12.452588081359863,success
+215,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The lattice energy is usually the most important energy factor in determining the stability of ionic compounds.",73.88750410079956,success
+216,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.492379903793335,success
+217,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the passage, the correct answer is:
+
+D. surface water",53.315346479415894,success
+218,Llama 3.2:1B,llama3.2:1b,D,B,False,B,10.449462413787842,success
+219,Llama 3.2:1B,llama3.2:1b,C,C,True,C,15.70913028717041,success
+220,Llama 3.2:1B,llama3.2:1b,C,D,False,D,16.26791000366211,success
+221,Llama 3.2:1B,llama3.2:1b,A,A,True,A. axis,27.00160574913025,success
+222,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. intraspecific competition.",49.89909076690674,success
+223,Llama 3.2:1B,llama3.2:1b,B,B,True,B,12.623472690582275,success
+224,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,18.52983593940735,success
+225,Llama 3.2:1B,llama3.2:1b,D,D,True,D,12.711341619491577,success
+226,Llama 3.2:1B,llama3.2:1b,C,C,True,C,12.42831802368164,success
+227,Llama 3.2:1B,llama3.2:1b,C,B,False,B,13.111502885818481,success
+228,Llama 3.2:1B,llama3.2:1b,D,D,True,D,21.72229838371277,success
+229,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,15.270395040512085,success
+230,Llama 3.2:1B,llama3.2:1b,A,A,True,A. concave lens,27.8307945728302,success
+231,Llama 3.2:1B,llama3.2:1b,B,A,False,A. destructive fusion,21.196691751480103,success
+232,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. sensing lenses.",41.17902326583862,success
+233,Llama 3.2:1B,llama3.2:1b,A,A,True,A. increases,15.776763916015625,success
+234,Llama 3.2:1B,llama3.2:1b,D,D,True,D,14.74181604385376,success
+235,Llama 3.2:1B,llama3.2:1b,C,C,True,C,14.465587615966797,success
+236,Llama 3.2:1B,llama3.2:1b,D,D,True,D,19.47408676147461,success
+237,Llama 3.2:1B,llama3.2:1b,A,C,False,"Based on the passage, the correct answer is C. ions.",46.85322690010071,success
+238,Llama 3.2:1B,llama3.2:1b,B,A,False,A. five,20.725332498550415,success
+239,Llama 3.2:1B,llama3.2:1b,B,B,True,B,10.117554664611816,success
+240,Llama 3.2:1B,llama3.2:1b,D,D,True,D,12.231314659118652,success
+241,Llama 3.2:1B,llama3.2:1b,D,D,True,D,11.778443574905396,success
+242,Llama 3.2:1B,llama3.2:1b,D,D,True,D,9.880837678909302,success
+243,Llama 3.2:1B,llama3.2:1b,D,D,True,D,10.066952228546143,success
+244,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,16.50970959663391,success
+245,Llama 3.2:1B,llama3.2:1b,C,B,False,B,11.806508779525757,success
+246,Llama 3.2:1B,llama3.2:1b,D,D,True,D,10.522111177444458,success
+247,Llama 3.2:1B,llama3.2:1b,A,A,True,"A,",14.535335302352905,success
+248,Llama 3.2:1B,llama3.2:1b,B,B,True,B,17.606297731399536,success
+249,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the retrieved scientific reference passage, the correct answer is:
+
+A. both do
+
+Tracheids are a type of vascular tissue found in vascular plants, whereas nonvascular plants do not have vascular tissue.",123.8684892654419,success
+250,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,13.361114740371704,success
+251,Llama 3.2:1B,llama3.2:1b,B,B,True,The correct answer is B. biomass energy.,38.59624409675598,success
+252,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,14.096659183502197,success
+253,Llama 3.2:1B,llama3.2:1b,C,,False,"Based on the passage, the majority of solution properties are dependent upon the acid state of the solute.",74.63533401489258,success
+254,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,15.1268310546875,success
+255,Llama 3.2:1B,llama3.2:1b,D,D,True,D,11.019038677215576,success
+256,Llama 3.2:1B,llama3.2:1b,A,A,True,A. mood swings,18.847161531448364,success
+257,Llama 3.2:1B,llama3.2:1b,B,B,True,B,13.20189094543457,success
+258,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the passage, the correct option is:
+
+A. Osteoclast",60.70592212677002,success
+259,Llama 3.2:1B,llama3.2:1b,B,B,True,B,12.117656707763672,success
+260,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. cellular respiration.",41.81473469734192,success
+261,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A.",30.525906085968018,success
+262,Llama 3.2:1B,llama3.2:1b,D,A,False,A. bees and blossoms,34.77385449409485,success
+263,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct answer is:
+
+C. a solution",47.47843837738037,success
+264,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,14.43506407737732,success
+265,Llama 3.2:1B,llama3.2:1b,B,B,True,B,15.31090235710144,success
+266,Llama 3.2:1B,llama3.2:1b,A,A,True,"A,",14.497673988342285,success
+267,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct option is:
+
+C. muscle",49.070271015167236,success
+268,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,15.530372858047485,success
+269,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the passage, the correct option is:
+
+D. genes",49.739360094070435,success
+270,Llama 3.2:1B,llama3.2:1b,B,B,True,B,11.600230932235718,success
+271,Llama 3.2:1B,llama3.2:1b,A,A,True,"A,",14.245797634124756,success
+272,Llama 3.2:1B,llama3.2:1b,A,A,True,"A,",21.28335666656494,success
+273,Llama 3.2:1B,llama3.2:1b,B,A,False,A. four meters,21.480182886123657,success
+274,Llama 3.2:1B,llama3.2:1b,A,A,True,A. solution,21.617008447647095,success
+275,Llama 3.2:1B,llama3.2:1b,D,D,True,D,13.0670006275177,success
+276,Llama 3.2:1B,llama3.2:1b,C,C,True,C,19.60411810874939,success
+277,Llama 3.2:1B,llama3.2:1b,D,D,True,D,23.35680651664734,success
+278,Llama 3.2:1B,llama3.2:1b,C,B,False,B,16.377076864242554,success
+279,Llama 3.2:1B,llama3.2:1b,B,B,True,B,15.578259944915771,success
+280,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the passage, the correct answer is:
+
+A. gas",43.68190670013428,success
+281,Llama 3.2:1B,llama3.2:1b,C,A,False,A. identical twins,20.683117628097534,success
+282,Llama 3.2:1B,llama3.2:1b,D,D,True,D,11.680216073989868,success
+283,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",26.072864055633545,success
+284,Llama 3.2:1B,llama3.2:1b,B,B,True,B,14.87093997001648,success
+285,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,16.6044340133667,success
+286,Llama 3.2:1B,llama3.2:1b,D,A,False,A. hematopoietic organisms,33.3528254032135,success
+287,Llama 3.2:1B,llama3.2:1b,A,A,True,A. fungi,18.281157732009888,success
+288,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,16.89439082145691,success
+289,Llama 3.2:1B,llama3.2:1b,D,A,False,A. scale,20.212292432785034,success
+290,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,14.53112506866455,success
+291,Llama 3.2:1B,llama3.2:1b,A,A,True,"Based on the passage, the correct answer is:
+
+A. metabolic pathway
+
+A metabolic pathway is a series of biochemical reactions by which an organism converts a given reactant to a specific end product.",122.67176604270935,success
+292,Llama 3.2:1B,llama3.2:1b,B,D,False,D,16.633444786071777,success
+293,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",26.563748359680176,success
+294,Llama 3.2:1B,llama3.2:1b,C,A,False,A. trees,17.08859419822693,success
+295,Llama 3.2:1B,llama3.2:1b,D,B,False,B,14.58165693283081,success
+296,Llama 3.2:1B,llama3.2:1b,A,A,True,A. vaginal secretions,31.72176218032837,success
+297,Llama 3.2:1B,llama3.2:1b,D,D,True,D,12.91072678565979,success
+298,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",15.637583017349243,success
+299,Llama 3.2:1B,llama3.2:1b,B,B,True,B,10.096905708312988,success
+300,Llama 3.2:1B,llama3.2:1b,B,B,True,B,13.012258768081665,success
+301,Llama 3.2:1B,llama3.2:1b,D,D,True,D,11.316566467285156,success
+302,Llama 3.2:1B,llama3.2:1b,B,B,True,B,16.312000036239624,success
+42,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct option is:
+
+B. hydrogen bonds
+
+The passage states that ""The nitrogenous bases face the inside of the helix"" and that ""Guanine is always opposite cytosine, and adenine is always opposite thymine."" This suggests that the nitrogenous bases are held together by hydrogen bonds, which are a type of intermolecular force that arises between molecules with a hydrogen atom bonded to a highly electronegative atom (such as oxygen, nitrogen, or fluorine).",59.80750393867493,success
+303,Llama 3.2:1B,llama3.2:1b,B,B,True,B,10.240837335586548,success
+304,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,11.751122236251831,success
+305,Llama 3.2:1B,llama3.2:1b,B,A,False,A. tissue,11.75861144065857,success
+306,Llama 3.2:1B,llama3.2:1b,A,A,True,A. tumor,15.322441339492798,success
+307,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,13.959676504135132,success
+308,Llama 3.2:1B,llama3.2:1b,A,B,False,B,10.246409893035889,success
+309,Llama 3.2:1B,llama3.2:1b,C,D,False,D,17.812944173812866,success
+310,Llama 3.2:1B,llama3.2:1b,A,A,True,A. amniota,8.50744104385376,success
+311,Llama 3.2:1B,llama3.2:1b,C,D,False,D,4.212727308273315,success
+312,Llama 3.2:1B,llama3.2:1b,D,B,False,B,11.037187814712524,success
+313,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,5.846646547317505,success
+314,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct answer is:
+
+C. 4 weeks
+
+The passage states that the respiratory bronchioles have formed by week 19, and the development of the respiratory system continues to progress throughout the fetal period, with significant advancements occurring around week 4.",15.141262531280518,success
+315,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.709139347076416,success
+316,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,5.3219499588012695,success
+317,Llama 3.2:1B,llama3.2:1b,C,A,False,A. skin cells,7.8322789669036865,success
+318,Llama 3.2:1B,llama3.2:1b,D,D,True,D,10.594658374786377,success
+320,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+Explanation: A thermite reaction is thermodynamically spontaneous, and because it is associated with a significant release of heat, it is regarded as exothermic.",14.725449800491333,success
+321,Llama 3.2:1B,llama3.2:1b,C,A,False,A. consume,5.879725456237793,success
+322,Llama 3.2:1B,llama3.2:1b,C,B,False,B,7.7834203243255615,success
+323,Llama 3.2:1B,llama3.2:1b,D,D,True,D,16.20886206626892,success
+324,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.91395115852356,success
+325,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.287015199661255,success
+326,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,6.6240034103393555,success
+327,Llama 3.2:1B,llama3.2:1b,B,D,False,D,6.591766595840454,success
+328,Llama 3.2:1B,llama3.2:1b,B,B,True,B,7.0492048263549805,success
+329,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.053022861480713,success
+330,Llama 3.2:1B,llama3.2:1b,A,A,True,"A,",6.315689563751221,success
+331,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.443600654602051,success
+332,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.580490589141846,success
+333,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct answer is:
+
+C. lungs
+
+The passage states that blood from the lungs enters the left atrium of the heart, which pumps the blood to the left ventricle, and then to the body.",7.969987869262695,success
+334,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.291993618011475,success
+335,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",4.21647310256958,success
+336,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. screws.",6.140778303146362,success
+337,Llama 3.2:1B,llama3.2:1b,D,A,False,A. ten,7.316484689712524,success
+338,Llama 3.2:1B,llama3.2:1b,D,D,True,D,10.23805022239685,success
+339,Llama 3.2:1B,llama3.2:1b,A,A,True,A. tissue,6.913595199584961,success
+340,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.504947185516357,success
+341,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",4.419561862945557,success
+342,Llama 3.2:1B,llama3.2:1b,C,C,True,C,7.5334672927856445,success
+343,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C. endocrine diseases.,6.034300088882446,success
+344,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,5.03564715385437,success
+345,Llama 3.2:1B,llama3.2:1b,A,A,True,"A and B are incorrect options. 
+
+The correct option is A. hydrocarbons.",6.0922534465789795,success
+346,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C.,9.285720348358154,success
+347,Llama 3.2:1B,llama3.2:1b,A,A,True,A. backbone,4.628413677215576,success
+348,Llama 3.2:1B,llama3.2:1b,A,A,True,A. scales,6.3274500370025635,success
+349,Llama 3.2:1B,llama3.2:1b,D,D,True,D,4.3251142501831055,success
+350,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the retrieved scientific reference passages, the correct option is:
+
+C. oceanic crust",5.017573118209839,success
+351,Llama 3.2:1B,llama3.2:1b,B,B,True,B,4.2855565547943115,success
+352,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,7.057023048400879,success
+353,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,4.990822792053223,success
+354,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. fusion.",13.43872594833374,success
+355,Llama 3.2:1B,llama3.2:1b,D,A,False,"Based on the passage, the correct answer is:
+
+A. 75%",6.491966962814331,success
+356,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.522132396697998,success
+357,Llama 3.2:1B,llama3.2:1b,B,B,True,B,5.171031475067139,success
+358,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,4.74095892906189,success
+359,Llama 3.2:1B,llama3.2:1b,A,A,True,A. solvent,9.232568264007568,success
+360,Llama 3.2:1B,llama3.2:1b,C,C,True,"The correct option is:
+
+C. echo",8.224724292755127,success
+361,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct answer is:
+
+C. a base
+
+The passage states that ""Acid-base reactions, like the one below, are also not redox reactions."" This implies that acid-base reactions involve the transfer of a proton (hydrogen ion), which is a characteristic of acid-base reactions.",9.73285436630249,success
+362,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,6.612964630126953,success
+363,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.451664447784424,success
+364,Llama 3.2:1B,llama3.2:1b,D,D,True,D,4.4535181522369385,success
+365,Llama 3.2:1B,llama3.2:1b,A,A,True,A. four haploid cells,7.074536323547363,success
+366,Llama 3.2:1B,llama3.2:1b,D,A,False,A. wind power,5.661836624145508,success
+367,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.347344160079956,success
+368,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",5.7003185749053955,success
+369,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",5.406124114990234,success
+370,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,13.727144002914429,success
+371,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the information provided, the correct answer is:
+
+B. proteins",6.919514894485474,success
+372,Llama 3.2:1B,llama3.2:1b,C,A,False,A. independent organization,14.604064226150513,success
+373,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct option is:
+
+B. exothermic reactions",6.29925274848938,success
+374,Llama 3.2:1B,llama3.2:1b,C,A,False,"A
+
+The correct answer is A. fistulas.",5.099653482437134,success
+375,Llama 3.2:1B,llama3.2:1b,C,C,True,C,7.165802001953125,success
+376,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.380533933639526,success
+377,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.0252954959869385,success
+378,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C. cells.,5.120617628097534,success
+379,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.343016862869263,success
+380,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,5.6155335903167725,success
+381,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct option is:
+
+B. radioactive elements",7.07727837562561,success
+382,Llama 3.2:1B,llama3.2:1b,C,A,False,A. chromosomes,6.7944395542144775,success
+383,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the retrieved scientific reference passages, the correct option is:
+
+A. teeth
+
+The passages mention that ""Sensory organs such as the eyes contain cells called sensory receptors that respond to particular sensory stimuli."" This implies that sensory receptors are located in the eyes, which are part of the sensory organs.",9.514058351516724,success
+384,Llama 3.2:1B,llama3.2:1b,C,C,True,C,5.905965089797974,success
+385,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, C",6.880362272262573,success
+386,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,13.868962526321411,success
+387,Llama 3.2:1B,llama3.2:1b,C,A,False,A. pollination,11.1253981590271,success
+388,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",5.4798903465271,success
+389,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. complete and simple.",11.522441148757935,success
+390,Llama 3.2:1B,llama3.2:1b,C,A,False,A. shallow - posterior axis,6.828922271728516,success
+391,Llama 3.2:1B,llama3.2:1b,C,B,False,B,7.606238126754761,success
+392,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. birds.",6.369950532913208,success
+393,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct option is:
+
+C. 4",8.405805349349976,success
+394,Llama 3.2:1B,llama3.2:1b,A,A,True,The correct answer is A. remission.,15.423738718032837,success
+395,Llama 3.2:1B,llama3.2:1b,A,A,True,A. cuticle,13.298089742660522,success
+396,Llama 3.2:1B,llama3.2:1b,C,D,False,D,9.363349676132202,success
+397,Llama 3.2:1B,llama3.2:1b,B,A,False,"A,",10.418577432632446,success
+398,Llama 3.2:1B,llama3.2:1b,A,A,True,A. alternation of generation,8.268074035644531,success
+399,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.209070682525635,success
+400,Llama 3.2:1B,llama3.2:1b,B,B,True,B,10.719126462936401,success
+401,Llama 3.2:1B,llama3.2:1b,A,A,True,A. digestive system,6.424320220947266,success
+402,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the retrieved scientific reference passages, the correct answer is:
+
+C. sublimation",5.053979873657227,success
+403,Llama 3.2:1B,llama3.2:1b,B,A,False,A. stomach,12.463688850402832,success
+404,Llama 3.2:1B,llama3.2:1b,C,B,False,B,6.45341420173645,success
+405,Llama 3.2:1B,llama3.2:1b,B,B,True,B,4.653024435043335,success
+406,Llama 3.2:1B,llama3.2:1b,B,A,False,A. antiviral drugs,19.012003660202026,success
+407,Llama 3.2:1B,llama3.2:1b,C,C,True,C,12.763218402862549,success
+408,Llama 3.2:1B,llama3.2:1b,C,B,False,B,11.900508642196655,success
+409,Llama 3.2:1B,llama3.2:1b,D,D,True,D,9.977312326431274,success
+410,Llama 3.2:1B,llama3.2:1b,D,D,True,D,9.262927770614624,success
+411,Llama 3.2:1B,llama3.2:1b,A,A,True,A and B are incorrect options. C is also incorrect.,12.44716477394104,success
+412,Llama 3.2:1B,llama3.2:1b,A,A,True,"A,",8.380424976348877,success
+413,Llama 3.2:1B,llama3.2:1b,A,A,True,A. specialization,8.240161180496216,success
+414,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,15.40146255493164,success
+415,Llama 3.2:1B,llama3.2:1b,A,A,True,A. radio telescopes,12.07081651687622,success
+416,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. dna.",8.328473091125488,success
+417,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.805967807769775,success
+418,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the passage, the correct option is:
+
+A. catalysts
+
+Catalysts are substances that speed up chemical reactions without being consumed or altered in the process.",7.804540157318115,success
+419,Llama 3.2:1B,llama3.2:1b,A,A,True,A. base,11.931222438812256,success
+420,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.365549325942993,success
+421,Llama 3.2:1B,llama3.2:1b,D,D,True,D,8.41337513923645,success
+422,Llama 3.2:1B,llama3.2:1b,B,B,True,B,12.27199125289917,success
+423,Llama 3.2:1B,llama3.2:1b,C,C,True,C,7.382629156112671,success
+424,Llama 3.2:1B,llama3.2:1b,C,C,True,C,10.841917514801025,success
+425,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,11.635471105575562,success
+426,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. homologous.",11.314836263656616,success
+427,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct answer is:
+
+B. ph
+
+The passage states that ""Salts of weak acids or bases can affect the acidity or basicity of their aqueous solutions."" This implies that salts of weak acids or bases can affect the pH of the solution.",12.41520380973816,success
+428,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,14.41157054901123,success
+429,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the passage, the correct option is:
+
+D. eukaryotic",20.0519278049469,success
+430,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.711632251739502,success
+431,Llama 3.2:1B,llama3.2:1b,C,C,True,C,9.946214199066162,success
+432,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,10.574046611785889,success
+433,Llama 3.2:1B,llama3.2:1b,D,D,True,D,15.803593635559082,success
+434,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, C",15.705524921417236,success
+435,Llama 3.2:1B,llama3.2:1b,A,A,True,A. sexual reproduction,20.686478853225708,success
+436,Llama 3.2:1B,llama3.2:1b,C,A,False,A. animals,17.84099245071411,success
+437,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,12.392324924468994,success
+438,Llama 3.2:1B,llama3.2:1b,B,B,True,B,10.003173351287842,success
+439,Llama 3.2:1B,llama3.2:1b,A,A,True,A. comets,16.824950695037842,success
+440,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,12.295821905136108,success
+441,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,12.878782272338867,success
+442,Llama 3.2:1B,llama3.2:1b,B,A,False,A. variation,17.25241184234619,success
+443,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. solute and solvent.",35.9146409034729,success
+444,Llama 3.2:1B,llama3.2:1b,C,A,False,A. eight,12.859869003295898,success
+445,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct answer is:
+
+C. electrons",23.755830764770508,success
+446,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,10.606144666671753,success
+447,Llama 3.2:1B,llama3.2:1b,D,D,True,D,11.441996097564697,success
+448,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",15.570405960083008,success
+449,Llama 3.2:1B,llama3.2:1b,A,A,True,A. melatonin,19.084168672561646,success
+450,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",14.56751012802124,success
+451,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,19.081992626190186,success
+452,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,10.489429473876953,success
+453,Llama 3.2:1B,llama3.2:1b,C,C,True,C,10.741854906082153,success
+454,Llama 3.2:1B,llama3.2:1b,C,B,False,B,19.49000906944275,success
+455,Llama 3.2:1B,llama3.2:1b,B,B,True,B,11.946284770965576,success
+456,Llama 3.2:1B,llama3.2:1b,B,B,True,B,13.589399099349976,success
+457,Llama 3.2:1B,llama3.2:1b,B,A,False,A. darwin,19.517924547195435,success
+458,Llama 3.2:1B,llama3.2:1b,D,D,True,D,10.177670240402222,success
+459,Llama 3.2:1B,llama3.2:1b,A,A,True,A. organ,16.783626079559326,success
+460,Llama 3.2:1B,llama3.2:1b,A,A,True,A. it will float,21.06676411628723,success
+461,Llama 3.2:1B,llama3.2:1b,C,B,False,B,8.664370775222778,success
+462,Llama 3.2:1B,llama3.2:1b,C,D,False,D,10.556864023208618,success
+463,Llama 3.2:1B,llama3.2:1b,A,A,True,A. isotopes,20.38946008682251,success
+464,Llama 3.2:1B,llama3.2:1b,A,A,True,A. solvent,15.034462690353394,success
+465,Llama 3.2:1B,llama3.2:1b,A,D,False,D,9.903062582015991,success
+466,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",16.145527362823486,success
+467,Llama 3.2:1B,llama3.2:1b,B,A,False,A. inverted,20.868898391723633,success
+468,Llama 3.2:1B,llama3.2:1b,C,D,False,D,11.49613642692566,success
+469,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,13.982155799865723,success
+471,Llama 3.2:1B,llama3.2:1b,D,,False,I can't help with that.,22.79553461074829,success
+472,Llama 3.2:1B,llama3.2:1b,D,B,False,B,11.217857122421265,success
+473,Llama 3.2:1B,llama3.2:1b,C,A,False,A. ammonia cycle,24.339101552963257,success
+474,Llama 3.2:1B,llama3.2:1b,A,A,True,A. proteins,18.623387336730957,success
+475,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,13.52332067489624,success
+476,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,25.644851684570312,success
+477,Llama 3.2:1B,llama3.2:1b,A,A,True,"Based on the passage, the correct option is:
+
+A. seamounts",44.485316038131714,success
+478,Llama 3.2:1B,llama3.2:1b,C,B,False,B,11.708223819732666,success
+479,Llama 3.2:1B,llama3.2:1b,D,D,True,D,11.39661192893982,success
+480,Llama 3.2:1B,llama3.2:1b,D,D,True,D,9.94408369064331,success
+481,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,14.01334810256958,success
+482,Llama 3.2:1B,llama3.2:1b,A,A,True,A. preventive vaccinations,20.580660343170166,success
+483,Llama 3.2:1B,llama3.2:1b,C,B,False,B,14.000888347625732,success
+484,Llama 3.2:1B,llama3.2:1b,D,D,True,D,19.042637586593628,success
+485,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",15.395640850067139,success
+486,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.951398372650146,success
+487,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, C",17.94302487373352,success
+488,Llama 3.2:1B,llama3.2:1b,B,B,True,B,11.190237998962402,success
+489,Llama 3.2:1B,llama3.2:1b,C,B,False,B,14.590205669403076,success
+490,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,13.502058506011963,success
+491,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,13.064053773880005,success
+492,Llama 3.2:1B,llama3.2:1b,C,D,False,D,12.331938982009888,success
+493,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",15.75462031364441,success
+494,Llama 3.2:1B,llama3.2:1b,A,B,False,B,10.751923322677612,success
+495,Llama 3.2:1B,llama3.2:1b,B,B,True,B,13.371571779251099,success
+496,Llama 3.2:1B,llama3.2:1b,C,D,False,D,15.094623327255249,success
+497,Llama 3.2:1B,llama3.2:1b,B,B,True,B,20.16306757926941,success
+498,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct option is:
+
+C. carbon",49.05775547027588,success
+499,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",15.863073587417603,success
+500,Llama 3.2:1B,llama3.2:1b,C,C,True,C,16.934674501419067,success
+501,Llama 3.2:1B,llama3.2:1b,C,B,False,B,13.006511211395264,success
+502,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,12.558426141738892,success
+503,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct answer is C. greenhouse gases.,33.571086168289185,success
+504,Llama 3.2:1B,llama3.2:1b,B,B,True,B,11.248256921768188,success
+505,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,26.098374605178833,success
+506,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is A. protazoas.",41.7707314491272,success
+507,Llama 3.2:1B,llama3.2:1b,D,D,True,D,12.872557163238525,success
+508,Llama 3.2:1B,llama3.2:1b,B,B,True,B,11.015625715255737,success
+509,Llama 3.2:1B,llama3.2:1b,B,B,True,B,13.637290477752686,success
+510,Llama 3.2:1B,llama3.2:1b,C,B,False,B,11.497871398925781,success
+511,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,14.754337787628174,success
+512,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,17.75255060195923,success
+513,Llama 3.2:1B,llama3.2:1b,C,D,False,D,11.243308067321777,success
+514,Llama 3.2:1B,llama3.2:1b,B,A,False,A. natural variety,21.82969832420349,success
+515,Llama 3.2:1B,llama3.2:1b,C,B,False,B,10.603024244308472,success
+516,Llama 3.2:1B,llama3.2:1b,D,D,True,D,11.785184144973755,success
+517,Llama 3.2:1B,llama3.2:1b,B,D,False,D,13.029090404510498,success
+518,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the scientific reference passages, the correct answer is:
+
+D. condensation",53.02942490577698,success
+519,Llama 3.2:1B,llama3.2:1b,D,A,False,"A and B are incorrect.
+
+C is incorrect because magnetic compounds do not have strong intermolecular interactions.
+
+D is correct because ionic compounds are known for having high melting and boiling points.",111.87528538703918,success
+520,Llama 3.2:1B,llama3.2:1b,C,A,False,The correct option is A.,26.096991777420044,success
+521,Llama 3.2:1B,llama3.2:1b,B,B,True,B,11.09410548210144,success
+522,Llama 3.2:1B,llama3.2:1b,B,B,True,B,11.33660364151001,success
+523,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C. veins.,29.991161346435547,success
+524,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. biotic and abiotic.",45.175698041915894,success
+525,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. genetic code.",42.89684867858887,success
+526,Llama 3.2:1B,llama3.2:1b,A,A,True,A. vaccine,31.49830937385559,success
+528,Llama 3.2:1B,llama3.2:1b,D,D,True,D,10.896782636642456,success
+529,Llama 3.2:1B,llama3.2:1b,D,D,True,D,16.316704988479614,success
+530,Llama 3.2:1B,llama3.2:1b,B,B,True,B,14.665403127670288,success
+532,Llama 3.2:1B,llama3.2:1b,C,B,False,B,10.625430345535278,success
+533,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. drilling.",32.99315810203552,success
+534,Llama 3.2:1B,llama3.2:1b,B,B,True,B,19.110223054885864,success
+535,Llama 3.2:1B,llama3.2:1b,C,C,True,C,12.716517210006714,success
+536,Llama 3.2:1B,llama3.2:1b,B,A,False,A. stays the same,23.31508731842041,success
+537,Llama 3.2:1B,llama3.2:1b,C,C,True,C,12.931242227554321,success
+538,Llama 3.2:1B,llama3.2:1b,A,A,True,"Based on the retrieved scientific reference passages, the correct answer is:
+
+A. vector",48.174450397491455,success
+539,Llama 3.2:1B,llama3.2:1b,C,A,False,A. reproduction,18.08482074737549,success
+540,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the information provided, the correct option is:
+
+D. carbohydrate",43.74629759788513,success
+541,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",14.97824478149414,success
+542,Llama 3.2:1B,llama3.2:1b,D,A,False,A. cool air mass,22.54293942451477,success
+543,Llama 3.2:1B,llama3.2:1b,C,C,True,C,9.700726509094238,success
+544,Llama 3.2:1B,llama3.2:1b,D,D,True,D,11.24210238456726,success
+545,Llama 3.2:1B,llama3.2:1b,C,C,True,C,12.228817462921143,success
+546,Llama 3.2:1B,llama3.2:1b,C,C,True,C,23.18597936630249,success
+547,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct answer is:
+
+B. commensalism",56.87213134765625,success
+548,Llama 3.2:1B,llama3.2:1b,D,D,True,The correct option is D.,28.41861128807068,success
+549,Llama 3.2:1B,llama3.2:1b,D,D,True,D,18.551143169403076,success
+550,Llama 3.2:1B,llama3.2:1b,B,B,True,B,25.42065715789795,success
+551,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,14.635077953338623,success
+552,Llama 3.2:1B,llama3.2:1b,A,A,True,"Based on the passage, the correct option is:
+
+A. newton (n)",51.02252769470215,success
+553,Llama 3.2:1B,llama3.2:1b,B,B,True,B,11.845481157302856,success
+554,Llama 3.2:1B,llama3.2:1b,A,A,True,A. stem cells,18.728095054626465,success
+555,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,18.58035635948181,success
+556,Llama 3.2:1B,llama3.2:1b,D,D,True,D,22.782628774642944,success
+557,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,14.81541633605957,success
+558,Llama 3.2:1B,llama3.2:1b,D,D,True,D,17.811497926712036,success
+559,Llama 3.2:1B,llama3.2:1b,A,A,True,"A,",12.882431507110596,success
+560,Llama 3.2:1B,llama3.2:1b,B,A,False,A. steadily,17.77660298347473,success
+561,Llama 3.2:1B,llama3.2:1b,C,B,False,B,10.785053730010986,success
+562,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. mass extinction.",40.35765528678894,success
+563,Llama 3.2:1B,llama3.2:1b,D,D,True,D,13.668465375900269,success
+564,Llama 3.2:1B,llama3.2:1b,A,A,True,A. corolla,49.5440890789032,success
+565,Llama 3.2:1B,llama3.2:1b,D,D,True,D,9.255645275115967,success
+566,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,6.252929449081421,success
+567,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.571943044662476,success
+568,Llama 3.2:1B,llama3.2:1b,C,C,True,C,7.891159534454346,success
+569,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",9.320492029190063,success
+570,Llama 3.2:1B,llama3.2:1b,B,B,True,B,10.068720579147339,success
+571,Llama 3.2:1B,llama3.2:1b,C,C,True,C,11.508321523666382,success
+572,Llama 3.2:1B,llama3.2:1b,C,B,False,B,7.338319778442383,success
+573,Llama 3.2:1B,llama3.2:1b,C,C,True,C,7.262755870819092,success
+574,Llama 3.2:1B,llama3.2:1b,B,D,False,D,6.691187143325806,success
+575,Llama 3.2:1B,llama3.2:1b,D,A,False,A. Ten,6.507518291473389,success
+576,Llama 3.2:1B,llama3.2:1b,A,A,True,A. dna,7.5962841510772705,success
+577,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,7.532873630523682,success
+578,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.265282154083252,success
+579,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. krebs.",7.7319722175598145,success
+580,Llama 3.2:1B,llama3.2:1b,A,A,True,A. abrasion,7.499440431594849,success
+581,Llama 3.2:1B,llama3.2:1b,C,B,False,B,10.161494255065918,success
+582,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.67519211769104,success
+583,Llama 3.2:1B,llama3.2:1b,C,B,False,B,6.598831653594971,success
+584,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.507802248001099,success
+585,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,7.662062406539917,success
+586,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",4.785374879837036,success
+587,Llama 3.2:1B,llama3.2:1b,C,C,True,C,5.696681022644043,success
+588,Llama 3.2:1B,llama3.2:1b,D,D,True,D,8.515849590301514,success
+589,Llama 3.2:1B,llama3.2:1b,C,D,False,D,4.471006870269775,success
+590,Llama 3.2:1B,llama3.2:1b,B,B,True,B,5.756387233734131,success
+591,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,7.636962175369263,success
+592,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,14.368242979049683,success
+593,Llama 3.2:1B,llama3.2:1b,C,A,False,A. nociceptors,8.415357112884521,success
+594,Llama 3.2:1B,llama3.2:1b,A,A,True,A. science,7.06635308265686,success
+595,Llama 3.2:1B,llama3.2:1b,C,D,False,D,5.1060874462127686,success
+596,Llama 3.2:1B,llama3.2:1b,C,B,False,B,11.252070903778076,success
+597,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. amoebozoans.",7.24950909614563,success
+598,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is B. cardiovascular.",8.670334100723267,success
+599,Llama 3.2:1B,llama3.2:1b,D,B,False,B,4.5312111377716064,success
+600,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,6.425387382507324,success
+601,Llama 3.2:1B,llama3.2:1b,A,A,True,"A,",8.299397945404053,success
+602,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,8.797981977462769,success
+603,Llama 3.2:1B,llama3.2:1b,A,D,False,D,8.729617834091187,success
+604,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. eukaryotes.",7.584252834320068,success
+531,Llama 3.2:1B,llama3.2:1b,A,A,True,"Based on the passage, the correct answer is:
+
+A. capillary
+
+The passage states that arterioles have the same three tunics as the larger vessels, but the thickness of each is greatly diminished. It also mentions that capillaries are the smallest type of blood vessels, connecting the smallest arteries (arterioles) and veins (venules).",19.101680994033813,success
+605,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.53672981262207,success
+606,Llama 3.2:1B,llama3.2:1b,B,A,False,A. embryo,14.3738534450531,success
+607,Llama 3.2:1B,llama3.2:1b,A,A,True,A. medications,19.807593822479248,success
+608,Llama 3.2:1B,llama3.2:1b,C,A,False,A. eggs,9.024678468704224,success
+609,Llama 3.2:1B,llama3.2:1b,B,B,True,The correct answer is B. chemiosmosis.,5.8882896900177,success
+610,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is A. chloroplasts.",6.96591329574585,success
+611,Llama 3.2:1B,llama3.2:1b,A,A,True,A. monotreme,6.208769083023071,success
+612,Llama 3.2:1B,llama3.2:1b,B,B,True,B,5.8356547355651855,success
+613,Llama 3.2:1B,llama3.2:1b,A,A,True,A. favorable trait,8.040063381195068,success
+614,Llama 3.2:1B,llama3.2:1b,D,D,True,D,4.450602293014526,success
+615,Llama 3.2:1B,llama3.2:1b,B,B,True,B,5.197054386138916,success
+616,Llama 3.2:1B,llama3.2:1b,A,A,True,A. potential energy,5.654557466506958,success
+617,Llama 3.2:1B,llama3.2:1b,B,B,True,B,7.362253665924072,success
+618,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.510777950286865,success
+619,Llama 3.2:1B,llama3.2:1b,D,B,False,B,5.6640944480896,success
+620,Llama 3.2:1B,llama3.2:1b,A,C,False,"Based on the passage, the correct option is:
+
+C. equilibrium arrows",6.255748987197876,success
+621,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",5.551775217056274,success
+622,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.778239488601685,success
+623,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,5.5787200927734375,success
+624,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,9.096156597137451,success
+625,Llama 3.2:1B,llama3.2:1b,A,A,True,A. camouflage,8.52505111694336,success
+626,Llama 3.2:1B,llama3.2:1b,D,A,False,A. muscle,7.6834728717803955,success
+627,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",7.379473686218262,success
+628,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,4.889080762863159,success
+629,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, C",7.808872699737549,success
+630,Llama 3.2:1B,llama3.2:1b,A,A,True,A. retina,6.641154050827026,success
+631,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,6.349350690841675,success
+632,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,9.425813913345337,success
+633,Llama 3.2:1B,llama3.2:1b,C,A,False,"Based on the passage, the correct option is:
+
+A. the nerves",5.729950666427612,success
+634,Llama 3.2:1B,llama3.2:1b,A,A,True,A. two,8.573816299438477,success
+635,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,10.419684171676636,success
+636,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.7083868980407715,success
+637,Llama 3.2:1B,llama3.2:1b,D,A,False,A. minerals,7.695322036743164,success
+638,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.672921657562256,success
+639,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. lead flood battery.",12.052295207977295,success
+640,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",6.896670341491699,success
+641,Llama 3.2:1B,llama3.2:1b,C,B,False,"Based on the passage, the correct answer is:
+
+B. saturated and unsaturated
+
+The passage states that ""unsaturated fatty acids are found in oils"" and that ""oils are liquid lipids that plants use to store energy.""",8.249835968017578,success
+642,Llama 3.2:1B,llama3.2:1b,C,C,True,C,11.112757444381714,success
+643,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,6.2343714237213135,success
+644,Llama 3.2:1B,llama3.2:1b,C,B,False,B,9.260169744491577,success
+645,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct option is:
+
+B. asteroids",4.988492250442505,success
+646,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",4.736050128936768,success
+647,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",5.139616966247559,success
+648,Llama 3.2:1B,llama3.2:1b,B,A,False,A. cold,13.53606629371643,success
+649,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",5.664707660675049,success
+650,Llama 3.2:1B,llama3.2:1b,C,B,False,B,7.6232380867004395,success
+651,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",9.344749450683594,success
+652,Llama 3.2:1B,llama3.2:1b,C,B,False,B,10.117885112762451,success
+653,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",5.890739440917969,success
+654,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.211132287979126,success
+655,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,4.986293077468872,success
+656,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct option is:
+
+B. endothermic",7.022514343261719,success
+657,Llama 3.2:1B,llama3.2:1b,A,A,True,A. ventricle,18.300180196762085,success
+658,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.564531087875366,success
+659,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,6.801233768463135,success
+661,Llama 3.2:1B,llama3.2:1b,D,D,True,D,7.21408486366272,success
+662,Llama 3.2:1B,llama3.2:1b,D,A,False,A. erosion,6.236551761627197,success
+663,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. the cochlea.",9.803750038146973,success
+664,Llama 3.2:1B,llama3.2:1b,C,A,False,A. hyptoxin,6.926353454589844,success
+665,Llama 3.2:1B,llama3.2:1b,A,A,True,A. an ovary,4.568736553192139,success
+666,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, B",6.777583360671997,success
+667,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.075418949127197,success
+668,Llama 3.2:1B,llama3.2:1b,C,A,False,A. stored,10.345180034637451,success
+669,Llama 3.2:1B,llama3.2:1b,A,A,True,"Based on the passage, the correct option is:
+
+A. carbohydrates",5.888485431671143,success
+670,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",4.441160202026367,success
+671,Llama 3.2:1B,llama3.2:1b,A,A,True,"Based on the passage, the correct answer is:
+
+A. heart",5.641599893569946,success
+672,Llama 3.2:1B,llama3.2:1b,A,A,True,A. simple,9.464115858078003,success
+673,Llama 3.2:1B,llama3.2:1b,D,D,True,D,7.732522487640381,success
+674,Llama 3.2:1B,llama3.2:1b,D,B,False,B,6.1655433177948,success
+675,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,7.635308504104614,success
+676,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,4.919865846633911,success
+677,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",6.845745801925659,success
+678,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct option is:
+
+B. dna and proteins",6.064007043838501,success
+679,Llama 3.2:1B,llama3.2:1b,C,C,True,C,6.7254157066345215,success
+680,Llama 3.2:1B,llama3.2:1b,A,A,True,A. water,6.151265859603882,success
+681,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct answer is:
+
+C. solids",4.811542272567749,success
+682,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,11.305401802062988,success
+683,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,4.785877227783203,success
+684,Llama 3.2:1B,llama3.2:1b,D,A,False,"A correct answer is:
+
+D. at different locations",5.681954860687256,success
+685,Llama 3.2:1B,llama3.2:1b,A,A,True,A. galaxies,4.642471551895142,success
+686,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.121995687484741,success
+687,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the passage, the correct answer is:
+
+D. mechanical",4.751537799835205,success
+688,Llama 3.2:1B,llama3.2:1b,B,A,False,A. birth,9.819581031799316,success
+689,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,4.692639589309692,success
+690,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.047821998596191,success
+691,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",5.676420450210571,success
+692,Llama 3.2:1B,llama3.2:1b,A,A,True,A. by dna ligase,7.731361627578735,success
+693,Llama 3.2:1B,llama3.2:1b,A,A,True,The correct option is A. rays.,6.185644626617432,success
+694,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.060307264328003,success
+695,Llama 3.2:1B,llama3.2:1b,C,C,True,C,5.877281904220581,success
+696,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,5.028563976287842,success
+697,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C. oxygen.,5.26444673538208,success
+698,Llama 3.2:1B,llama3.2:1b,A,A,True,A. orbitals,7.630198001861572,success
+699,Llama 3.2:1B,llama3.2:1b,D,A,False,A. wattage,5.481085538864136,success
+700,Llama 3.2:1B,llama3.2:1b,B,B,True,The correct option is B. phases.,5.540205955505371,success
+701,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct option is:
+
+B. citric acid",5.361577749252319,success
+702,Llama 3.2:1B,llama3.2:1b,B,B,True,B,7.405473232269287,success
+703,Llama 3.2:1B,llama3.2:1b,A,A,True,A. small intestine,4.382148027420044,success
+704,Llama 3.2:1B,llama3.2:1b,A,A,True,A. uv light,7.637221097946167,success
+705,Llama 3.2:1B,llama3.2:1b,B,B,True,B,5.7245118618011475,success
+706,Llama 3.2:1B,llama3.2:1b,B,B,True,B,8.851911067962646,success
+707,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.515108346939087,success
+708,Llama 3.2:1B,llama3.2:1b,A,C,False,C,6.060281753540039,success
+709,Llama 3.2:1B,llama3.2:1b,B,A,False,"Based on the passage, the correct answer is:
+
+A. at high temperatures
+
+The passage states that ""Gases are less dense that either solids or liquids,"" which implies that gases are less dense than solids and liquids. This suggests that gases and liquids become solids at high temperatures, where the density difference between the two states is more pronounced.",8.844434022903442,success
+710,Llama 3.2:1B,llama3.2:1b,D,D,True,The correct answer is D. electromagnetic spectrum.,5.806044816970825,success
+711,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,6.106478691101074,success
+712,Llama 3.2:1B,llama3.2:1b,C,C,True,C,5.193537950515747,success
+713,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,5.7152159214019775,success
+714,Llama 3.2:1B,llama3.2:1b,A,A,True,The correct answer is A. electrochemical process.,6.854467391967773,success
+715,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,5.9891839027404785,success
+716,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,8.265132188796997,success
+717,Llama 3.2:1B,llama3.2:1b,C,A,False,A. endoskeleton,6.251276969909668,success
+718,Llama 3.2:1B,llama3.2:1b,D,D,True,D,4.546362638473511,success
+720,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.221943378448486,success
+721,Llama 3.2:1B,llama3.2:1b,C,C,True,C,7.099487543106079,success
+722,Llama 3.2:1B,llama3.2:1b,D,D,True,D,8.777365446090698,success
+723,Llama 3.2:1B,llama3.2:1b,C,B,False,B,9.688605308532715,success
+724,Llama 3.2:1B,llama3.2:1b,D,D,True,D,4.678909778594971,success
+725,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",5.4170918464660645,success
+726,Llama 3.2:1B,llama3.2:1b,D,D,True,D,9.53885555267334,success
+727,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.926356792449951,success
+728,Llama 3.2:1B,llama3.2:1b,D,D,True,The correct option is D.,4.7974934577941895,success
+729,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,7.299273252487183,success
+730,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",4.945617198944092,success
+731,Llama 3.2:1B,llama3.2:1b,D,B,False,B,11.810702085494995,success
+732,Llama 3.2:1B,llama3.2:1b,A,A,True,A. cancer,4.2800633907318115,success
+733,Llama 3.2:1B,llama3.2:1b,C,B,False,B,4.710421800613403,success
+734,Llama 3.2:1B,llama3.2:1b,C,B,False,B,8.581103801727295,success
+735,Llama 3.2:1B,llama3.2:1b,A,A,True,A. muscle,8.473562479019165,success
+736,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",5.669947862625122,success
+737,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.235122442245483,success
+738,Llama 3.2:1B,llama3.2:1b,B,A,False,A. electricity,4.6536829471588135,success
+739,Llama 3.2:1B,llama3.2:1b,A,A,True,"Based on the passage, the correct option is:
+
+A. hydrogen bonding",6.110670328140259,success
+740,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,5.256824016571045,success
+741,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,5.192007303237915,success
+742,Llama 3.2:1B,llama3.2:1b,C,C,True,C,8.558978796005249,success
+743,Llama 3.2:1B,llama3.2:1b,B,A,False,A. bone,5.1247947216033936,success
+744,Llama 3.2:1B,llama3.2:1b,D,D,True,D,10.34243893623352,success
+745,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.911033868789673,success
+746,Llama 3.2:1B,llama3.2:1b,A,A,True,A. abdomen,5.194836616516113,success
+747,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C. axis.,4.270580291748047,success
+748,Llama 3.2:1B,llama3.2:1b,B,B,True,B,11.31039047241211,success
+749,Llama 3.2:1B,llama3.2:1b,B,B,True,The correct option is B. direction,8.193113565444946,success
+750,Llama 3.2:1B,llama3.2:1b,B,B,True,B,7.595508575439453,success
+751,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.551505088806152,success
+752,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,4.550823450088501,success
+753,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",4.858662843704224,success
+754,Llama 3.2:1B,llama3.2:1b,A,A,True,"Based on the passage, the correct option is:
+
+A. the walls",6.4258623123168945,success
+755,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+An experiment is a controlled scientific study of specific variables. A variable is a factor that can take on different values.",5.6862170696258545,success
+756,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",4.864069938659668,success
+757,Llama 3.2:1B,llama3.2:1b,A,A,True,A. white blood cells,5.178464651107788,success
+758,Llama 3.2:1B,llama3.2:1b,A,A,True,A. leaves,5.35127329826355,success
+759,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",5.773046493530273,success
+760,Llama 3.2:1B,llama3.2:1b,D,D,True,D,4.222776412963867,success
+761,Llama 3.2:1B,llama3.2:1b,A,A,True,A. hand,11.013857126235962,success
+762,Llama 3.2:1B,llama3.2:1b,D,A,False,A. in folds,4.242357969284058,success
+763,Llama 3.2:1B,llama3.2:1b,A,A,True,A. chloroplasts,7.595282793045044,success
+764,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",4.809752702713013,success
+765,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct option is:
+
+C. mediterranean",5.862996816635132,success
+766,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.111569404602051,success
+767,Llama 3.2:1B,llama3.2:1b,A,A,True,A. anaerobic,6.5328216552734375,success
+768,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.723716974258423,success
+769,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,6.803373336791992,success
+770,Llama 3.2:1B,llama3.2:1b,D,D,True,D. chemistry,4.2453155517578125,success
+771,Llama 3.2:1B,llama3.2:1b,D,D,True,D,7.31052565574646,success
+772,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,6.671401739120483,success
+773,Llama 3.2:1B,llama3.2:1b,C,A,False,A. carbon,4.727250814437866,success
+774,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,4.247247934341431,success
+775,Llama 3.2:1B,llama3.2:1b,B,A,False,A. no treatment needed,10.350288152694702,success
+776,Llama 3.2:1B,llama3.2:1b,A,B,False,B,3.5958352088928223,success
+777,Llama 3.2:1B,llama3.2:1b,A,A,True,A. logistic growth,5.360044002532959,success
+778,Llama 3.2:1B,llama3.2:1b,C,B,False,B,7.448185920715332,success
+779,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",8.365568399429321,success
+780,Llama 3.2:1B,llama3.2:1b,A,A,True,A. clots,6.0770299434661865,success
+781,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",4.143143892288208,success
+782,Llama 3.2:1B,llama3.2:1b,B,B,True,B,5.540913343429565,success
+783,Llama 3.2:1B,llama3.2:1b,A,A,True,"Based on the retrieved scientific reference passages, the correct answer is:
+
+A. transform plate boundary",4.757933139801025,success
+784,Llama 3.2:1B,llama3.2:1b,A,A,True,A. friction,7.607118129730225,success
+785,Llama 3.2:1B,llama3.2:1b,A,A,True,A. lymph capillaries,7.437813997268677,success
+786,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,5.728235483169556,success
+787,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.918269395828247,success
+788,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,6.270942449569702,success
+789,Llama 3.2:1B,llama3.2:1b,D,A,False,A. air,7.1293792724609375,success
+790,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,4.997277736663818,success
+791,Llama 3.2:1B,llama3.2:1b,B,B,True,The correct answer is B. niche.,7.633558034896851,success
+792,Llama 3.2:1B,llama3.2:1b,B,A,False,A. stable,7.439005374908447,success
+793,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,4.540764570236206,success
+794,Llama 3.2:1B,llama3.2:1b,B,A,False,A. four,11.17378044128418,success
+795,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",5.86112904548645,success
+796,Llama 3.2:1B,llama3.2:1b,B,B,True,B,4.907064914703369,success
+797,Llama 3.2:1B,llama3.2:1b,A,A,True,A. birds,4.834898233413696,success
+798,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,4.347850322723389,success
+799,Llama 3.2:1B,llama3.2:1b,A,A,True,A. hydrocarbons,5.140126705169678,success
+800,Llama 3.2:1B,llama3.2:1b,C,D,False,D,6.2181572914123535,success
+801,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.006101369857788,success
+802,Llama 3.2:1B,llama3.2:1b,D,D,True,The correct answer is D. solvation.,5.027214765548706,success
+803,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,6.48129940032959,success
+804,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,6.114833354949951,success
+805,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, B",5.040807723999023,success
+806,Llama 3.2:1B,llama3.2:1b,B,B,True,B,4.7595579624176025,success
+807,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.441465377807617,success
+808,Llama 3.2:1B,llama3.2:1b,D,D,True,The correct option is D.,5.514138460159302,success
+809,Llama 3.2:1B,llama3.2:1b,B,B,True,B,5.76803994178772,success
+810,Llama 3.2:1B,llama3.2:1b,A,A,True,A. heredity,4.5023932456970215,success
+811,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,4.517254829406738,success
+812,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, D",4.938865423202515,success
+813,Llama 3.2:1B,llama3.2:1b,A,A,True,A. complex placenta,11.945731401443481,success
+814,Llama 3.2:1B,llama3.2:1b,B,B,True,B,4.747399806976318,success
+815,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,5.828216314315796,success
+816,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, C",5.032082557678223,success
+817,Llama 3.2:1B,llama3.2:1b,D,B,False,The correct answer is B. evaporate.,7.165812253952026,success
+818,Llama 3.2:1B,llama3.2:1b,C,A,False,A. diaphragm,5.910974502563477,success
+819,Llama 3.2:1B,llama3.2:1b,C,B,False,B,6.1493752002716064,success
+820,Llama 3.2:1B,llama3.2:1b,B,B,True,B,4.520322322845459,success
+821,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct answer is:
+
+B. velocity",4.6580493450164795,success
+822,Llama 3.2:1B,llama3.2:1b,A,A,True,A. a stream,10.000360250473022,success
+823,Llama 3.2:1B,llama3.2:1b,B,B,True,B,4.129895448684692,success
+824,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct option is:
+
+B. orbits",5.0804314613342285,success
+825,Llama 3.2:1B,llama3.2:1b,D,D,True,D,10.533988237380981,success
+826,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,6.39453387260437,success
+827,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,7.732057094573975,success
+828,Llama 3.2:1B,llama3.2:1b,A,A,True,"Based on the information provided, the correct answer is:
+
+A. open and globular",4.833364486694336,success
+829,Llama 3.2:1B,llama3.2:1b,A,A,True,"A
+
+The correct answer is A. pollinators.",6.292470932006836,success
+830,Llama 3.2:1B,llama3.2:1b,B,B,True,B,5.061206817626953,success
+831,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,11.416022062301636,success
+832,Llama 3.2:1B,llama3.2:1b,A,A,True,A. bear weight,19.488577365875244,success
+833,Llama 3.2:1B,llama3.2:1b,A,B,False,B,6.216092824935913,success
+834,Llama 3.2:1B,llama3.2:1b,A,A,True,A. membrane,6.262588024139404,success
+835,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,5.041630983352661,success
+836,Llama 3.2:1B,llama3.2:1b,B,B,True,B,4.797956943511963,success
+837,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,4.715894937515259,success
+838,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",6.622887372970581,success
+839,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is A. sporozoans.",6.713199615478516,success
+840,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct answer is:
+
+C. deuterium",5.79330849647522,success
+841,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the passage, the correct option is:
+
+D. ionic compounds",5.886796236038208,success
+842,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.388211250305176,success
+843,Llama 3.2:1B,llama3.2:1b,D,D,True,D,8.50735354423523,success
+844,Llama 3.2:1B,llama3.2:1b,B,A,False,The correct option is A.,5.798793077468872,success
+845,Llama 3.2:1B,llama3.2:1b,A,A,True,A. absorption,4.281652450561523,success
+846,Llama 3.2:1B,llama3.2:1b,A,A,True,A. sperm,6.083920478820801,success
+847,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,5.726716041564941,success
+848,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.683528661727905,success
+849,Llama 3.2:1B,llama3.2:1b,D,B,False,B,12.075059175491333,success
+850,Llama 3.2:1B,llama3.2:1b,B,B,True,B,8.246757984161377,success
+851,Llama 3.2:1B,llama3.2:1b,B,B,True,B,7.012026786804199,success
+852,Llama 3.2:1B,llama3.2:1b,C,C,True,C,10.090203762054443,success
+853,Llama 3.2:1B,llama3.2:1b,A,D,False,D. learned,5.710564136505127,success
+854,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the passage, the correct option is:
+
+D. sweat glands",4.6275482177734375,success
+855,Llama 3.2:1B,llama3.2:1b,B,B,True,B,10.039483547210693,success
+856,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is D. cardiac output.",7.962761640548706,success
+857,Llama 3.2:1B,llama3.2:1b,C,A,False,"A
+
+The correct answer is A. pteradactyls.",12.371971845626831,success
+858,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",9.233517408370972,success
+859,Llama 3.2:1B,llama3.2:1b,B,A,False,"A, B",9.529755115509033,success
+860,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",6.856123924255371,success
+861,Llama 3.2:1B,llama3.2:1b,A,A,True,A. carbon,5.634919166564941,success
+862,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.921159029006958,success
+863,Llama 3.2:1B,llama3.2:1b,A,A,True,A. the liver,15.905486822128296,success
+864,Llama 3.2:1B,llama3.2:1b,A,A,True,A. base,6.240716934204102,success
+865,Llama 3.2:1B,llama3.2:1b,D,A,False,"A,",11.013932943344116,success
+866,Llama 3.2:1B,llama3.2:1b,C,,False,I can't help with that.,7.136755704879761,success
+867,Llama 3.2:1B,llama3.2:1b,D,D,True,D,9.169087648391724,success
+868,Llama 3.2:1B,llama3.2:1b,A,A,True,A. electricity,11.41560697555542,success
+869,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,11.10650634765625,success
+870,Llama 3.2:1B,llama3.2:1b,A,A,True,A. sensory,8.260207414627075,success
+871,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,6.573451042175293,success
+872,Llama 3.2:1B,llama3.2:1b,D,B,False,B,13.658043146133423,success
+873,Llama 3.2:1B,llama3.2:1b,D,D,True,D,9.615108013153076,success
+874,Llama 3.2:1B,llama3.2:1b,A,A,True,A. plants,10.286278247833252,success
+875,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the provided scientific reference passages, the correct answer is:
+
+B. conduction",8.09808874130249,success
+876,Llama 3.2:1B,llama3.2:1b,D,D,True,D,20.825729370117188,success
+877,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.399873495101929,success
+878,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct answer is:
+
+B. natural selection",19.148107767105103,success
+879,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct option is:
+
+B. fatty acids",24.40316128730774,success
+880,Llama 3.2:1B,llama3.2:1b,A,A,True,A and D,12.331597566604614,success
+881,Llama 3.2:1B,llama3.2:1b,D,D,True,D,8.897453308105469,success
+882,Llama 3.2:1B,llama3.2:1b,C,A,False,"A, C",12.389942169189453,success
+883,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.985731601715088,success
+884,Llama 3.2:1B,llama3.2:1b,D,B,False,B,11.994568824768066,success
+886,Llama 3.2:1B,llama3.2:1b,C,B,False,B,9.512000560760498,success
+887,Llama 3.2:1B,llama3.2:1b,B,A,False,A. vegetative,16.245532512664795,success
+888,Llama 3.2:1B,llama3.2:1b,B,B,True,B,9.477510690689087,success
+889,Llama 3.2:1B,llama3.2:1b,D,D,True,D,7.867504358291626,success
+890,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,10.319869995117188,success
+891,Llama 3.2:1B,llama3.2:1b,D,A,False,A. organ,13.097502946853638,success
+892,Llama 3.2:1B,llama3.2:1b,B,B,True,B,10.484878301620483,success
+893,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,21.4841570854187,success
+894,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,11.957014083862305,success
+895,Llama 3.2:1B,llama3.2:1b,B,C,False,The correct answer is C. changes volume.,26.872045516967773,success
+896,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct answer is:
+
+B. ileum",35.85460829734802,success
+897,Llama 3.2:1B,llama3.2:1b,A,A,True,A. buoyancy,18.288069248199463,success
+898,Llama 3.2:1B,llama3.2:1b,D,B,False,"Based on the passage, the correct option is:
+
+B. electricity",33.8952579498291,success
+899,Llama 3.2:1B,llama3.2:1b,B,A,False,A. symbiosis,16.567527055740356,success
+900,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,11.516458749771118,success
+901,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,13.52613377571106,success
+902,Llama 3.2:1B,llama3.2:1b,B,B,True,B,11.793798446655273,success
+903,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,10.777398109436035,success
+904,Llama 3.2:1B,llama3.2:1b,B,B,True,B,10.329635858535767,success
+905,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,11.571777820587158,success
+906,Llama 3.2:1B,llama3.2:1b,A,A,True,A. hydrogen,16.19506287574768,success
+907,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C. element.,24.910261631011963,success
+908,Llama 3.2:1B,llama3.2:1b,A,A,True,A. porous,20.254291772842407,success
+909,Llama 3.2:1B,llama3.2:1b,C,A,False,A. energy,13.300265312194824,success
+910,Llama 3.2:1B,llama3.2:1b,A,A,True,A. tetrahedral,19.51152992248535,success
+911,Llama 3.2:1B,llama3.2:1b,D,D,True,D,12.588158130645752,success
+912,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the definition of ""food"" as ""substances that provide energy and nutrients for growth and maintenance,"" the correct answer is:
+
+D. photosynthesis",75.84692811965942,success
+913,Llama 3.2:1B,llama3.2:1b,B,B,True,B,8.506096363067627,success
+914,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, D",13.539287328720093,success
+915,Llama 3.2:1B,llama3.2:1b,C,C,True,The correct option is C. neurotransmitters.,27.805185079574585,success
+916,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct option is:
+
+C. energy",34.64762353897095,success
+917,Llama 3.2:1B,llama3.2:1b,A,A,True,A. ideal,12.369900465011597,success
+918,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct answer is:
+
+C. inhibitor
+
+Malonate is mentioned as a substance that ""may allow reactions to occur by different pathways that have lower activation energy."" This suggests that malonate is an inhibitor of the enzyme succinate dehydrogenase, as it reduces the activation energy needed for the reaction to occur.",165.3914852142334,success
+919,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,11.147017240524292,success
+920,Llama 3.2:1B,llama3.2:1b,D,D,True,D,10.277888059616089,success
+921,Llama 3.2:1B,llama3.2:1b,A,A,True,"A,",11.896605968475342,success
+922,Llama 3.2:1B,llama3.2:1b,C,C,True,C,8.572713851928711,success
+923,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct answer is:
+
+B. oceanic",38.647321462631226,success
+924,Llama 3.2:1B,llama3.2:1b,A,A,True,A. slowly,13.46668267250061,success
+925,Llama 3.2:1B,llama3.2:1b,D,D,True,D,17.576234340667725,success
+926,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, B",7.017007350921631,success
+928,Llama 3.2:1B,llama3.2:1b,B,A,False,A. dieting,10.265279293060303,success
+929,Llama 3.2:1B,llama3.2:1b,B,B,True,B,5.976608991622925,success
+930,Llama 3.2:1B,llama3.2:1b,C,A,False,A. residual fission,6.4103686809539795,success
+931,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",6.377147436141968,success
+932,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,5.121545076370239,success
+933,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct option is:
+
+B. digestive system",5.070713758468628,success
+934,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,6.429556131362915,success
+935,Llama 3.2:1B,llama3.2:1b,B,B,True,B,7.299399375915527,success
+936,Llama 3.2:1B,llama3.2:1b,D,D,True,D,4.652069568634033,success
+937,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.13156533241272,success
+938,Llama 3.2:1B,llama3.2:1b,C,A,False,A. circle,7.798232555389404,success
+939,Llama 3.2:1B,llama3.2:1b,B,B,True,B,10.58735203742981,success
+940,Llama 3.2:1B,llama3.2:1b,C,C,True,"Based on the passage, the correct option is:
+
+C. sun",5.5111000537872314,success
+941,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,8.214569568634033,success
+942,Llama 3.2:1B,llama3.2:1b,A,A,True,A. progesterone,16.705843925476074,success
+943,Llama 3.2:1B,llama3.2:1b,D,A,False,"A, D",5.881250858306885,success
+944,Llama 3.2:1B,llama3.2:1b,C,C,True,C,6.05402946472168,success
+945,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.502222061157227,success
+946,Llama 3.2:1B,llama3.2:1b,D,D,True,D,8.7746262550354,success
+947,Llama 3.2:1B,llama3.2:1b,B,A,False,"A
+
+The correct answer is A. protozoa.",5.8387672901153564,success
+948,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.712645769119263,success
+949,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.594748020172119,success
+950,Llama 3.2:1B,llama3.2:1b,B,B,True,B,4.941786527633667,success
+951,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.05326771736145,success
+952,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the passage, the correct answer is:
+
+D. 4
+
+The passage states that the heart has ""four-chambered"" and mentions the left and right ventricles, which are two of the four chambers.",8.221851825714111,success
+953,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,7.540237903594971,success
+954,Llama 3.2:1B,llama3.2:1b,B,A,False,A. atomic formula,7.077879190444946,success
+955,Llama 3.2:1B,llama3.2:1b,B,A,False,A. cells,5.633479356765747,success
+956,Llama 3.2:1B,llama3.2:1b,A,A,True,A. temperature,9.583128929138184,success
+957,Llama 3.2:1B,llama3.2:1b,A,A,True,A. going dormant,7.962330102920532,success
+958,Llama 3.2:1B,llama3.2:1b,D,D,True,D,5.561686038970947,success
+959,Llama 3.2:1B,llama3.2:1b,B,A,False,A. eating plants or sediments,9.54466724395752,success
+960,Llama 3.2:1B,llama3.2:1b,D,A,False,A. aqueous,8.783155679702759,success
+961,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.249139070510864,success
+962,Llama 3.2:1B,llama3.2:1b,A,A,True,A. formula,6.2507617473602295,success
+963,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,7.375704526901245,success
+964,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,5.150377511978149,success
+965,Llama 3.2:1B,llama3.2:1b,C,B,False,B,5.3820202350616455,success
+966,Llama 3.2:1B,llama3.2:1b,D,D,True,D,4.642377614974976,success
+967,Llama 3.2:1B,llama3.2:1b,B,B,True,B,4.028988361358643,success
+968,Llama 3.2:1B,llama3.2:1b,C,A,False,A. evolution,4.700734853744507,success
+969,Llama 3.2:1B,llama3.2:1b,B,B,True,B,8.846616744995117,success
+970,Llama 3.2:1B,llama3.2:1b,B,B,True,B,6.751952171325684,success
+971,Llama 3.2:1B,llama3.2:1b,C,B,False,B,4.859905958175659,success
+972,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,10.237070560455322,success
+973,Llama 3.2:1B,llama3.2:1b,D,A,False,"A
+
+The correct answer is A. lakes.",6.475003957748413,success
+974,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,18.75008511543274,success
+975,Llama 3.2:1B,llama3.2:1b,A,A,True,"A and B are incorrect, as Hertz proved that electromagnetic waves travel at the speed of light.",7.201670408248901,success
+976,Llama 3.2:1B,llama3.2:1b,A,A,True,A. blood type,8.081929206848145,success
+977,Llama 3.2:1B,llama3.2:1b,A,A,True,A. surface,5.4931321144104,success
+978,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the passage, the correct answer is:
+
+D. citric acid
+
+The passage states that citrate is an ionized form of citric acid.",7.024632692337036,success
+979,Llama 3.2:1B,llama3.2:1b,D,D,True,D,7.358836650848389,success
+980,Llama 3.2:1B,llama3.2:1b,B,B,True,"Based on the passage, the correct option is:
+
+B. endocrine and nervous",9.482707262039185,success
+981,Llama 3.2:1B,llama3.2:1b,A,A,True,A.,6.8861894607543945,success
+982,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, B",9.881467342376709,success
+983,Llama 3.2:1B,llama3.2:1b,D,A,False,"Based on the passage, a solution with a pH lower than 7 is called an acid.",5.957718849182129,success
+984,Llama 3.2:1B,llama3.2:1b,C,A,False,A.,5.854483127593994,success
+985,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.335728406906128,success
+986,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,6.22672963142395,success
+987,Llama 3.2:1B,llama3.2:1b,A,A,True,"A, C",4.246371746063232,success
+988,Llama 3.2:1B,llama3.2:1b,B,A,False,A.,10.819782257080078,success
+989,Llama 3.2:1B,llama3.2:1b,D,D,True,The correct option is D.,4.824423313140869,success
+990,Llama 3.2:1B,llama3.2:1b,D,D,True,"Based on the passage, the correct answer is:
+
+D. secondary
+
+Explanation: Secondary consumers are carnivores that eat herbivores.",6.691836595535278,success
+991,Llama 3.2:1B,llama3.2:1b,A,A,True,A. photosynthesis,8.61436939239502,success
+992,Llama 3.2:1B,llama3.2:1b,A,A,True,A. blood pressure,8.231910943984985,success
+993,Llama 3.2:1B,llama3.2:1b,D,D,True,D,6.768343925476074,success
+994,Llama 3.2:1B,llama3.2:1b,C,B,False,B,7.495705842971802,success
+995,Llama 3.2:1B,llama3.2:1b,B,B,True,B,3.568122148513794,success
+996,Llama 3.2:1B,llama3.2:1b,D,B,False,B,7.235534906387329,success
+997,Llama 3.2:1B,llama3.2:1b,D,A,False,A.,4.80106520652771,success
+998,Llama 3.2:1B,llama3.2:1b,C,A,False,A. living thing,5.796098470687866,success
+999,Llama 3.2:1B,llama3.2:1b,C,D,False,D,6.808127164840698,success
+1000,Llama 3.2:1B,llama3.2:1b,C,B,False,B,7.834857225418091,success

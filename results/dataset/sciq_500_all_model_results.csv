@@ -1,0 +1,2021 @@
+question_id,model,predicted_answer,correct_answer,correct,response_time,model_response,status
+0,gemma3:1b,C,B,False,8.98823356628418,"C
+",success
+1,gemma3:1b,B,B,True,3.409418821334839,"B
+",success
+2,gemma3:1b,D,D,True,3.10439395904541,"D
+",success
+3,gemma3:1b,D,D,True,3.188249111175537,"D
+",success
+4,gemma3:1b,A,A,True,3.1470108032226562,"A
+",success
+5,gemma3:1b,B,C,False,2.926131010055542,"B
+",success
+6,gemma3:1b,C,C,True,3.0943353176116943,"C
+",success
+7,gemma3:1b,B,B,True,3.166858673095703,"B
+",success
+8,gemma3:1b,A,A,True,2.9752466678619385,"A
+",success
+9,gemma3:1b,A,D,False,3.010361909866333,"A
+",success
+10,gemma3:1b,A,A,True,3.028303623199463,"A
+",success
+11,gemma3:1b,D,B,False,2.9981656074523926,"D
+",success
+12,gemma3:1b,D,D,True,3.0994460582733154,"D
+",success
+13,gemma3:1b,C,D,False,3.0314934253692627,"C
+",success
+14,gemma3:1b,B,B,True,3.1351394653320312,"B
+",success
+15,gemma3:1b,A,A,True,3.141981363296509,"A
+",success
+16,gemma3:1b,C,C,True,3.209717273712158,"C
+",success
+17,gemma3:1b,C,D,False,5.531031370162964,"C
+",success
+18,gemma3:1b,D,D,True,3.197911024093628,"D
+",success
+19,gemma3:1b,A,A,True,3.0691444873809814,"A
+",success
+20,gemma3:1b,A,B,False,3.3844377994537354,"A
+",success
+21,gemma3:1b,C,B,False,4.392874479293823,"C
+",success
+22,gemma3:1b,C,C,True,3.315419912338257,"C
+",success
+23,gemma3:1b,C,D,False,3.2717483043670654,"C
+",success
+24,gemma3:1b,D,D,True,3.375776767730713,"D
+",success
+25,gemma3:1b,D,D,True,3.111802101135254,"D
+",success
+26,gemma3:1b,D,C,False,3.453490734100342,"D
+",success
+27,gemma3:1b,C,A,False,3.775747776031494,"C
+",success
+28,gemma3:1b,D,D,True,3.5061628818511963,"D
+",success
+29,gemma3:1b,D,D,True,4.934098958969116,"D
+",success
+30,gemma3:1b,B,A,False,5.425171375274658,"B
+",success
+31,gemma3:1b,D,D,True,6.393336534500122,"D
+",success
+32,gemma3:1b,B,D,False,3.542982339859009,"B
+",success
+33,gemma3:1b,C,C,True,3.9875142574310303,"C
+",success
+34,gemma3:1b,B,B,True,3.6390411853790283,"B
+",success
+35,gemma3:1b,D,D,True,3.629967451095581,"D
+",success
+36,gemma3:1b,B,B,True,3.3352668285369873,"B
+",success
+37,gemma3:1b,A,C,False,4.45066499710083,"A
+",success
+38,gemma3:1b,C,B,False,3.496987819671631,"C
+",success
+39,gemma3:1b,A,A,True,3.041748285293579,"A
+",success
+40,gemma3:1b,D,D,True,3.078732967376709,"D
+",success
+41,gemma3:1b,A,A,True,3.330379009246826,"A
+",success
+42,gemma3:1b,C,C,True,3.3696019649505615,"C
+",success
+43,gemma3:1b,A,A,True,3.836479425430298,"A
+",success
+44,gemma3:1b,B,B,True,3.1352250576019287,"B
+",success
+45,gemma3:1b,C,C,True,3.279367446899414,"C
+",success
+46,gemma3:1b,C,D,False,4.292213439941406,"C
+",success
+47,gemma3:1b,A,A,True,3.2646405696868896,"A
+",success
+48,gemma3:1b,B,B,True,3.1650338172912598,"B
+",success
+49,gemma3:1b,C,D,False,3.415736198425293,"C
+",success
+50,gemma3:1b,C,C,True,3.417772054672241,"C
+",success
+51,gemma3:1b,A,A,True,3.0567784309387207,"A
+",success
+52,gemma3:1b,D,D,True,3.161113739013672,"D
+",success
+53,gemma3:1b,A,A,True,3.481358528137207,"A
+",success
+54,gemma3:1b,A,A,True,3.277411937713623,"A
+",success
+55,gemma3:1b,D,D,True,3.2257251739501953,"D
+",success
+56,gemma3:1b,C,B,False,3.0548195838928223,"C
+",success
+57,gemma3:1b,C,C,True,3.1077992916107178,"C
+",success
+58,gemma3:1b,B,A,False,3.0718958377838135,"B
+",success
+59,gemma3:1b,C,B,False,3.0935747623443604,"C
+",success
+60,gemma3:1b,D,D,True,3.14212703704834,"D
+",success
+61,gemma3:1b,A,A,True,3.1600162982940674,"A
+",success
+62,gemma3:1b,C,C,True,3.428464651107788,"C
+",success
+63,gemma3:1b,A,A,True,3.6165287494659424,"A
+",success
+64,gemma3:1b,B,B,True,3.647012233734131,"B
+",success
+65,gemma3:1b,D,A,False,3.1852352619171143,"D
+",success
+66,gemma3:1b,A,A,True,3.5217738151550293,"A
+",success
+67,gemma3:1b,A,D,False,3.3169775009155273,"A
+",success
+68,gemma3:1b,D,A,False,3.1812100410461426,"D
+",success
+69,gemma3:1b,C,D,False,3.353773593902588,"C
+",success
+70,gemma3:1b,D,D,True,3.0611989498138428,"D
+",success
+71,gemma3:1b,A,A,True,3.4077980518341064,"A
+",success
+72,gemma3:1b,C,C,True,3.4006457328796387,"C
+",success
+73,gemma3:1b,C,C,True,3.3326339721679688,"C
+",success
+74,gemma3:1b,C,A,False,3.02636981010437,"C
+",success
+75,gemma3:1b,C,C,True,3.0167407989501953,"C
+",success
+76,gemma3:1b,B,B,True,3.2477686405181885,"B
+",success
+77,gemma3:1b,A,A,True,3.2020115852355957,"A
+",success
+78,gemma3:1b,B,B,True,3.136737823486328,"B
+",success
+79,gemma3:1b,C,A,False,3.254509687423706,"C
+",success
+80,gemma3:1b,A,A,True,3.4009571075439453,"A
+",success
+81,gemma3:1b,B,B,True,3.398426055908203,"B
+",success
+82,gemma3:1b,B,C,False,3.3724241256713867,"B
+",success
+83,gemma3:1b,C,C,True,3.408975601196289,"C
+",success
+84,gemma3:1b,B,B,True,3.354076862335205,"B
+",success
+85,gemma3:1b,D,D,True,3.0940322875976562,"D
+",success
+86,gemma3:1b,C,C,True,5.380929946899414,"C
+",success
+87,gemma3:1b,A,A,True,3.8940532207489014,"A
+",success
+88,gemma3:1b,A,A,True,3.9810218811035156,"A
+",success
+89,gemma3:1b,B,B,True,6.5125603675842285,"B
+",success
+90,gemma3:1b,B,B,True,4.639414310455322,"B
+",success
+91,gemma3:1b,B,A,False,3.5650336742401123,"B
+",success
+92,gemma3:1b,C,C,True,3.5208094120025635,"C
+",success
+93,gemma3:1b,C,C,True,3.934309244155884,"C
+",success
+94,gemma3:1b,A,A,True,3.416491985321045,"A
+",success
+95,gemma3:1b,C,C,True,3.175157308578491,"C
+",success
+96,gemma3:1b,C,C,True,3.209120273590088,"C
+",success
+97,gemma3:1b,B,A,False,3.0357680320739746,"B
+",success
+98,gemma3:1b,B,B,True,3.3450090885162354,"B
+",success
+99,gemma3:1b,C,C,True,3.470957040786743,"C
+",success
+100,gemma3:1b,C,C,True,3.918003559112549,"C
+",success
+101,gemma3:1b,B,B,True,3.089212656021118,"B
+",success
+102,gemma3:1b,C,C,True,3.512174129486084,"C
+",success
+103,gemma3:1b,C,B,False,3.3629939556121826,"C
+",success
+104,gemma3:1b,D,D,True,3.7097508907318115,"D
+",success
+105,gemma3:1b,B,B,True,3.154279947280884,"B
+",success
+106,gemma3:1b,C,C,True,3.1704604625701904,"C
+",success
+107,gemma3:1b,C,D,False,3.3056063652038574,"C
+",success
+108,gemma3:1b,C,C,True,3.411012649536133,"C
+",success
+109,gemma3:1b,C,C,True,3.5827395915985107,"C
+",success
+110,gemma3:1b,D,D,True,4.243446111679077,"D
+",success
+111,gemma3:1b,C,B,False,3.2223517894744873,"C
+",success
+112,gemma3:1b,D,D,True,4.957905054092407,"D
+",success
+113,gemma3:1b,C,D,False,3.114863157272339,"C
+",success
+114,gemma3:1b,D,A,False,3.164353609085083,"D
+",success
+115,gemma3:1b,D,D,True,3.0776619911193848,"D
+",success
+116,gemma3:1b,C,C,True,3.4247992038726807,"C
+",success
+117,gemma3:1b,C,D,False,3.2870254516601562,"C
+",success
+118,gemma3:1b,C,C,True,3.157193899154663,"C
+",success
+119,gemma3:1b,D,D,True,3.4099395275115967,"D
+",success
+120,gemma3:1b,A,C,False,4.598836183547974,"A
+",success
+121,gemma3:1b,A,A,True,3.550323724746704,"A
+",success
+122,gemma3:1b,A,A,True,3.4752144813537598,"A
+",success
+123,gemma3:1b,B,B,True,3.05733323097229,"B
+",success
+124,gemma3:1b,C,B,False,3.138806104660034,"C
+",success
+125,gemma3:1b,B,B,True,3.055546760559082,"B
+",success
+126,gemma3:1b,B,B,True,3.011909246444702,"B
+",success
+127,gemma3:1b,C,B,False,3.586205244064331,"C
+",success
+128,gemma3:1b,A,A,True,3.1809401512145996,"A
+",success
+129,gemma3:1b,D,D,True,3.0959131717681885,"D
+",success
+130,gemma3:1b,C,C,True,3.233992338180542,"C
+",success
+131,gemma3:1b,D,B,False,3.1596264839172363,"D
+",success
+132,gemma3:1b,A,A,True,3.1865346431732178,"A
+",success
+133,gemma3:1b,D,D,True,3.714210271835327,"D
+",success
+134,gemma3:1b,B,B,True,3.2620224952697754,"B
+",success
+135,gemma3:1b,A,A,True,3.14209246635437,"A
+",success
+136,gemma3:1b,C,D,False,3.262662649154663,"C
+",success
+137,gemma3:1b,D,B,False,3.292236566543579,"D
+",success
+138,gemma3:1b,D,D,True,3.3982386589050293,"D
+",success
+139,gemma3:1b,B,B,True,3.485938310623169,"B
+",success
+140,gemma3:1b,D,D,True,3.8149964809417725,"D
+",success
+141,gemma3:1b,B,B,True,3.1677582263946533,"B
+",success
+142,gemma3:1b,D,D,True,4.292072057723999,"D
+",success
+143,gemma3:1b,D,D,True,2.9444336891174316,"D
+",success
+144,gemma3:1b,B,B,True,3.1302878856658936,"B
+",success
+145,gemma3:1b,B,C,False,3.234157085418701,"B
+",success
+146,gemma3:1b,D,D,True,4.275057315826416,"D
+",success
+147,gemma3:1b,B,C,False,3.6766982078552246,"B
+",success
+148,gemma3:1b,B,B,True,3.8954808712005615,"B
+",success
+149,gemma3:1b,C,C,True,5.182644605636597,"C
+",success
+150,gemma3:1b,D,C,False,4.0742268562316895,"D
+",success
+151,gemma3:1b,C,D,False,4.008741855621338,"C
+",success
+152,gemma3:1b,D,D,True,3.7644944190979004,"D
+",success
+153,gemma3:1b,D,D,True,3.730166435241699,"D
+",success
+154,gemma3:1b,A,A,True,4.013047933578491,"A
+",success
+155,gemma3:1b,A,A,True,3.490203380584717,"A
+",success
+156,gemma3:1b,A,A,True,3.6648168563842773,"A
+",success
+157,gemma3:1b,A,A,True,3.384723663330078,"A
+",success
+158,gemma3:1b,A,A,True,3.1059279441833496,"A
+",success
+159,gemma3:1b,C,C,True,3.172165870666504,"C
+",success
+160,gemma3:1b,C,C,True,3.449965476989746,"C
+",success
+161,gemma3:1b,B,D,False,4.4624409675598145,"B
+",success
+162,gemma3:1b,D,C,False,3.52325701713562,"D
+",success
+163,gemma3:1b,C,D,False,3.4083800315856934,"C
+",success
+164,gemma3:1b,C,C,True,3.257059097290039,"C
+",success
+165,gemma3:1b,A,A,True,3.801443576812744,"A
+",success
+166,gemma3:1b,B,B,True,3.109832286834717,"B
+",success
+167,gemma3:1b,D,D,True,3.279465675354004,"D
+",success
+168,gemma3:1b,C,D,False,3.3452489376068115,"C
+",success
+169,gemma3:1b,C,C,True,3.0914440155029297,"C
+",success
+170,gemma3:1b,A,A,True,3.2368597984313965,"A
+",success
+171,gemma3:1b,A,D,False,3.080310106277466,"A
+",success
+172,gemma3:1b,B,B,True,3.393145799636841,"B
+",success
+173,gemma3:1b,D,D,True,3.070237159729004,"D
+",success
+174,gemma3:1b,A,D,False,3.2235074043273926,"A
+",success
+175,gemma3:1b,D,D,True,3.1608026027679443,"D
+",success
+176,gemma3:1b,D,D,True,2.9647467136383057,"D
+",success
+177,gemma3:1b,A,A,True,3.049730062484741,"A
+",success
+178,gemma3:1b,C,C,True,3.1127090454101562,"C
+",success
+179,gemma3:1b,B,B,True,3.1474554538726807,"B
+",success
+180,gemma3:1b,C,B,False,3.139848232269287,"C
+",success
+181,gemma3:1b,A,A,True,3.116213083267212,"A
+",success
+182,gemma3:1b,C,C,True,3.1317191123962402,"C
+",success
+183,gemma3:1b,D,D,True,3.3212461471557617,"D
+",success
+184,gemma3:1b,C,A,False,3.286604404449463,"C
+",success
+185,gemma3:1b,C,C,True,3.049532413482666,"C
+",success
+186,gemma3:1b,A,D,False,3.1249775886535645,"A
+",success
+187,gemma3:1b,D,D,True,3.131370782852173,"D
+",success
+188,gemma3:1b,D,D,True,3.186271905899048,"D
+",success
+189,gemma3:1b,B,B,True,3.008786916732788,"B
+",success
+190,gemma3:1b,D,D,True,3.201907157897949,"D
+",success
+191,gemma3:1b,C,B,False,3.09667706489563,"C
+",success
+192,gemma3:1b,A,A,True,3.0102651119232178,"A
+",success
+193,gemma3:1b,C,D,False,3.45037841796875,"C
+",success
+194,gemma3:1b,C,D,False,3.3200950622558594,"C
+",success
+195,gemma3:1b,C,D,False,3.101491928100586,"C
+",success
+196,gemma3:1b,A,C,False,3.1467056274414062,"A
+",success
+197,gemma3:1b,B,B,True,3.9135630130767822,"B
+",success
+198,gemma3:1b,B,D,False,3.35750150680542,"B
+",success
+199,gemma3:1b,C,C,True,3.136517286300659,"C
+",success
+200,gemma3:1b,C,B,False,3.1032397747039795,"C
+",success
+201,gemma3:1b,B,B,True,3.044926643371582,"B
+",success
+202,gemma3:1b,A,D,False,3.1865339279174805,"A
+",success
+203,gemma3:1b,D,D,True,2.98252010345459,"D
+",success
+204,gemma3:1b,C,A,False,3.312788963317871,"C
+",success
+205,gemma3:1b,C,A,False,3.2182137966156006,"C
+",success
+206,gemma3:1b,A,B,False,3.1267013549804688,"A
+",success
+207,gemma3:1b,B,B,True,3.354764461517334,"B
+",success
+208,gemma3:1b,C,C,True,3.062987804412842,"C
+",success
+209,gemma3:1b,D,D,True,3.1651766300201416,"D
+",success
+210,gemma3:1b,C,A,False,3.143602132797241,"C
+",success
+211,gemma3:1b,B,D,False,3.216981887817383,"B
+",success
+212,gemma3:1b,C,D,False,3.261461019515991,"C
+",success
+213,gemma3:1b,A,A,True,3.3231489658355713,"A
+",success
+214,gemma3:1b,C,B,False,3.1447696685791016,"C
+",success
+215,gemma3:1b,D,D,True,3.129516363143921,"D
+",success
+216,gemma3:1b,A,A,True,3.1299688816070557,"A
+",success
+217,gemma3:1b,C,B,False,3.2252254486083984,"C
+",success
+218,gemma3:1b,A,A,True,3.2212040424346924,"A
+",success
+219,gemma3:1b,B,B,True,3.0135843753814697,"B
+",success
+220,gemma3:1b,A,A,True,3.20621395111084,"A
+",success
+221,gemma3:1b,A,A,True,3.286959171295166,"A
+",success
+222,gemma3:1b,A,A,True,3.180765390396118,"A
+",success
+223,gemma3:1b,B,D,False,3.1293325424194336,"B
+",success
+224,gemma3:1b,A,A,True,3.589411973953247,"A
+",success
+225,gemma3:1b,A,B,False,3.898085594177246,"A
+",success
+226,gemma3:1b,C,C,True,3.427299737930298,"C
+",success
+227,gemma3:1b,C,B,False,3.2610511779785156,"C
+",success
+228,gemma3:1b,D,D,True,4.1205527782440186,"D
+",success
+229,gemma3:1b,C,C,True,3.682033061981201,"C
+",success
+230,gemma3:1b,D,A,False,4.9986491203308105,"D
+",success
+231,gemma3:1b,B,B,True,3.5035154819488525,"B
+",success
+232,gemma3:1b,A,A,True,3.899674892425537,"A
+",success
+233,gemma3:1b,A,A,True,3.878126621246338,"A
+",success
+234,gemma3:1b,A,A,True,3.339827060699463,"A
+",success
+235,gemma3:1b,C,C,True,3.407825231552124,"C
+",success
+236,gemma3:1b,B,B,True,3.1888203620910645,"B
+",success
+237,gemma3:1b,D,A,False,3.2189266681671143,"D
+",success
+238,gemma3:1b,B,B,True,3.2085766792297363,"B
+",success
+239,gemma3:1b,B,B,True,4.917614221572876,"B
+",success
+240,gemma3:1b,A,A,True,4.081464529037476,"A
+",success
+241,gemma3:1b,C,D,False,3.5902159214019775,"C
+",success
+242,gemma3:1b,B,C,False,3.322709798812866,"B
+",success
+243,gemma3:1b,C,C,True,3.310335397720337,"C
+",success
+244,gemma3:1b,C,C,True,3.454193115234375,"C
+",success
+245,gemma3:1b,C,B,False,3.1790058612823486,"C
+",success
+246,gemma3:1b,C,C,True,3.146467685699463,"C
+",success
+247,gemma3:1b,D,C,False,3.2380406856536865,"D
+",success
+248,gemma3:1b,D,D,True,3.878730058670044,"D
+",success
+249,gemma3:1b,A,A,True,3.1657567024230957,"A
+",success
+250,gemma3:1b,C,B,False,3.2552008628845215,"C
+",success
+251,gemma3:1b,D,A,False,3.791379928588867,"D
+",success
+252,gemma3:1b,A,A,True,3.2353429794311523,"A
+",success
+253,gemma3:1b,B,B,True,3.0732429027557373,"B
+",success
+254,gemma3:1b,D,D,True,3.1665759086608887,"D
+",success
+255,gemma3:1b,B,B,True,3.2255289554595947,"B
+",success
+256,gemma3:1b,C,C,True,3.4983127117156982,"C
+",success
+257,gemma3:1b,B,A,False,3.1999714374542236,"B
+",success
+258,gemma3:1b,B,B,True,3.3323442935943604,"B
+",success
+259,gemma3:1b,C,C,True,3.129582643508911,"C
+",success
+260,gemma3:1b,A,A,True,2.9645469188690186,"A
+",success
+261,gemma3:1b,B,B,True,3.432121515274048,"B
+",success
+262,gemma3:1b,C,D,False,3.5462682247161865,"C
+",success
+263,gemma3:1b,C,C,True,3.270444631576538,"C
+",success
+264,gemma3:1b,D,D,True,3.3947641849517822,"D
+",success
+265,gemma3:1b,C,B,False,3.170684814453125,"C
+",success
+266,gemma3:1b,A,A,True,3.280745506286621,"A
+",success
+267,gemma3:1b,B,B,True,3.3442506790161133,"B
+",success
+268,gemma3:1b,A,A,True,3.048157215118408,"A
+",success
+269,gemma3:1b,C,C,True,3.4185357093811035,"C
+",success
+270,gemma3:1b,C,B,False,3.3087825775146484,"C
+",success
+271,gemma3:1b,D,D,True,3.367832899093628,"D
+",success
+272,gemma3:1b,C,C,True,3.276576042175293,"C
+",success
+273,gemma3:1b,B,B,True,3.2942750453948975,"B
+",success
+274,gemma3:1b,A,A,True,3.191375732421875,"A
+",success
+275,gemma3:1b,B,B,True,3.2108452320098877,"B
+",success
+276,gemma3:1b,C,C,True,3.205080509185791,"C
+",success
+277,gemma3:1b,C,B,False,3.4070093631744385,"C
+",success
+278,gemma3:1b,C,D,False,3.5247745513916016,"C
+",success
+279,gemma3:1b,A,A,True,3.0716419219970703,"A
+",success
+280,gemma3:1b,A,D,False,3.024930000305176,"A
+",success
+281,gemma3:1b,D,D,True,3.267287254333496,"D
+",success
+282,gemma3:1b,D,D,True,3.4352309703826904,"D
+",success
+283,gemma3:1b,C,A,False,3.116424083709717,"C
+",success
+284,gemma3:1b,B,B,True,3.275240182876587,"B
+",success
+285,gemma3:1b,A,D,False,3.4633476734161377,"A
+",success
+286,gemma3:1b,C,C,True,3.19461727142334,"C
+",success
+287,gemma3:1b,A,A,True,3.0757131576538086,"A
+",success
+288,gemma3:1b,D,D,True,3.32631778717041,"D
+",success
+289,gemma3:1b,A,B,False,3.367187261581421,"A
+",success
+290,gemma3:1b,B,B,True,3.2957119941711426,"B
+",success
+291,gemma3:1b,B,A,False,3.2244184017181396,"B
+",success
+292,gemma3:1b,C,C,True,3.141411304473877,"C
+",success
+293,gemma3:1b,A,A,True,3.249133348464966,"A
+",success
+294,gemma3:1b,D,D,True,3.10714054107666,"D
+",success
+295,gemma3:1b,A,A,True,3.188380002975464,"A
+",success
+296,gemma3:1b,D,D,True,3.274765968322754,"D
+",success
+297,gemma3:1b,D,D,True,3.5927374362945557,"D
+",success
+298,gemma3:1b,A,D,False,3.5179662704467773,"A
+",success
+299,gemma3:1b,D,D,True,3.2001566886901855,"D
+",success
+300,gemma3:1b,D,D,True,3.1719298362731934,"D
+",success
+301,gemma3:1b,B,B,True,3.162675142288208,"B
+",success
+302,gemma3:1b,C,C,True,3.2286393642425537,"C
+",success
+303,gemma3:1b,C,C,True,3.2154886722564697,"C
+",success
+304,gemma3:1b,A,A,True,3.2650935649871826,"A
+",success
+305,gemma3:1b,B,B,True,3.3659300804138184,"B
+",success
+306,gemma3:1b,A,A,True,3.2921864986419678,"A
+",success
+307,gemma3:1b,B,B,True,3.2027692794799805,"B
+",success
+308,gemma3:1b,A,B,False,3.422795534133911,"A
+",success
+309,gemma3:1b,C,C,True,3.3180222511291504,"C
+",success
+310,gemma3:1b,C,C,True,3.3440895080566406,"C
+",success
+311,gemma3:1b,A,A,True,3.072923421859741,"A
+",success
+312,gemma3:1b,C,D,False,3.1375925540924072,"C
+",success
+313,gemma3:1b,A,A,True,3.2413768768310547,"A
+",success
+314,gemma3:1b,C,A,False,3.3126933574676514,"C
+",success
+315,gemma3:1b,C,C,True,4.6087965965271,"C
+",success
+316,gemma3:1b,D,B,False,3.3688273429870605,"D
+",success
+317,gemma3:1b,B,C,False,3.2400012016296387,"B
+",success
+318,gemma3:1b,C,C,True,3.311298131942749,"C
+",success
+319,gemma3:1b,C,A,False,3.2135753631591797,"C
+",success
+320,gemma3:1b,D,D,True,3.3847386837005615,"D
+",success
+321,gemma3:1b,C,D,False,3.1867105960845947,"C
+",success
+322,gemma3:1b,B,B,True,3.255014181137085,"B
+",success
+323,gemma3:1b,D,B,False,3.2310450077056885,"D
+",success
+324,gemma3:1b,C,C,True,3.4579856395721436,"C
+",success
+325,gemma3:1b,D,D,True,3.7786026000976562,"D
+",success
+326,gemma3:1b,A,C,False,3.2470405101776123,"A
+",success
+327,gemma3:1b,C,B,False,3.803312301635742,"C
+",success
+328,gemma3:1b,D,C,False,4.307150840759277,"D
+",success
+329,gemma3:1b,C,C,True,3.4975128173828125,"C
+",success
+330,gemma3:1b,A,A,True,3.122880697250366,"A
+",success
+331,gemma3:1b,C,D,False,3.315204620361328,"C
+",success
+332,gemma3:1b,C,C,True,3.13693904876709,"C
+",success
+333,gemma3:1b,A,A,True,3.1574575901031494,"A
+",success
+334,gemma3:1b,D,D,True,3.2540645599365234,"D
+",success
+335,gemma3:1b,C,C,True,3.5319693088531494,"C
+",success
+336,gemma3:1b,C,D,False,3.8520236015319824,"C
+",success
+337,gemma3:1b,D,D,True,3.544339179992676,"D
+",success
+338,gemma3:1b,D,D,True,3.1966845989227295,"D
+",success
+339,gemma3:1b,A,B,False,3.7300217151641846,"A
+",success
+340,gemma3:1b,C,C,True,3.178030014038086,"C
+",success
+341,gemma3:1b,D,B,False,3.3634705543518066,"D
+",success
+342,gemma3:1b,C,A,False,3.1241259574890137,"C
+",success
+343,gemma3:1b,C,C,True,3.2052552700042725,"C
+",success
+344,gemma3:1b,A,A,True,3.3401923179626465,"A
+",success
+345,gemma3:1b,D,D,True,3.220219373703003,"D
+",success
+346,gemma3:1b,B,B,True,3.3575453758239746,"B
+",success
+347,gemma3:1b,C,B,False,3.227649450302124,"C
+",success
+348,gemma3:1b,C,C,True,3.190627336502075,"C
+",success
+349,gemma3:1b,C,C,True,3.335909605026245,"C
+",success
+350,gemma3:1b,A,A,True,3.478743314743042,"A
+",success
+351,gemma3:1b,C,D,False,3.1049306392669678,"C
+",success
+352,gemma3:1b,B,B,True,3.303908109664917,"B
+",success
+353,gemma3:1b,A,A,True,3.322434663772583,"A
+",success
+354,gemma3:1b,C,B,False,5.80127739906311,"C
+",success
+355,gemma3:1b,A,A,True,3.7511179447174072,"A
+",success
+356,gemma3:1b,D,D,True,3.638483762741089,"D
+",success
+357,gemma3:1b,C,D,False,3.1685779094696045,"C
+",success
+358,gemma3:1b,B,B,True,3.1832168102264404,"B
+",success
+359,gemma3:1b,C,A,False,3.1604888439178467,"C
+",success
+360,gemma3:1b,A,C,False,3.33453631401062,"A
+",success
+361,gemma3:1b,C,C,True,3.4948925971984863,"C
+",success
+362,gemma3:1b,A,A,True,3.367283344268799,"A
+",success
+363,gemma3:1b,D,D,True,3.464834213256836,"D
+",success
+364,gemma3:1b,C,D,False,3.319746255874634,"C
+",success
+365,gemma3:1b,D,D,True,3.3413140773773193,"D
+",success
+366,gemma3:1b,D,D,True,3.4676928520202637,"D
+",success
+367,gemma3:1b,B,B,True,3.1206188201904297,"B
+",success
+368,gemma3:1b,B,B,True,3.264739990234375,"B
+",success
+369,gemma3:1b,A,A,True,3.337177038192749,"A
+",success
+370,gemma3:1b,B,B,True,3.20497727394104,"B
+",success
+371,gemma3:1b,B,B,True,3.1151082515716553,"B
+",success
+372,gemma3:1b,B,B,True,3.0390994548797607,"B
+",success
+373,gemma3:1b,A,D,False,3.5269789695739746,"A
+",success
+374,gemma3:1b,C,C,True,3.325915813446045,"C
+",success
+375,gemma3:1b,A,A,True,3.491699695587158,"A
+",success
+376,gemma3:1b,D,D,True,3.24759578704834,"D
+",success
+377,gemma3:1b,C,C,True,3.236931800842285,"C
+",success
+378,gemma3:1b,D,D,True,3.3477766513824463,"D
+",success
+379,gemma3:1b,B,B,True,3.0318078994750977,"B
+",success
+380,gemma3:1b,A,B,False,3.186255693435669,"A
+",success
+381,gemma3:1b,C,B,False,3.2962396144866943,"C
+",success
+382,gemma3:1b,C,C,True,3.229306697845459,"C
+",success
+383,gemma3:1b,C,C,True,3.2866735458374023,"C
+",success
+384,gemma3:1b,A,A,True,3.345186710357666,"A
+",success
+385,gemma3:1b,A,A,True,3.103848457336426,"A
+",success
+386,gemma3:1b,C,C,True,3.4329183101654053,"C
+",success
+387,gemma3:1b,D,D,True,3.5797414779663086,"D
+",success
+388,gemma3:1b,A,A,True,3.292611837387085,"A
+",success
+389,gemma3:1b,B,B,True,3.2897086143493652,"B
+",success
+390,gemma3:1b,A,A,True,3.480194568634033,"A
+",success
+391,gemma3:1b,B,B,True,3.1161422729492188,"B
+",success
+392,gemma3:1b,A,C,False,3.1653079986572266,"A
+",success
+393,gemma3:1b,B,B,True,3.203413486480713,"B
+",success
+394,gemma3:1b,B,C,False,3.370354175567627,"B
+",success
+395,gemma3:1b,B,B,True,3.1285998821258545,"B
+",success
+396,gemma3:1b,B,B,True,3.204122543334961,"B
+",success
+397,gemma3:1b,C,A,False,3.1411144733428955,"C
+",success
+398,gemma3:1b,A,A,True,3.973022222518921,"A
+",success
+399,gemma3:1b,C,C,True,3.7329230308532715,"C
+",success
+400,gemma3:1b,D,D,True,3.5088229179382324,"D
+",success
+401,gemma3:1b,C,C,True,3.4304349422454834,"C
+",success
+402,gemma3:1b,D,D,True,3.341472864151001,"D
+",success
+403,gemma3:1b,C,C,True,3.4237847328186035,"C
+",success
+404,gemma3:1b,C,D,False,3.8112306594848633,"C
+",success
+405,gemma3:1b,A,C,False,4.471815824508667,"A
+",success
+406,gemma3:1b,C,D,False,3.8125081062316895,"C
+",success
+407,gemma3:1b,A,A,True,3.5569663047790527,"A
+",success
+408,gemma3:1b,A,A,True,3.3865320682525635,"A
+",success
+409,gemma3:1b,C,B,False,3.562988519668579,"C
+",success
+410,gemma3:1b,B,B,True,4.24060320854187,"B
+",success
+411,gemma3:1b,B,A,False,3.722240686416626,"B
+",success
+412,gemma3:1b,D,B,False,3.677877426147461,"D
+",success
+413,gemma3:1b,B,B,True,3.7107136249542236,"B
+",success
+414,gemma3:1b,A,C,False,4.454034090042114,"A
+",success
+415,gemma3:1b,D,D,True,5.580782890319824,"D
+",success
+416,gemma3:1b,C,C,True,4.288604497909546,"C
+",success
+417,gemma3:1b,A,A,True,4.182100772857666,"A
+",success
+418,gemma3:1b,D,D,True,5.108736038208008,"D
+",success
+419,gemma3:1b,A,A,True,3.6566545963287354,"A
+",success
+420,gemma3:1b,B,B,True,5.689335584640503,"B
+",success
+421,gemma3:1b,B,B,True,4.122038125991821,"B
+",success
+422,gemma3:1b,D,D,True,4.06600546836853,"D
+",success
+423,gemma3:1b,A,A,True,6.86779260635376,"A
+",success
+424,gemma3:1b,D,D,True,4.581779956817627,"D
+",success
+425,gemma3:1b,C,C,True,3.980415105819702,"C
+",success
+426,gemma3:1b,D,C,False,3.771851062774658,"D
+",success
+427,gemma3:1b,B,B,True,5.901620388031006,"B
+",success
+428,gemma3:1b,B,B,True,6.3974244594573975,"B
+",success
+429,gemma3:1b,A,B,False,3.5042643547058105,"A
+",success
+430,gemma3:1b,A,D,False,4.052430868148804,"A
+",success
+431,gemma3:1b,C,C,True,3.848541498184204,"C
+",success
+432,gemma3:1b,D,D,True,3.606247901916504,"D
+",success
+433,gemma3:1b,B,B,True,3.1766881942749023,"B
+",success
+434,gemma3:1b,B,B,True,4.983159780502319,"B
+",success
+435,gemma3:1b,A,A,True,2.869227647781372,"A
+",success
+436,gemma3:1b,C,D,False,3.245483160018921,"C
+",success
+437,gemma3:1b,B,A,False,3.171443223953247,"B
+",success
+438,gemma3:1b,C,C,True,3.094569206237793,"C
+",success
+439,gemma3:1b,D,A,False,3.6349124908447266,"D
+",success
+440,gemma3:1b,A,A,True,3.5156960487365723,"A
+",success
+441,gemma3:1b,B,C,False,3.1768128871917725,"B
+",success
+442,gemma3:1b,C,C,True,3.1637752056121826,"C
+",success
+443,gemma3:1b,B,B,True,3.4467856884002686,"B
+",success
+444,gemma3:1b,C,C,True,3.903804063796997,"C
+",success
+445,gemma3:1b,C,C,True,3.2886834144592285,"C
+",success
+446,gemma3:1b,A,A,True,3.272279739379883,"A
+",success
+447,gemma3:1b,C,C,True,3.268450975418091,"C
+",success
+448,gemma3:1b,C,D,False,3.4486451148986816,"C
+",success
+449,gemma3:1b,A,D,False,3.979236364364624,"A
+",success
+450,gemma3:1b,B,B,True,3.514695644378662,"B
+",success
+451,gemma3:1b,A,A,True,3.4031591415405273,"A
+",success
+452,gemma3:1b,A,A,True,3.1447248458862305,"A
+",success
+453,gemma3:1b,B,B,True,3.167246103286743,"B
+",success
+454,gemma3:1b,A,B,False,4.249160528182983,"A
+",success
+455,gemma3:1b,D,D,True,3.905832052230835,"D
+",success
+456,gemma3:1b,A,C,False,3.273120164871216,"A
+",success
+457,gemma3:1b,C,A,False,4.421122789382935,"C
+",success
+458,gemma3:1b,D,D,True,3.498344898223877,"D
+",success
+459,gemma3:1b,A,A,True,3.0108823776245117,"A
+",success
+460,gemma3:1b,C,C,True,3.0997118949890137,"C
+",success
+461,gemma3:1b,A,A,True,3.351928472518921,"A
+",success
+462,gemma3:1b,D,D,True,3.661842107772827,"D
+",success
+463,gemma3:1b,C,A,False,3.790703773498535,"C
+",success
+464,gemma3:1b,C,C,True,6.712024211883545,"C
+",success
+465,gemma3:1b,C,C,True,3.676290273666382,"C
+",success
+466,gemma3:1b,C,B,False,3.480193614959717,"C
+",success
+467,gemma3:1b,B,B,True,3.0845470428466797,"B
+",success
+468,gemma3:1b,A,A,True,3.258244037628174,"A
+",success
+469,gemma3:1b,D,D,True,3.694432497024536,"D
+",success
+470,gemma3:1b,A,D,False,3.3234634399414062,"A
+",success
+471,gemma3:1b,C,B,False,3.0439231395721436,"C
+",success
+472,gemma3:1b,D,D,True,3.0844109058380127,"D
+",success
+473,gemma3:1b,B,B,True,3.9927263259887695,"B
+",success
+474,gemma3:1b,A,D,False,3.2227962017059326,"A
+",success
+475,gemma3:1b,D,D,True,3.8174691200256348,"D
+",success
+476,gemma3:1b,C,C,True,3.572300434112549,"C
+",success
+477,gemma3:1b,C,B,False,3.922288656234741,"C
+",success
+478,gemma3:1b,A,B,False,3.1728146076202393,"A
+",success
+479,gemma3:1b,A,A,True,3.038749933242798,"A
+",success
+480,gemma3:1b,A,B,False,3.1366989612579346,"A
+",success
+481,gemma3:1b,B,B,True,3.0382397174835205,"B
+",success
+482,gemma3:1b,A,A,True,3.1479198932647705,"A
+",success
+483,gemma3:1b,B,B,True,3.1658408641815186,"B
+",success
+484,gemma3:1b,B,B,True,3.013082265853882,"B
+",success
+485,gemma3:1b,D,B,False,3.1000378131866455,"D
+",success
+486,gemma3:1b,C,C,True,3.3692233562469482,"C
+",success
+487,gemma3:1b,D,A,False,3.0255563259124756,"D
+",success
+488,gemma3:1b,D,D,True,3.0083909034729004,"D
+",success
+489,gemma3:1b,C,C,True,3.859849214553833,"C
+",success
+490,gemma3:1b,B,B,True,3.090851068496704,"B
+",success
+491,gemma3:1b,B,B,True,3.3812403678894043,"B
+",success
+492,gemma3:1b,A,A,True,3.0683469772338867,"A
+",success
+493,gemma3:1b,C,C,True,3.1264214515686035,"C
+",success
+494,gemma3:1b,B,B,True,3.1361963748931885,"B
+",success
+495,gemma3:1b,B,B,True,3.5239131450653076,"B
+",success
+496,gemma3:1b,C,C,True,3.2545547485351562,"C
+",success
+497,gemma3:1b,D,D,True,3.0932493209838867,"D
+",success
+498,gemma3:1b,A,C,False,3.2121291160583496,"A
+",success
+499,gemma3:1b,C,B,False,3.2454283237457275,"C
+",success
+0,llama3.2:1b,B,B,True,23.22147488594055,The correct option is B.,success
+1,llama3.2:1b,B,B,True,4.457665205001831,The correct option is B.,success
+2,llama3.2:1b,D,D,True,3.491917371749878,D,success
+3,llama3.2:1b,D,D,True,5.886889457702637,The correct option is D. population.,success
+4,llama3.2:1b,A,A,True,5.574673414230347,The correct option is A. enzymes.,success
+5,llama3.2:1b,B,C,False,3.5954205989837646,B,success
+6,llama3.2:1b,C,C,True,4.798818111419678,The correct option is C. microlensing.,success
+7,llama3.2:1b,B,B,True,4.1836278438568115,The correct answer is B. grounding.,success
+8,llama3.2:1b,A,A,True,3.8851988315582275,The correct option is A. matter.,success
+9,llama3.2:1b,A,D,False,4.155261754989624,The correct option is A. homes.,success
+10,llama3.2:1b,A,A,True,6.201175689697266,The correct option is A. pseudopods.,success
+11,llama3.2:1b,A,B,False,3.9869322776794434,The correct option is A. One.,success
+12,llama3.2:1b,D,D,True,5.146755933761597,The correct option is D. nucleus.,success
+13,llama3.2:1b,B,D,False,4.59612774848938,The correct option is B.,success
+14,llama3.2:1b,B,B,True,5.567422151565552,The correct option is B. suspension.,success
+15,llama3.2:1b,A,A,True,4.584470272064209,The correct option is A.,success
+16,llama3.2:1b,C,C,True,4.472052335739136,The correct option is C.,success
+17,llama3.2:1b,D,D,True,6.158471584320068,D,success
+18,llama3.2:1b,D,D,True,4.480723142623901,The correct answer is D. critical density.,success
+19,llama3.2:1b,A,A,True,6.1100687980651855,A. embryo,success
+20,llama3.2:1b,A,B,False,4.577231407165527,The correct option is A. genes.,success
+21,llama3.2:1b,B,B,True,5.650814533233643,The correct option is B.,success
+22,llama3.2:1b,C,C,True,5.056045770645142,The correct option is C. ammonia.,success
+23,llama3.2:1b,D,D,True,5.80977988243103,"The correct answer is D. energy.
+
+Ultraviolet light has higher frequencies and shorter wavelengths than visible light, which means it has more energy.",success
+24,llama3.2:1b,D,D,True,4.223094701766968,The correct option is D. digestive system.,success
+25,llama3.2:1b,D,D,True,3.2949540615081787,The correct option is D.,success
+26,llama3.2:1b,C,C,True,3.6438939571380615,The correct option is C. adhesion.,success
+27,llama3.2:1b,A,A,True,4.544553756713867,The correct option is A. twice a year.,success
+28,llama3.2:1b,D,D,True,5.325949668884277,The correct option is D. covalent bonds.,success
+29,llama3.2:1b,C,D,False,5.1180737018585205,The correct option is C. location.,success
+30,llama3.2:1b,A,A,True,4.939873218536377,The correct answer is A. the sinuses.,success
+31,llama3.2:1b,D,D,True,4.830414295196533,D,success
+32,llama3.2:1b,B,D,False,4.430552959442139,The correct option is B.,success
+33,llama3.2:1b,C,C,True,7.963019132614136,"The correct answer is C. half.
+
+In sexual reproduction, plants pass on half of their alleles to their offspring. This is because each parent contributes one allele to the offspring, and the offspring inherits one allele from each parent.",success
+34,llama3.2:1b,A,B,False,4.865190267562866,The correct option is A. kinetic.,success
+35,llama3.2:1b,A,D,False,3.710521697998047,The correct option is A. light.,success
+36,llama3.2:1b,B,B,True,4.0651328563690186,The correct option is B.,success
+37,llama3.2:1b,B,C,False,3.8933708667755127,B,success
+38,llama3.2:1b,A,B,False,3.9008331298828125,The correct option is A. deductive logic.,success
+39,llama3.2:1b,A,A,True,3.59307599067688,The correct option is A. mechanical.,success
+40,llama3.2:1b,D,D,True,2.9902143478393555,D,success
+41,llama3.2:1b,A,A,True,3.6931140422821045,The correct option is A. nonvascular.,success
+42,llama3.2:1b,C,C,True,4.682439088821411,The correct option is C. immune response.,success
+43,llama3.2:1b,A,A,True,3.9524006843566895,The correct answer is A. magnetic field.,success
+44,llama3.2:1b,B,B,True,3.1578307151794434,B,success
+45,llama3.2:1b,D,C,False,3.8478736877441406,The correct option is D. atomic mass.,success
+46,llama3.2:1b,D,D,True,3.6073176860809326,The correct option is D. electrons.,success
+47,llama3.2:1b,A,A,True,3.9141054153442383,The correct option is A. gas.,success
+48,llama3.2:1b,B,B,True,3.2886664867401123,B,success
+49,llama3.2:1b,D,D,True,3.23490047454834,D,success
+50,llama3.2:1b,C,C,True,5.013848066329956,The correct option is C. negative feedback.,success
+51,llama3.2:1b,A,A,True,3.547797679901123,The correct option is A. oxygen.,success
+52,llama3.2:1b,D,D,True,3.6127028465270996,The correct option is D. antibodies.,success
+53,llama3.2:1b,A,A,True,4.039893627166748,The correct answer is A. green.,success
+54,llama3.2:1b,A,A,True,4.61024022102356,A. biotechnology,success
+55,llama3.2:1b,D,D,True,3.6647562980651855,The correct option is D. incomplete or complete.,success
+56,llama3.2:1b,C,B,False,3.4557290077209473,The correct option is C. magnetic.,success
+57,llama3.2:1b,C,C,True,3.6994316577911377,The correct option is C. density.,success
+58,llama3.2:1b,A,A,True,4.7285144329071045,The correct option is A. glycolysis.,success
+59,llama3.2:1b,D,B,False,4.999215364456177,"The correct answer is D. velocity.
+
+One-dimensional sinusoidal waves are characterized by their wavelength, frequency, and velocity.",success
+60,llama3.2:1b,D,D,True,3.495558977127075,D,success
+61,llama3.2:1b,A,A,True,3.838517189025879,The correct option is A. chordates.,success
+62,llama3.2:1b,C,C,True,3.782698392868042,The correct option is C. oncolytic viruses.,success
+63,llama3.2:1b,A,A,True,3.733168363571167,The correct option is A. vascular.,success
+64,llama3.2:1b,B,B,True,3.8574891090393066,The correct option is B.,success
+65,llama3.2:1b,A,A,True,3.9821231365203857,The correct option is A. sea animals.,success
+66,llama3.2:1b,A,A,True,4.220913410186768,A. amphibians,success
+67,llama3.2:1b,A,D,False,3.7440805435180664,The correct answer is A. lower.,success
+68,llama3.2:1b,A,A,True,3.4267728328704834,The correct option is A. matter.,success
+69,llama3.2:1b,D,D,True,3.1638877391815186,D,success
+70,llama3.2:1b,A,D,False,3.6375882625579834,The correct option is A. surface tension.,success
+71,llama3.2:1b,A,A,True,3.549433469772339,A. homeostasis,success
+72,llama3.2:1b,D,C,False,3.955209493637085,The correct option is D. ones.,success
+73,llama3.2:1b,C,C,True,7.307613134384155,The correct option is C. chromosomes.,success
+74,llama3.2:1b,C,A,False,4.183640241622925,The correct option is C. pH.,success
+75,llama3.2:1b,C,C,True,4.176012277603149,The correct answer is C. polar.,success
+76,llama3.2:1b,B,B,True,3.777404546737671,B,success
+77,llama3.2:1b,A,A,True,3.8012475967407227,The correct answer is A. hydrogen (h).,success
+78,llama3.2:1b,B,B,True,3.1435256004333496,B,success
+79,llama3.2:1b,A,A,True,3.6922106742858887,A. angle of incidence,success
+80,llama3.2:1b,A,A,True,3.7143731117248535,The correct option is A. movement.,success
+81,llama3.2:1b,B,B,True,3.3307857513427734,B,success
+82,llama3.2:1b,C,C,True,3.469151020050049,The correct option is C.,success
+83,llama3.2:1b,A,C,False,3.7721564769744873,The correct option is A. floods.,success
+84,llama3.2:1b,B,B,True,3.391850471496582,B,success
+85,llama3.2:1b,D,D,True,3.066591501235962,D,success
+86,llama3.2:1b,C,C,True,4.544493198394775,The correct option is C. global warming.,success
+87,llama3.2:1b,A,A,True,4.502189636230469,The correct option is A. reproductive.,success
+88,llama3.2:1b,A,A,True,3.9110238552093506,A. nuclear power,success
+89,llama3.2:1b,B,B,True,3.9040496349334717,The correct option is B. gases.,success
+90,llama3.2:1b,B,B,True,3.3800160884857178,B,success
+91,llama3.2:1b,A,A,True,3.6145811080932617,The correct option is A. function.,success
+92,llama3.2:1b,C,C,True,3.5892155170440674,The correct option is C.,success
+93,llama3.2:1b,C,C,True,3.89260196685791,The correct answer is C. thermal energy.,success
+94,llama3.2:1b,A,A,True,3.9972400665283203,The correct option is A. bloodsucking apparatuses.,success
+95,llama3.2:1b,C,C,True,3.502673864364624,The correct option is C.,success
+96,llama3.2:1b,C,C,True,3.8554062843322754,The correct option is C. carbohydrates.,success
+97,llama3.2:1b,A,A,True,3.809312343597412,The correct answer is A. vertebal column.,success
+98,llama3.2:1b,A,B,False,3.8234710693359375,The correct option is A. the small tissue.,success
+99,llama3.2:1b,B,C,False,3.991626262664795,The correct option is B. cell wall.,success
+100,llama3.2:1b,C,C,True,4.7527549266815186,The correct option is C. adenosine triphosphate (ATP).,success
+101,llama3.2:1b,B,B,True,3.7985591888427734,The correct option is B.,success
+102,llama3.2:1b,C,C,True,3.6908771991729736,The correct option is C. amino acids.,success
+103,llama3.2:1b,B,B,True,3.6142120361328125,The correct answer is B. suspension feeders.,success
+104,llama3.2:1b,D,D,True,3.6178908348083496,The correct option is D. alloy.,success
+105,llama3.2:1b,B,B,True,3.9844653606414795,The correct option is B. plants.,success
+106,llama3.2:1b,C,C,True,3.6646764278411865,The correct option is C.,success
+107,llama3.2:1b,D,D,True,4.540994882583618,The correct option is D. x and y.,success
+108,llama3.2:1b,C,C,True,4.032660007476807,The correct answer is C. secondary pollutant.,success
+109,llama3.2:1b,A,C,False,4.130839109420776,The correct option is A. nervous system.,success
+110,llama3.2:1b,D,D,True,4.181461811065674,D,success
+111,llama3.2:1b,B,B,True,3.6526706218719482,The correct option is B. plants.,success
+112,llama3.2:1b,D,D,True,3.8319127559661865,The correct option is D. evaporation.,success
+113,llama3.2:1b,A,D,False,4.439265251159668,The correct answer is A. scorching.,success
+114,llama3.2:1b,A,A,True,3.7288248538970947,A. shrinking,success
+115,llama3.2:1b,D,D,True,3.7176311016082764,The correct option is D.,success
+116,llama3.2:1b,A,C,False,5.585657835006714,The correct answer is A.,success
+117,llama3.2:1b,A,D,False,3.8146982192993164,The correct option is A. oxygen and rainfall.,success
+118,llama3.2:1b,C,C,True,4.705348253250122,The correct option is C. carbon compounds.,success
+119,llama3.2:1b,D,D,True,3.434898853302002,The correct option is D. range.,success
+120,llama3.2:1b,A,C,False,4.241556882858276,The correct option is A. Decrease body fat.,success
+121,llama3.2:1b,A,A,True,4.475334644317627,The correct option is A. aerobic.,success
+122,llama3.2:1b,A,A,True,6.473153591156006,The correct option is A.,success
+123,llama3.2:1b,B,B,True,4.965184926986694,The correct option is B. radioisotopes.,success
+124,llama3.2:1b,B,B,True,4.501959562301636,The correct answer is B. wavelength.,success
+125,llama3.2:1b,B,B,True,5.174506187438965,The correct answer is B.,success
+126,llama3.2:1b,B,B,True,4.7721734046936035,The correct option is B.,success
+127,llama3.2:1b,B,B,True,4.887883186340332,The correct option is B. gluconeogenesis.,success
+128,llama3.2:1b,A,A,True,5.6798694133758545,A. fossils,success
+129,llama3.2:1b,D,D,True,3.4995033740997314,D,success
+130,llama3.2:1b,C,C,True,4.404067277908325,The correct option is C. convection.,success
+131,llama3.2:1b,B,B,True,4.465167045593262,The correct option is B. extensive.,success
+132,llama3.2:1b,A,A,True,5.990178108215332,The correct option is A. human papilloma virus.,success
+133,llama3.2:1b,D,D,True,4.032020807266235,The correct option is D.,success
+134,llama3.2:1b,B,B,True,3.226759195327759,B.,success
+135,llama3.2:1b,A,A,True,4.043905735015869,The correct option is A. stroma.,success
+136,llama3.2:1b,D,D,True,3.0015361309051514,D,success
+137,llama3.2:1b,D,B,False,4.106365203857422,The correct option is D. ions.,success
+138,llama3.2:1b,D,D,True,3.5812432765960693,D. nervous tissue,success
+139,llama3.2:1b,B,B,True,3.405137777328491,The correct option is B. wind.,success
+140,llama3.2:1b,D,D,True,3.867955207824707,The correct option is D. lymph nodes.,success
+141,llama3.2:1b,B,B,True,3.406430959701538,B,success
+142,llama3.2:1b,D,D,True,3.153717279434204,D,success
+143,llama3.2:1b,A,D,False,3.7187860012054443,The correct answer is A. correlation.,success
+144,llama3.2:1b,B,B,True,3.4748759269714355,The correct option is B.,success
+145,llama3.2:1b,C,C,True,3.29329776763916,C,success
+146,llama3.2:1b,A,D,False,3.6963319778442383,The correct option is A. logarithmic growth.,success
+147,llama3.2:1b,D,C,False,3.1363165378570557,D,success
+148,llama3.2:1b,B,B,True,3.3105006217956543,B,success
+149,llama3.2:1b,C,C,True,3.547914981842041,The correct option is C.,success
+150,llama3.2:1b,B,C,False,3.6400907039642334,The correct option is B.,success
+151,llama3.2:1b,D,D,True,3.465266227722168,The correct option is D.,success
+152,llama3.2:1b,D,D,True,3.00282621383667,D,success
+153,llama3.2:1b,D,D,True,3.47918438911438,The correct option is D.,success
+154,llama3.2:1b,A,A,True,3.321463108062744,A. population growth,success
+155,llama3.2:1b,A,A,True,4.0560994148254395,A. cell walls,success
+156,llama3.2:1b,A,A,True,3.7015602588653564,The correct option is A. purines.,success
+157,llama3.2:1b,A,A,True,3.61503267288208,The correct answer is A. stable.,success
+158,llama3.2:1b,A,A,True,3.8240408897399902,The correct answer is A. apoprotein.,success
+159,llama3.2:1b,C,C,True,3.4722588062286377,The correct answer is C. force.,success
+160,llama3.2:1b,C,C,True,3.5133862495422363,The correct option is C.,success
+161,llama3.2:1b,D,D,True,3.8978517055511475,The correct option is D.,success
+162,llama3.2:1b,C,C,True,3.971693992614746,The correct option is C. gills.,success
+163,llama3.2:1b,D,D,True,3.033783197402954,D,success
+164,llama3.2:1b,C,C,True,3.507678747177124,The correct answer is C. thermal.,success
+165,llama3.2:1b,B,A,False,3.505962610244751,The correct option is B. mixture.,success
+166,llama3.2:1b,B,B,True,3.5419161319732666,The correct answer is B. conduction rate.,success
+167,llama3.2:1b,D,D,True,3.498711347579956,The correct answer is D. energy.,success
+168,llama3.2:1b,D,D,True,4.227770090103149,The correct option is D. eukaryotic.,success
+169,llama3.2:1b,C,C,True,3.8483171463012695,The correct option is C. catalysis.,success
+170,llama3.2:1b,A,A,True,3.5877158641815186,The correct option is A. activation.,success
+171,llama3.2:1b,B,D,False,3.796476364135742,The correct option is B. pink.,success
+172,llama3.2:1b,B,B,True,3.95353102684021,The correct option is B. chloroplasts.,success
+173,llama3.2:1b,D,D,True,3.4674956798553467,The correct option is D. evolution.,success
+174,llama3.2:1b,A,D,False,4.059690475463867,The correct option is A. CompoundCellular.,success
+175,llama3.2:1b,D,D,True,3.82261061668396,The correct option is D. suture.,success
+176,llama3.2:1b,B,D,False,3.401217460632324,The correct option is B. carbon.,success
+177,llama3.2:1b,A,A,True,3.7448647022247314,The correct option is A. nonrenewable.,success
+178,llama3.2:1b,C,C,True,3.6479218006134033,The correct option is C. magnetosphere.,success
+179,llama3.2:1b,B,B,True,3.3350679874420166,B,success
+180,llama3.2:1b,B,B,True,3.2286694049835205,B,success
+181,llama3.2:1b,D,A,False,6.1200597286224365,"The correct answer is D. fats.
+
+Glyceraldehyde and glyceric acid are both derivatives of glycerol, which is a biochemical intermediate in the metabolism of fats.",success
+182,llama3.2:1b,A,C,False,3.7363104820251465,The correct answer is A. ground dropping.,success
+183,llama3.2:1b,D,D,True,4.0619590282440186,D,success
+184,llama3.2:1b,A,A,True,3.520416021347046,A. fossil,success
+185,llama3.2:1b,C,C,True,3.5323760509490967,The correct option is C. cardiovascular.,success
+186,llama3.2:1b,D,D,True,8.317531108856201,"The correct answer is D. electrons.
+
+Each atom, including F, has a tendency to gain, lose, or share electrons to achieve a stable electronic configuration. In the case of F, it has one bonding pair and three lone pairs, which are a result of its tendency to gain one electron to achieve a noble gas configuration.",success
+187,llama3.2:1b,D,D,True,3.6087918281555176,The correct answer is D. ultraviolet.,success
+188,llama3.2:1b,D,D,True,3.8264846801757812,The correct option is D. hertz.,success
+189,llama3.2:1b,B,B,True,3.290748357772827,The correct option is B.,success
+190,llama3.2:1b,D,D,True,3.6923410892486572,The correct option is D. valence electrons.,success
+191,llama3.2:1b,B,B,True,3.8058159351348877,The correct option is B. aufbau principle.,success
+192,llama3.2:1b,A,A,True,3.91702938079834,The correct option is A. the nucleolus.,success
+193,llama3.2:1b,D,D,True,3.987166166305542,The correct option is D.,success
+194,llama3.2:1b,D,D,True,4.0156896114349365,The correct option is D.,success
+195,llama3.2:1b,D,D,True,2.9907774925231934,D,success
+196,llama3.2:1b,A,C,False,3.411489963531494,The correct option is A.,success
+197,llama3.2:1b,B,B,True,3.053945779800415,B,success
+198,llama3.2:1b,A,D,False,3.618134021759033,The correct option is A.,success
+199,llama3.2:1b,C,C,True,3.7875876426696777,The correct option is C. pharmacogenomics.,success
+200,llama3.2:1b,D,B,False,3.546776533126831,D,success
+201,llama3.2:1b,B,B,True,3.6942598819732666,The correct answer is B. terminal speed.,success
+202,llama3.2:1b,A,D,False,3.1069705486297607,A.,success
+203,llama3.2:1b,D,D,True,2.9183452129364014,D,success
+204,llama3.2:1b,C,A,False,3.513369560241699,The correct option is C. touch.,success
+205,llama3.2:1b,A,A,True,3.707263708114624,The correct answer is A. laca.,success
+206,llama3.2:1b,A,B,False,3.7450878620147705,The correct option is A. latitude and longitude.,success
+207,llama3.2:1b,B,B,True,3.908674716949463,B,success
+208,llama3.2:1b,C,C,True,3.8967599868774414,The correct option is C. connective tissue.,success
+209,llama3.2:1b,D,D,True,2.9167017936706543,D,success
+210,llama3.2:1b,A,A,True,3.4397919178009033,The correct option is A. carbohydrates.,success
+211,llama3.2:1b,A,D,False,3.930882692337036,The correct option is A. a nuclear catalyst.,success
+212,llama3.2:1b,D,D,True,3.4615986347198486,The correct option is D.,success
+213,llama3.2:1b,A,A,True,4.220152854919434,The correct option is A. cell ' s metabolism.,success
+214,llama3.2:1b,D,B,False,3.1800732612609863,D,success
+215,llama3.2:1b,D,D,True,3.5177483558654785,D,success
+216,llama3.2:1b,A,A,True,3.650749444961548,The correct option is A. existing ones.,success
+217,llama3.2:1b,B,B,True,3.757563829421997,The correct option is B. fossil fuels.,success
+218,llama3.2:1b,A,A,True,3.8706395626068115,A. photosynthesis,success
+219,llama3.2:1b,B,B,True,3.5288305282592773,The correct option is B. salts.,success
+220,llama3.2:1b,A,A,True,3.7330939769744873,The correct option is A.,success
+221,llama3.2:1b,A,A,True,3.5024096965789795,The correct answer is A. starch.,success
+222,llama3.2:1b,A,A,True,3.8490610122680664,The correct answer is A. igneous.,success
+223,llama3.2:1b,A,D,False,4.150390386581421,The correct option is A. DNA.,success
+224,llama3.2:1b,A,A,True,3.4436564445495605,The correct answer is A. electrons.,success
+225,llama3.2:1b,B,B,True,3.8261735439300537,The correct option is B. nucleotides.,success
+226,llama3.2:1b,C,C,True,3.7209854125976562,The correct option is C. atom.,success
+227,llama3.2:1b,B,B,True,3.7017526626586914,The correct option is B. matter.,success
+228,llama3.2:1b,D,D,True,3.316046714782715,The correct option is D.,success
+229,llama3.2:1b,A,C,False,3.9800772666931152,The correct option is A. microorganisms.,success
+230,llama3.2:1b,A,A,True,4.511252164840698,The correct option is A. water-resistant properties.,success
+231,llama3.2:1b,B,B,True,3.6386663913726807,The correct answer is B. wave frequency.,success
+232,llama3.2:1b,A,A,True,3.30690336227417,The correct option is A.,success
+233,llama3.2:1b,A,A,True,3.6943135261535645,The correct option is A. plant seeds.,success
+234,llama3.2:1b,A,A,True,3.4150311946868896,The correct option is A. dispersion.,success
+235,llama3.2:1b,C,C,True,3.046356439590454,C,success
+236,llama3.2:1b,B,B,True,3.7949464321136475,The correct option is B. in the blood.,success
+237,llama3.2:1b,A,A,True,3.5234062671661377,The correct answer is A. zero.,success
+238,llama3.2:1b,B,B,True,3.4984676837921143,The correct option is B. species.,success
+239,llama3.2:1b,B,B,True,3.9206533432006836,The correct option is B. herbivores.,success
+240,llama3.2:1b,A,A,True,3.355463981628418,A. wetland,success
+241,llama3.2:1b,D,D,True,3.6895549297332764,The correct option is D. oxygen.,success
+242,llama3.2:1b,A,C,False,3.6749863624572754,The correct answer is A.,success
+243,llama3.2:1b,B,C,False,3.685006856918335,The correct option is B. stationary phase.,success
+244,llama3.2:1b,C,C,True,3.585470676422119,The correct option is C. reactions.,success
+245,llama3.2:1b,A,B,False,3.51772141456604,The correct answer is A. gravity.,success
+246,llama3.2:1b,C,C,True,3.8589913845062256,The correct option is C. oogenesis.,success
+247,llama3.2:1b,C,C,True,3.652539014816284,The correct option is C. water table.,success
+248,llama3.2:1b,D,D,True,3.890247344970703,D. resistance,success
+249,llama3.2:1b,B,A,False,3.7353386878967285,The correct option is B. membrane.,success
+250,llama3.2:1b,B,B,True,3.9821934700012207,The correct answer is B. electric conductors.,success
+251,llama3.2:1b,A,A,True,4.2453083992004395,A.,success
+252,llama3.2:1b,A,A,True,3.760582208633423,A. barometer,success
+253,llama3.2:1b,B,B,True,3.7110977172851562,The correct option is B. nuclides.,success
+254,llama3.2:1b,A,D,False,3.7906556129455566,The correct answer is A. too much only.,success
+255,llama3.2:1b,B,B,True,3.6430704593658447,The correct option is B. valence electrons.,success
+256,llama3.2:1b,C,C,True,3.496950387954712,The correct option is C.,success
+257,llama3.2:1b,A,A,True,3.5508604049682617,The correct answer is A. neutron.,success
+258,llama3.2:1b,B,B,True,3.3727869987487793,B,success
+259,llama3.2:1b,C,C,True,3.488859176635742,The correct option is C. blood vessels.,success
+260,llama3.2:1b,A,A,True,3.5578548908233643,The correct option is A. semiconductor.,success
+261,llama3.2:1b,B,B,True,3.83610463142395,The correct option is B. theoretical yield.,success
+262,llama3.2:1b,C,D,False,3.7674825191497803,The correct option is C. defensive.,success
+263,llama3.2:1b,C,C,True,3.788435697555542,The correct answer is C. external energy sources.,success
+264,llama3.2:1b,D,D,True,3.5598597526550293,D. autotrophs,success
+265,llama3.2:1b,B,B,True,3.526071071624756,The correct option is B. diffusion.,success
+266,llama3.2:1b,A,A,True,3.599238395690918,The correct option is A. breathing rate.,success
+267,llama3.2:1b,B,B,True,3.9338319301605225,The correct answer is B. electron distribution.,success
+268,llama3.2:1b,A,A,True,3.107004404067993,A. entropy,success
+269,llama3.2:1b,A,C,False,6.225416898727417,"The correct answer is A. fructose or triglycerides.
+
+Excess proteins are converted into glucose or fructose, which can then be used by the body for energy or stored as fat.",success
+270,llama3.2:1b,B,B,True,3.7558138370513916,The correct answer is B. transverse wave.,success
+271,llama3.2:1b,D,D,True,3.5634119510650635,The correct option is D.,success
+272,llama3.2:1b,C,C,True,3.3464319705963135,The correct option is C.,success
+273,llama3.2:1b,B,B,True,3.433241367340088,The correct option is B.,success
+274,llama3.2:1b,A,A,True,3.6625125408172607,The correct option is A. mid-ocean.,success
+275,llama3.2:1b,B,B,True,3.2180542945861816,B,success
+276,llama3.2:1b,C,C,True,3.605806827545166,The correct option is C.,success
+277,llama3.2:1b,A,B,False,3.680717706680298,The correct option is A. vacuoles.,success
+278,llama3.2:1b,D,D,True,3.801234722137451,The correct option is D. malleability.,success
+279,llama3.2:1b,A,A,True,3.959949493408203,The correct option is A. carbon.,success
+280,llama3.2:1b,A,D,False,3.788334846496582,The correct option is A. five.,success
+281,llama3.2:1b,B,D,False,3.1295340061187744,B,success
+282,llama3.2:1b,D,D,True,3.7016513347625732,The correct option is D. temperature.,success
+283,llama3.2:1b,A,A,True,3.5973856449127197,The correct option is A. magnitude.,success
+284,llama3.2:1b,B,B,True,3.953887701034546,The correct answer is B. lewis base.,success
+285,llama3.2:1b,A,D,False,3.735506296157837,The correct option is A. vibrational.,success
+286,llama3.2:1b,D,C,False,3.1121625900268555,D,success
+287,llama3.2:1b,A,A,True,3.629251480102539,The correct option is A. ice.,success
+288,llama3.2:1b,D,D,True,3.5147454738616943,The correct option is D.,success
+289,llama3.2:1b,A,B,False,3.853053092956543,The correct option is A. birds and wind.,success
+290,llama3.2:1b,C,B,False,3.3719613552093506,The correct option is C. cancellation.,success
+291,llama3.2:1b,D,A,False,3.0507569313049316,D,success
+292,llama3.2:1b,C,C,True,3.4690074920654297,The correct option is C.,success
+293,llama3.2:1b,A,A,True,3.3115293979644775,A. potential energy,success
+294,llama3.2:1b,D,D,True,3.045696258544922,D,success
+295,llama3.2:1b,D,A,False,3.9785168170928955,The correct option is D. molecules.,success
+296,llama3.2:1b,D,D,True,3.7002153396606445,The correct option is D.,success
+297,llama3.2:1b,D,D,True,3.5869503021240234,The correct option is D.,success
+298,llama3.2:1b,D,D,True,3.525752067565918,The correct answer is D.,success
+299,llama3.2:1b,D,D,True,3.1641600131988525,D,success
+300,llama3.2:1b,D,D,True,3.6910834312438965,The correct option is D.,success
+301,llama3.2:1b,B,B,True,4.347750425338745,The correct option is B. replace another in a molecule.,success
+302,llama3.2:1b,C,C,True,6.112154960632324,"The correct answer is C. decreases.
+
+As a cell grows in size, its efficiency decreases due to the increased surface area to volume ratio, which can lead to a decrease in cell function and overall performance.",success
+303,llama3.2:1b,C,C,True,4.023469686508179,The correct option is C. prefrontal cortex.,success
+304,llama3.2:1b,A,A,True,3.787777900695801,The correct option is A. catalytic converters.,success
+305,llama3.2:1b,B,B,True,3.6466097831726074,The correct option is B. vertebrates.,success
+306,llama3.2:1b,A,A,True,3.774271011352539,The correct option is A. asexual reproduction.,success
+307,llama3.2:1b,A,B,False,3.7712674140930176,The correct option is A. skeletal system.,success
+308,llama3.2:1b,B,B,True,3.8831875324249268,The correct answer is B. two neutrons.,success
+309,llama3.2:1b,C,C,True,3.7144627571105957,The correct option is C. solid state.,success
+310,llama3.2:1b,C,C,True,4.066812515258789,The correct option is C. transform plate boundary.,success
+311,llama3.2:1b,A,A,True,3.54164981842041,The correct option is A. svs.,success
+312,llama3.2:1b,D,D,True,3.406459093093872,The correct option is D. gas.,success
+313,llama3.2:1b,A,A,True,3.6289496421813965,The correct option is A.,success
+314,llama3.2:1b,A,A,True,3.967550039291382,The correct option is A. three.,success
+315,llama3.2:1b,C,C,True,3.9279377460479736,The correct answer is C. ethmoid.,success
+316,llama3.2:1b,B,B,True,3.4270501136779785,The correct option is B.,success
+317,llama3.2:1b,C,C,True,3.581183910369873,The correct option is C. gas exchange.,success
+318,llama3.2:1b,C,C,True,3.876593828201294,The correct answer is C. ectothermy.,success
+319,llama3.2:1b,A,A,True,3.9100069999694824,The correct answer is A. sleep.,success
+320,llama3.2:1b,A,D,False,3.7849714756011963,The correct answer is A. applied research.,success
+321,llama3.2:1b,A,D,False,3.730236053466797,The correct option is A. alkenes.,success
+322,llama3.2:1b,B,B,True,3.4981026649475098,The correct option is B. genes.,success
+323,llama3.2:1b,B,B,True,3.503188371658325,The correct option is B. lobes.,success
+324,llama3.2:1b,C,C,True,3.8254058361053467,The correct option is C. form follows function.,success
+325,llama3.2:1b,D,D,True,3.539177179336548,The correct option is D.,success
+326,llama3.2:1b,C,C,True,3.6759531497955322,The correct option is C.,success
+327,llama3.2:1b,B,B,True,2.8702452182769775,B,success
+328,llama3.2:1b,A,C,False,3.445521593093872,The correct option is A. Broken Chains.,success
+329,llama3.2:1b,A,C,False,3.045860767364502,A. physiology,success
+330,llama3.2:1b,A,A,True,3.0274033546447754,A. rusting,success
+331,llama3.2:1b,B,D,False,3.610276222229004,The correct option is B.,success
+332,llama3.2:1b,C,C,True,3.502870798110962,The correct option is C. fly.,success
+333,llama3.2:1b,A,A,True,3.28796124458313,A. methane,success
+334,llama3.2:1b,D,D,True,3.477844476699829,The correct option is D.,success
+335,llama3.2:1b,C,C,True,4.197937488555908,The correct option is C. alkaline earth metals.,success
+336,llama3.2:1b,B,D,False,3.5206875801086426,The correct option is B. division.,success
+337,llama3.2:1b,D,D,True,3.1137614250183105,D,success
+338,llama3.2:1b,D,D,True,3.0327351093292236,D,success
+339,llama3.2:1b,B,B,True,3.9261233806610107,The correct option is B. functions.,success
+340,llama3.2:1b,C,C,True,3.768739700317383,The correct option is C. biosphere.,success
+341,llama3.2:1b,B,B,True,3.05527663230896,B,success
+342,llama3.2:1b,A,A,True,3.6458327770233154,The correct answer is A. visible.,success
+343,llama3.2:1b,C,C,True,3.305309534072876,The correct option is C.,success
+344,llama3.2:1b,A,A,True,3.7301828861236572,The correct option is A. meiosis.,success
+345,llama3.2:1b,D,D,True,6.59914755821228,"The correct option is D. lymphocyte.
+
+The binding of an antigen receptor to an epitope initiates events that activate the lymphocyte, which is a type of white blood cell that plays a key role in the immune system.",success
+346,llama3.2:1b,B,B,True,3.555269718170166,The correct option is B. desynchronized.,success
+347,llama3.2:1b,A,B,False,3.6073193550109863,The correct answer is A. downward.,success
+348,llama3.2:1b,B,C,False,4.402812957763672,The correct option is B. protons.,success
+349,llama3.2:1b,C,C,True,3.9017577171325684,The correct option is C. pressure.,success
+350,llama3.2:1b,A,A,True,3.6579296588897705,The correct option is A. final position.,success
+351,llama3.2:1b,D,D,True,3.6125121116638184,The correct option is D. mixture.,success
+352,llama3.2:1b,B,B,True,3.5779178142547607,B,success
+353,llama3.2:1b,A,A,True,3.17071533203125,A. thermodynamics,success
+354,llama3.2:1b,B,B,True,3.3486106395721436,The correct option is B. chromosome.,success
+355,llama3.2:1b,A,A,True,3.86340594291687,The correct option is A. food allergies.,success
+356,llama3.2:1b,D,D,True,3.076554775238037,D,success
+357,llama3.2:1b,C,D,False,3.0848357677459717,C,success
+358,llama3.2:1b,B,B,True,3.514796018600464,The correct option is B.,success
+359,llama3.2:1b,A,A,True,3.5041158199310303,The correct option is A. calories.,success
+360,llama3.2:1b,A,C,False,3.8878448009490967,The correct answer is A. cuticle.,success
+361,llama3.2:1b,C,C,True,3.4797604084014893,The correct option is C.,success
+362,llama3.2:1b,A,A,True,3.789172887802124,The correct option is A. evolution.,success
+363,llama3.2:1b,D,D,True,3.647089719772339,The correct option is D.,success
+364,llama3.2:1b,D,D,True,6.257516145706177,The correct option is D.,success
+365,llama3.2:1b,D,D,True,4.895370006561279,The correct option is D.,success
+366,llama3.2:1b,D,D,True,3.3696751594543457,The correct option is D.,success
+367,llama3.2:1b,B,B,True,2.809295654296875,B,success
+368,llama3.2:1b,B,B,True,5.25791072845459,The correct option is B. global winds.,success
+369,llama3.2:1b,A,A,True,63.628878593444824,A. reproductive system,success
+370,llama3.2:1b,B,B,True,31.13334560394287,B,success
+371,llama3.2:1b,B,B,True,10.158909559249878,The correct option is B. amino.,success
+372,llama3.2:1b,B,B,True,3.158198118209839,B,success
+373,llama3.2:1b,D,D,True,3.8875579833984375,The correct answer is D. monoprotic.,success
+374,llama3.2:1b,A,C,False,4.127279758453369,The correct option is A. telltale and anabolic.,success
+375,llama3.2:1b,A,A,True,3.325305461883545,A. lifestyle diseases,success
+376,llama3.2:1b,D,D,True,3.694535732269287,The correct option is D. digestive system.,success
+377,llama3.2:1b,A,C,False,4.180651426315308,"The correct option is A. protons, electrons, and nucleus.",success
+378,llama3.2:1b,D,D,True,2.958366870880127,D,success
+379,llama3.2:1b,B,B,True,3.7387914657592773,The correct option is B. abrasion.,success
+380,llama3.2:1b,B,B,True,3.6088855266571045,The correct answer is B. carbon rings.,success
+381,llama3.2:1b,B,B,True,3.704655408859253,The correct option is B. microvilli.,success
+382,llama3.2:1b,C,C,True,3.36138653755188,The correct option is C.,success
+383,llama3.2:1b,D,C,False,3.619218111038208,The correct answer is D. low concentration.,success
+384,llama3.2:1b,A,A,True,3.180814504623413,A. atmospheric,success
+385,llama3.2:1b,A,A,True,3.179595470428467,A. mammary,success
+386,llama3.2:1b,C,C,True,3.4869344234466553,The correct option is C. energy conservation.,success
+387,llama3.2:1b,D,D,True,3.9153292179107666,The correct answer is D. reducing and reusing.,success
+388,llama3.2:1b,A,A,True,3.608579158782959,The correct option is A. defense mechanism.,success
+389,llama3.2:1b,B,B,True,3.658068895339966,The correct option is B. nerve impulses.,success
+390,llama3.2:1b,A,A,True,3.0005531311035156,A. radiation,success
+391,llama3.2:1b,B,B,True,3.3154494762420654,B,success
+392,llama3.2:1b,C,C,True,3.2519147396087646,C. the plasma membrane,success
+393,llama3.2:1b,D,B,False,3.156191110610962,D,success
+394,llama3.2:1b,A,C,False,3.6359546184539795,The correct option is A. methane.,success
+395,llama3.2:1b,B,B,True,3.3159234523773193,The correct option is B. theory.,success
+396,llama3.2:1b,B,B,True,3.18375563621521,B,success
+397,llama3.2:1b,A,A,True,3.333117723464966,A.,success
+398,llama3.2:1b,A,A,True,3.5084991455078125,A. amino acid side chains,success
+399,llama3.2:1b,C,C,True,2.870220899581909,C,success
+400,llama3.2:1b,D,D,True,3.2347257137298584,D,success
+401,llama3.2:1b,C,C,True,2.844752550125122,C,success
+402,llama3.2:1b,D,D,True,3.1323580741882324,D,success
+403,llama3.2:1b,D,C,False,2.8923094272613525,D,success
+404,llama3.2:1b,D,D,True,3.469547986984253,The correct answer is D. nurse cells.,success
+405,llama3.2:1b,C,C,True,3.2621676921844482,The correct option is C. oxygen.,success
+406,llama3.2:1b,D,D,True,3.601428508758545,The correct option is D.,success
+407,llama3.2:1b,A,A,True,3.0143043994903564,A. photosynthesis,success
+408,llama3.2:1b,A,A,True,3.613483190536499,The correct answer is A. electrons.,success
+409,llama3.2:1b,B,B,True,3.513352394104004,The correct option is B.,success
+410,llama3.2:1b,B,B,True,3.6409049034118652,The correct option is B. amino acids.,success
+411,llama3.2:1b,A,A,True,3.0962181091308594,A. slower,success
+412,llama3.2:1b,B,B,True,3.469741106033325,The correct option is B. elastic collisions.,success
+413,llama3.2:1b,B,B,True,3.0084543228149414,B,success
+414,llama3.2:1b,A,C,False,3.346416711807251,The correct option is A.,success
+415,llama3.2:1b,D,D,True,3.7878847122192383,The correct option is D. apomixis.,success
+416,llama3.2:1b,C,C,True,3.374680519104004,The correct option is C.,success
+417,llama3.2:1b,A,A,True,3.62673282623291,The correct option is A. torsion.,success
+418,llama3.2:1b,D,D,True,3.726130962371826,The correct answer is D. blood.,success
+419,llama3.2:1b,A,A,True,2.9881391525268555,A. senses,success
+420,llama3.2:1b,A,B,False,3.6548776626586914,The correct option is A. lower sea levels.,success
+421,llama3.2:1b,B,B,True,3.4709417819976807,The correct option is B. isotopes.,success
+422,llama3.2:1b,D,D,True,3.348177671432495,D,success
+423,llama3.2:1b,A,A,True,3.649627685546875,The correct option is A.,success
+424,llama3.2:1b,D,D,True,3.850902795791626,The correct option is D.,success
+425,llama3.2:1b,A,C,False,3.5378942489624023,The correct option is A. document of results.,success
+426,llama3.2:1b,D,C,False,3.2278249263763428,The correct option is D.,success
+427,llama3.2:1b,B,B,True,3.6778628826141357,The correct option is B. intercellular.,success
+428,llama3.2:1b,B,B,True,3.93587064743042,The correct option is B. plate tectonics.,success
+429,llama3.2:1b,B,B,True,3.931460380554199,The correct answer is B. total negative charge.,success
+430,llama3.2:1b,A,D,False,3.7054574489593506,The correct answer is A. reproduce.,success
+431,llama3.2:1b,C,C,True,3.63283109664917,The correct option is C. tarsals.,success
+432,llama3.2:1b,D,D,True,3.2305188179016113,D,success
+433,llama3.2:1b,B,B,True,2.9747393131256104,B,success
+434,llama3.2:1b,B,B,True,3.889099597930908,The correct option is B. musculoskeletal system.,success
+435,llama3.2:1b,A,A,True,3.2799270153045654,A. prolactin,success
+436,llama3.2:1b,D,D,True,3.8745765686035156,The correct answer is D. anaerobic respiration.,success
+437,llama3.2:1b,B,A,False,3.527150869369507,The correct answer is B. nervous system.,success
+438,llama3.2:1b,C,C,True,3.248319625854492,The correct option is C.,success
+439,llama3.2:1b,D,A,False,3.250894069671631,The correct option is D.,success
+440,llama3.2:1b,A,A,True,3.228295087814331,The correct option is A. rocks.,success
+441,llama3.2:1b,C,C,True,7.747355222702026,"The correct answer is C. rolling friction.
+
+Rolling friction is the force that opposes the motion of an object rolling on a surface. When an object is on a wheel dolly, the rolling friction is reduced because the dolly's surface is in contact with the floor, allowing the object to roll more easily.",success
+442,llama3.2:1b,C,C,True,3.389765501022339,The correct option is C. fermentation.,success
+443,llama3.2:1b,B,B,True,3.64271879196167,The correct option is B. dormancy.,success
+444,llama3.2:1b,C,C,True,3.395630359649658,The correct option is C.,success
+445,llama3.2:1b,B,C,False,3.531106948852539,The correct option is B.,success
+446,llama3.2:1b,A,A,True,3.6420302391052246,The correct option is A. homologous.,success
+447,llama3.2:1b,C,C,True,3.4811761379241943,The correct option is C. gases.,success
+448,llama3.2:1b,D,D,True,3.0632152557373047,D,success
+449,llama3.2:1b,D,D,True,3.1685352325439453,D,success
+450,llama3.2:1b,B,B,True,3.5706570148468018,The correct option is B. chitin.,success
+451,llama3.2:1b,A,A,True,3.868699789047241,The correct option is A. felsic igneous.,success
+452,llama3.2:1b,A,A,True,3.070528507232666,A. respiratory illness,success
+453,llama3.2:1b,B,B,True,4.254972696304321,The correct option is B.,success
+454,llama3.2:1b,A,B,False,3.405540704727173,The correct answer is A. cold.,success
+455,llama3.2:1b,D,D,True,3.3059980869293213,The correct option is D.,success
+456,llama3.2:1b,A,C,False,3.745840311050415,The correct option is A. lava.,success
+457,llama3.2:1b,A,A,True,3.5914924144744873,The correct option is A. baryons.,success
+458,llama3.2:1b,D,D,True,3.3554904460906982,The correct option is D. electrons.,success
+459,llama3.2:1b,A,A,True,3.7763283252716064,The correct option is A. alternative.,success
+460,llama3.2:1b,A,C,False,3.6425983905792236,The correct option is A. incrementally.,success
+461,llama3.2:1b,A,A,True,3.4471027851104736,The correct option is A. blood.,success
+462,llama3.2:1b,D,D,True,3.0511229038238525,D,success
+463,llama3.2:1b,A,A,True,3.5864202976226807,The correct option is A. carried through body.,success
+464,llama3.2:1b,B,C,False,3.4673359394073486,The correct option is B. systolic.,success
+465,llama3.2:1b,A,C,False,3.386293888092041,A. same concentrated,success
+466,llama3.2:1b,B,B,True,3.6178932189941406,The correct option is B. pollen.,success
+467,llama3.2:1b,B,B,True,3.375410556793213,The correct option is B. carbohydrates.,success
+468,llama3.2:1b,A,A,True,3.792729616165161,The correct answer is A. cloacal bladder.,success
+469,llama3.2:1b,D,D,True,3.1285147666931152,D,success
+470,llama3.2:1b,D,D,True,3.4722084999084473,The correct option is D.,success
+471,llama3.2:1b,C,B,False,3.8480589389801025,The correct option is C. friction.,success
+472,llama3.2:1b,D,D,True,3.5995514392852783,The correct option is D. chitin.,success
+473,llama3.2:1b,B,B,True,3.321383237838745,The correct answer is B.,success
+474,llama3.2:1b,D,D,True,3.225181818008423,D,success
+475,llama3.2:1b,A,D,False,3.5851552486419678,The correct answer is A. freezing.,success
+476,llama3.2:1b,B,C,False,3.228890895843506,B,success
+477,llama3.2:1b,B,B,True,3.8027586936950684,The correct option is B. central nervous system.,success
+478,llama3.2:1b,B,B,True,3.526371717453003,The correct option is B. fiber optics.,success
+479,llama3.2:1b,A,A,True,3.8414361476898193,The correct option is A. lipids.,success
+480,llama3.2:1b,D,B,False,3.074392080307007,D,success
+481,llama3.2:1b,B,B,True,3.7543883323669434,The correct option is B. cytokinesis.,success
+482,llama3.2:1b,A,A,True,3.6444318294525146,The correct answer is A. iron-def.,success
+483,llama3.2:1b,B,B,True,3.8213610649108887,The correct option is B. electron affinity.,success
+484,llama3.2:1b,B,B,True,3.3793070316314697,The correct option is B. erosion.,success
+485,llama3.2:1b,B,B,True,3.8688058853149414,The correct option is B. anaerobic.,success
+486,llama3.2:1b,C,C,True,3.556833505630493,The correct option is C. volcanoes.,success
+487,llama3.2:1b,A,A,True,3.095073938369751,A. granite,success
+488,llama3.2:1b,D,D,True,3.6767430305480957,The correct option is D. downregulation.,success
+489,llama3.2:1b,A,C,False,3.5367062091827393,A. richter scale,success
+490,llama3.2:1b,A,B,False,3.3473358154296875,The correct option is A.,success
+491,llama3.2:1b,B,B,True,3.942714214324951,The correct option is B.,success
+492,llama3.2:1b,A,A,True,3.6404004096984863,The correct option is A. filter feeders.,success
+493,llama3.2:1b,C,C,True,3.817173480987549,The correct option is C. vesicle coats.,success
+494,llama3.2:1b,B,B,True,3.7214748859405518,The correct option is B. carbon dioxide.,success
+495,llama3.2:1b,B,B,True,3.4569931030273438,B,success
+496,llama3.2:1b,A,C,False,5.982139587402344,"The correct option is A. thermal energy.
+
+All radioactive nuclides emit high-energy particles, which are typically in the form of alpha particles, beta particles, or gamma rays.",success
+497,llama3.2:1b,D,D,True,3.4147729873657227,The correct option is D.,success
+498,llama3.2:1b,A,C,False,3.705714225769043,The correct option is A. skeletal muscle.,success
+499,llama3.2:1b,B,B,True,3.8159661293029785,The correct answer is B. higher to lower.,success
+0,qwen2.5:1.5b,B,B,True,11.41412901878357,B,success
+1,qwen2.5:1.5b,B,B,True,3.1310057640075684,B,success
+2,qwen2.5:1.5b,D,D,True,2.84714674949646,D,success
+3,qwen2.5:1.5b,D,D,True,2.799211025238037,D,success
+4,qwen2.5:1.5b,A,A,True,2.765505313873291,A,success
+5,qwen2.5:1.5b,C,C,True,2.5810048580169678,C,success
+6,qwen2.5:1.5b,C,C,True,2.8293073177337646,C,success
+7,qwen2.5:1.5b,B,B,True,2.722886085510254,B,success
+8,qwen2.5:1.5b,A,A,True,2.675755739212036,A,success
+9,qwen2.5:1.5b,D,D,True,2.8181231021881104,D,success
+10,qwen2.5:1.5b,A,A,True,2.7763099670410156,A,success
+11,qwen2.5:1.5b,D,B,False,2.704893112182617,D,success
+12,qwen2.5:1.5b,D,D,True,2.7414042949676514,D,success
+13,qwen2.5:1.5b,B,D,False,2.827889919281006,B,success
+14,qwen2.5:1.5b,B,B,True,3.000271797180176,B,success
+15,qwen2.5:1.5b,A,A,True,2.811377763748169,A,success
+16,qwen2.5:1.5b,C,C,True,2.8282647132873535,C,success
+17,qwen2.5:1.5b,D,D,True,3.183753490447998,D. aorta,success
+18,qwen2.5:1.5b,D,D,True,2.719413995742798,D,success
+19,qwen2.5:1.5b,A,A,True,2.800593852996826,A,success
+20,qwen2.5:1.5b,A,B,False,2.7827746868133545,A,success
+21,qwen2.5:1.5b,B,B,True,3.3078184127807617,B,success
+22,qwen2.5:1.5b,C,C,True,2.8038198947906494,C,success
+23,qwen2.5:1.5b,D,D,True,2.760315418243408,D,success
+24,qwen2.5:1.5b,D,D,True,2.808634042739868,D,success
+25,qwen2.5:1.5b,D,D,True,2.777371406555176,D.,success
+26,qwen2.5:1.5b,C,C,True,2.7748913764953613,C,success
+27,qwen2.5:1.5b,C,A,False,3.0797526836395264,C,success
+28,qwen2.5:1.5b,D,D,True,2.832179546356201,D,success
+29,qwen2.5:1.5b,D,D,True,2.736783266067505,D,success
+30,qwen2.5:1.5b,D,A,False,2.8493735790252686,D,success
+31,qwen2.5:1.5b,D,D,True,3.1664867401123047,D,success
+32,qwen2.5:1.5b,D,D,True,2.9188551902770996,D,success
+33,qwen2.5:1.5b,C,C,True,2.85844349861145,C,success
+34,qwen2.5:1.5b,B,B,True,2.8623688220977783,B,success
+35,qwen2.5:1.5b,D,D,True,2.77331805229187,D,success
+36,qwen2.5:1.5b,B,B,True,2.6533961296081543,B,success
+37,qwen2.5:1.5b,C,C,True,3.057993173599243,C,success
+38,qwen2.5:1.5b,B,B,True,2.8480734825134277,B,success
+39,qwen2.5:1.5b,A,A,True,2.590890407562256,A,success
+40,qwen2.5:1.5b,D,D,True,2.8744077682495117,D,success
+41,qwen2.5:1.5b,A,A,True,2.824580669403076,A,success
+42,qwen2.5:1.5b,C,C,True,2.814633846282959,C,success
+43,qwen2.5:1.5b,A,A,True,3.000504732131958,A,success
+44,qwen2.5:1.5b,B,B,True,2.9133410453796387,B,success
+45,qwen2.5:1.5b,C,C,True,2.734861373901367,C,success
+46,qwen2.5:1.5b,D,D,True,2.7508835792541504,D,success
+47,qwen2.5:1.5b,C,A,False,2.8822553157806396,C,success
+48,qwen2.5:1.5b,B,B,True,2.8182852268218994,B,success
+49,qwen2.5:1.5b,D,D,True,2.92193341255188,D,success
+50,qwen2.5:1.5b,C,C,True,2.794480800628662,C,success
+51,qwen2.5:1.5b,A,A,True,2.711352825164795,A,success
+52,qwen2.5:1.5b,D,D,True,2.8477699756622314,D,success
+53,qwen2.5:1.5b,A,A,True,2.7945239543914795,A,success
+54,qwen2.5:1.5b,A,A,True,3.024785280227661,A,success
+55,qwen2.5:1.5b,D,D,True,2.978139638900757,D,success
+56,qwen2.5:1.5b,B,B,True,2.764549732208252,B,success
+57,qwen2.5:1.5b,C,C,True,2.8344225883483887,C,success
+58,qwen2.5:1.5b,A,A,True,2.9155051708221436,A,success
+59,qwen2.5:1.5b,B,B,True,2.973566770553589,B,success
+60,qwen2.5:1.5b,D,D,True,3.02986478805542,D,success
+61,qwen2.5:1.5b,A,A,True,2.8460190296173096,A,success
+62,qwen2.5:1.5b,C,C,True,2.8484959602355957,C,success
+63,qwen2.5:1.5b,A,A,True,2.7679283618927,A,success
+64,qwen2.5:1.5b,B,B,True,2.8470892906188965,B,success
+65,qwen2.5:1.5b,D,A,False,2.662461996078491,D,success
+66,qwen2.5:1.5b,A,A,True,3.0240695476531982,A,success
+67,qwen2.5:1.5b,A,D,False,2.8959929943084717,A,success
+68,qwen2.5:1.5b,A,A,True,2.7813284397125244,A,success
+69,qwen2.5:1.5b,D,D,True,2.905902147293091,D,success
+70,qwen2.5:1.5b,D,D,True,2.6739847660064697,D,success
+71,qwen2.5:1.5b,A,A,True,2.8683507442474365,A,success
+72,qwen2.5:1.5b,C,C,True,2.6896631717681885,C,success
+73,qwen2.5:1.5b,C,C,True,2.8362224102020264,C,success
+74,qwen2.5:1.5b,C,A,False,2.9294517040252686,C,success
+75,qwen2.5:1.5b,C,C,True,2.7516746520996094,C,success
+76,qwen2.5:1.5b,B,B,True,2.887768030166626,B,success
+77,qwen2.5:1.5b,A,A,True,2.9058196544647217,A,success
+78,qwen2.5:1.5b,B,B,True,2.776974678039551,B,success
+79,qwen2.5:1.5b,A,A,True,2.742835283279419,A,success
+80,qwen2.5:1.5b,A,A,True,2.819988965988159,A,success
+81,qwen2.5:1.5b,B,B,True,2.7913033962249756,B,success
+82,qwen2.5:1.5b,C,C,True,2.641345262527466,C,success
+83,qwen2.5:1.5b,C,C,True,2.7904675006866455,C,success
+84,qwen2.5:1.5b,B,B,True,2.9975745677948,B,success
+85,qwen2.5:1.5b,D,D,True,3.1747918128967285,D,success
+86,qwen2.5:1.5b,C,C,True,3.042180299758911,C,success
+87,qwen2.5:1.5b,A,A,True,2.989851713180542,A,success
+88,qwen2.5:1.5b,A,A,True,2.8257298469543457,A,success
+89,qwen2.5:1.5b,B,B,True,2.723667860031128,B,success
+90,qwen2.5:1.5b,B,B,True,2.815469980239868,B,success
+91,qwen2.5:1.5b,A,A,True,2.7732512950897217,A,success
+92,qwen2.5:1.5b,C,C,True,2.739708423614502,C,success
+93,qwen2.5:1.5b,C,C,True,3.0473313331604004,C,success
+94,qwen2.5:1.5b,A,A,True,2.9342944622039795,A,success
+95,qwen2.5:1.5b,C,C,True,2.764439582824707,C,success
+96,qwen2.5:1.5b,C,C,True,2.7342817783355713,C,success
+97,qwen2.5:1.5b,A,A,True,2.820000171661377,A,success
+98,qwen2.5:1.5b,B,B,True,2.766495704650879,B,success
+99,qwen2.5:1.5b,C,C,True,2.8592166900634766,C,success
+100,qwen2.5:1.5b,C,C,True,3.1554057598114014,C,success
+101,qwen2.5:1.5b,B,B,True,3.010317325592041,B,success
+102,qwen2.5:1.5b,C,C,True,2.7209579944610596,C,success
+103,qwen2.5:1.5b,B,B,True,2.790205478668213,B,success
+104,qwen2.5:1.5b,D,D,True,3.1333887577056885,D.,success
+105,qwen2.5:1.5b,B,B,True,2.739283800125122,B,success
+106,qwen2.5:1.5b,C,C,True,2.824916124343872,C,success
+107,qwen2.5:1.5b,D,D,True,2.8194782733917236,D,success
+108,qwen2.5:1.5b,C,C,True,3.0348126888275146,C,success
+109,qwen2.5:1.5b,C,C,True,2.8052778244018555,C,success
+110,qwen2.5:1.5b,D,D,True,3.0699450969696045,D. Venus,success
+111,qwen2.5:1.5b,B,B,True,2.7967913150787354,B,success
+112,qwen2.5:1.5b,D,D,True,2.882462978363037,D,success
+113,qwen2.5:1.5b,B,D,False,2.7294504642486572,B,success
+114,qwen2.5:1.5b,D,A,False,2.7363502979278564,D,success
+115,qwen2.5:1.5b,D,D,True,2.8503715991973877,D,success
+116,qwen2.5:1.5b,D,C,False,3.1283087730407715,D,success
+117,qwen2.5:1.5b,D,D,True,2.855034828186035,D,success
+118,qwen2.5:1.5b,C,C,True,2.7175369262695312,C,success
+119,qwen2.5:1.5b,D,D,True,2.985365867614746,D,success
+120,qwen2.5:1.5b,C,C,True,2.891631603240967,C,success
+121,qwen2.5:1.5b,A,A,True,2.771702527999878,A,success
+122,qwen2.5:1.5b,A,A,True,2.7304656505584717,A,success
+123,qwen2.5:1.5b,B,B,True,2.725130558013916,B,success
+124,qwen2.5:1.5b,B,B,True,3.2171120643615723,B,success
+125,qwen2.5:1.5b,B,B,True,2.861372470855713,B,success
+126,qwen2.5:1.5b,B,B,True,2.7540366649627686,B,success
+127,qwen2.5:1.5b,B,B,True,2.9425530433654785,B,success
+128,qwen2.5:1.5b,A,A,True,2.6834683418273926,A,success
+129,qwen2.5:1.5b,D,D,True,2.74186635017395,D,success
+130,qwen2.5:1.5b,C,C,True,2.7305214405059814,C,success
+131,qwen2.5:1.5b,B,B,True,2.7543325424194336,B,success
+132,qwen2.5:1.5b,A,A,True,2.7773733139038086,A,success
+133,qwen2.5:1.5b,D,D,True,2.76238751411438,D,success
+134,qwen2.5:1.5b,B,B,True,2.761996030807495,B,success
+135,qwen2.5:1.5b,A,A,True,2.778071403503418,A,success
+136,qwen2.5:1.5b,D,D,True,2.794226884841919,D,success
+137,qwen2.5:1.5b,D,B,False,2.9638772010803223,D.ions,success
+138,qwen2.5:1.5b,D,D,True,2.8132059574127197,D,success
+139,qwen2.5:1.5b,B,B,True,2.7715320587158203,B,success
+140,qwen2.5:1.5b,D,D,True,3.233635902404785,D,success
+141,qwen2.5:1.5b,B,B,True,3.0023438930511475,B,success
+142,qwen2.5:1.5b,D,D,True,2.834209680557251,D,success
+143,qwen2.5:1.5b,D,D,True,2.986617088317871,D,success
+144,qwen2.5:1.5b,B,B,True,2.945091485977173,B,success
+145,qwen2.5:1.5b,C,C,True,2.810492992401123,C,success
+146,qwen2.5:1.5b,D,D,True,2.8773109912872314,D,success
+147,qwen2.5:1.5b,C,C,True,2.8038828372955322,C,success
+148,qwen2.5:1.5b,B,B,True,2.8076934814453125,B,success
+149,qwen2.5:1.5b,C,C,True,2.771416664123535,C,success
+150,qwen2.5:1.5b,C,C,True,2.7989609241485596,C,success
+151,qwen2.5:1.5b,D,D,True,3.0465400218963623,D,success
+152,qwen2.5:1.5b,D,D,True,3.111124038696289,D,success
+153,qwen2.5:1.5b,D,D,True,3.4426326751708984,D,success
+154,qwen2.5:1.5b,A,A,True,2.908308982849121,A,success
+155,qwen2.5:1.5b,A,A,True,3.187769889831543,A,success
+156,qwen2.5:1.5b,A,A,True,3.159630060195923,A,success
+157,qwen2.5:1.5b,A,A,True,3.011362314224243,A,success
+158,qwen2.5:1.5b,A,A,True,3.1941616535186768,A,success
+159,qwen2.5:1.5b,C,C,True,2.7029976844787598,C,success
+160,qwen2.5:1.5b,C,C,True,2.7922933101654053,C,success
+161,qwen2.5:1.5b,D,D,True,2.87505841255188,D,success
+162,qwen2.5:1.5b,D,C,False,3.0754711627960205,D,success
+163,qwen2.5:1.5b,C,D,False,2.9677159786224365,C,success
+164,qwen2.5:1.5b,C,C,True,3.0810952186584473,C,success
+165,qwen2.5:1.5b,A,A,True,3.100971221923828,A,success
+166,qwen2.5:1.5b,B,B,True,2.869957685470581,B,success
+167,qwen2.5:1.5b,D,D,True,2.929960250854492,D. energy,success
+168,qwen2.5:1.5b,D,D,True,3.042085886001587,D,success
+169,qwen2.5:1.5b,C,C,True,2.7723748683929443,C,success
+170,qwen2.5:1.5b,A,A,True,2.8236327171325684,A,success
+171,qwen2.5:1.5b,B,D,False,2.7976739406585693,B,success
+172,qwen2.5:1.5b,B,B,True,2.8714051246643066,B,success
+173,qwen2.5:1.5b,D,D,True,2.756666898727417,D,success
+174,qwen2.5:1.5b,D,D,True,2.9729137420654297,D,success
+175,qwen2.5:1.5b,D,D,True,2.9700963497161865,D,success
+176,qwen2.5:1.5b,D,D,True,2.7285876274108887,D,success
+177,qwen2.5:1.5b,A,A,True,2.707242488861084,A,success
+178,qwen2.5:1.5b,C,C,True,2.9800734519958496,C,success
+179,qwen2.5:1.5b,B,B,True,2.756192922592163,B,success
+180,qwen2.5:1.5b,B,B,True,2.854628086090088,B,success
+181,qwen2.5:1.5b,B,A,False,2.8279378414154053,B,success
+182,qwen2.5:1.5b,C,C,True,2.7473902702331543,C,success
+183,qwen2.5:1.5b,D,D,True,3.009287118911743,D. tumor,success
+184,qwen2.5:1.5b,A,A,True,3.0487473011016846,A,success
+185,qwen2.5:1.5b,B,C,False,2.855855941772461,B,success
+186,qwen2.5:1.5b,D,D,True,2.7924880981445312,D,success
+187,qwen2.5:1.5b,D,D,True,2.9115347862243652,D,success
+188,qwen2.5:1.5b,D,D,True,2.9727556705474854,D,success
+189,qwen2.5:1.5b,B,B,True,2.7325870990753174,B,success
+190,qwen2.5:1.5b,D,D,True,2.955362558364868,D,success
+191,qwen2.5:1.5b,B,B,True,2.871128797531128,B,success
+192,qwen2.5:1.5b,A,A,True,2.760725259780884,A,success
+193,qwen2.5:1.5b,D,D,True,3.0372819900512695,D,success
+194,qwen2.5:1.5b,D,D,True,2.983386754989624,D.,success
+195,qwen2.5:1.5b,D,D,True,2.891500473022461,D.,success
+196,qwen2.5:1.5b,D,C,False,2.832160234451294,D,success
+197,qwen2.5:1.5b,B,B,True,2.887258291244507,B,success
+198,qwen2.5:1.5b,D,D,True,3.0906474590301514,D,success
+199,qwen2.5:1.5b,C,C,True,2.910135269165039,C,success
+200,qwen2.5:1.5b,B,B,True,2.988952159881592,B,success
+201,qwen2.5:1.5b,B,B,True,2.7883341312408447,B,success
+202,qwen2.5:1.5b,D,D,True,2.958646297454834,D,success
+203,qwen2.5:1.5b,D,D,True,2.851450204849243,D,success
+204,qwen2.5:1.5b,C,A,False,2.917327880859375,C,success
+205,qwen2.5:1.5b,A,A,True,2.881225824356079,A,success
+206,qwen2.5:1.5b,A,B,False,4.096112489700317,A,success
+207,qwen2.5:1.5b,B,B,True,3.444768190383911,B,success
+208,qwen2.5:1.5b,C,C,True,2.863929271697998,C,success
+209,qwen2.5:1.5b,D,D,True,2.8945655822753906,D,success
+210,qwen2.5:1.5b,A,A,True,2.70487904548645,A,success
+211,qwen2.5:1.5b,D,D,True,3.2023541927337646,D,success
+212,qwen2.5:1.5b,D,D,True,3.020390748977661,D.,success
+213,qwen2.5:1.5b,A,A,True,3.392826557159424,A,success
+214,qwen2.5:1.5b,B,B,True,2.8675737380981445,B,success
+215,qwen2.5:1.5b,D,D,True,2.8870954513549805,D,success
+216,qwen2.5:1.5b,A,A,True,2.877804756164551,A,success
+217,qwen2.5:1.5b,B,B,True,3.2149901390075684,B,success
+218,qwen2.5:1.5b,A,A,True,3.129253625869751,A,success
+219,qwen2.5:1.5b,B,B,True,2.8294410705566406,B,success
+220,qwen2.5:1.5b,A,A,True,3.1196188926696777,A,success
+221,qwen2.5:1.5b,A,A,True,2.8224010467529297,A,success
+222,qwen2.5:1.5b,A,A,True,2.8475518226623535,A,success
+223,qwen2.5:1.5b,A,D,False,2.93325138092041,A,success
+224,qwen2.5:1.5b,A,A,True,2.8813064098358154,A,success
+225,qwen2.5:1.5b,B,B,True,3.1097211837768555,B,success
+226,qwen2.5:1.5b,C,C,True,2.8217930793762207,C,success
+227,qwen2.5:1.5b,B,B,True,2.855363368988037,B,success
+228,qwen2.5:1.5b,D,D,True,2.832343339920044,D,success
+229,qwen2.5:1.5b,C,C,True,2.985370397567749,C,success
+230,qwen2.5:1.5b,A,A,True,3.2923083305358887,A,success
+231,qwen2.5:1.5b,B,B,True,3.0464348793029785,B,success
+232,qwen2.5:1.5b,A,A,True,2.9562883377075195,A,success
+233,qwen2.5:1.5b,A,A,True,2.9643852710723877,A,success
+234,qwen2.5:1.5b,A,A,True,2.718198537826538,A,success
+235,qwen2.5:1.5b,D,C,False,2.8586044311523438,D,success
+236,qwen2.5:1.5b,B,B,True,3.693164348602295,B,success
+237,qwen2.5:1.5b,A,A,True,2.910358428955078,A,success
+238,qwen2.5:1.5b,B,B,True,2.8161466121673584,B,success
+239,qwen2.5:1.5b,B,B,True,2.935530424118042,B,success
+240,qwen2.5:1.5b,A,A,True,2.914935827255249,A,success
+241,qwen2.5:1.5b,D,D,True,2.7717745304107666,D,success
+242,qwen2.5:1.5b,C,C,True,3.0466883182525635,C,success
+243,qwen2.5:1.5b,B,C,False,2.886986494064331,B,success
+244,qwen2.5:1.5b,C,C,True,2.9129464626312256,C,success
+245,qwen2.5:1.5b,B,B,True,2.9256954193115234,B,success
+246,qwen2.5:1.5b,C,C,True,2.80592942237854,C,success
+247,qwen2.5:1.5b,C,C,True,2.7742843627929688,C,success
+248,qwen2.5:1.5b,D,D,True,3.566736936569214,D,success
+249,qwen2.5:1.5b,B,A,False,2.9381661415100098,B,success
+250,qwen2.5:1.5b,D,B,False,2.8668336868286133,D,success
+251,qwen2.5:1.5b,A,A,True,3.5996150970458984,A,success
+252,qwen2.5:1.5b,A,A,True,3.0596377849578857,A,success
+253,qwen2.5:1.5b,B,B,True,2.9459569454193115,B,success
+254,qwen2.5:1.5b,D,D,True,2.9291670322418213,D,success
+255,qwen2.5:1.5b,B,B,True,2.7670326232910156,B,success
+256,qwen2.5:1.5b,C,C,True,3.1938560009002686,C,success
+257,qwen2.5:1.5b,A,A,True,2.9547603130340576,A,success
+258,qwen2.5:1.5b,B,B,True,2.9925246238708496,B,success
+259,qwen2.5:1.5b,C,C,True,2.774749279022217,C,success
+260,qwen2.5:1.5b,A,A,True,2.8015029430389404,A,success
+261,qwen2.5:1.5b,B,B,True,3.0300543308258057,B,success
+262,qwen2.5:1.5b,D,D,True,3.1543540954589844,D,success
+263,qwen2.5:1.5b,C,C,True,2.9590814113616943,C,success
+264,qwen2.5:1.5b,D,D,True,2.998304843902588,D,success
+265,qwen2.5:1.5b,B,B,True,2.8812553882598877,B,success
+266,qwen2.5:1.5b,A,A,True,3.120959997177124,A,success
+267,qwen2.5:1.5b,B,B,True,3.3933095932006836,B,success
+268,qwen2.5:1.5b,A,A,True,2.7794289588928223,A,success
+269,qwen2.5:1.5b,C,C,True,2.9581573009490967,C,success
+270,qwen2.5:1.5b,B,B,True,3.145266532897949,B,success
+271,qwen2.5:1.5b,A,D,False,3.0692577362060547,A,success
+272,qwen2.5:1.5b,C,C,True,3.0819084644317627,C,success
+273,qwen2.5:1.5b,B,B,True,3.0586960315704346,B,success
+274,qwen2.5:1.5b,A,A,True,2.764707326889038,A,success
+275,qwen2.5:1.5b,B,B,True,2.9888086318969727,B,success
+276,qwen2.5:1.5b,C,C,True,2.9368247985839844,C,success
+277,qwen2.5:1.5b,C,B,False,2.871217727661133,C,success
+278,qwen2.5:1.5b,D,D,True,2.9252612590789795,D,success
+279,qwen2.5:1.5b,A,A,True,2.752518892288208,A,success
+280,qwen2.5:1.5b,B,D,False,2.77815318107605,B,success
+281,qwen2.5:1.5b,D,D,True,2.8380868434906006,D,success
+282,qwen2.5:1.5b,D,D,True,2.82368803024292,D,success
+283,qwen2.5:1.5b,A,A,True,2.7326066493988037,A,success
+284,qwen2.5:1.5b,B,B,True,3.1750104427337646,B,success
+285,qwen2.5:1.5b,D,D,True,2.9904141426086426,D,success
+286,qwen2.5:1.5b,D,C,False,2.775230646133423,D,success
+287,qwen2.5:1.5b,A,A,True,2.817704916000366,A,success
+288,qwen2.5:1.5b,D,D,True,2.8653388023376465,D,success
+289,qwen2.5:1.5b,B,B,True,2.8197171688079834,B,success
+290,qwen2.5:1.5b,C,B,False,2.757742404937744,C,success
+291,qwen2.5:1.5b,B,A,False,2.8103291988372803,B,success
+292,qwen2.5:1.5b,C,C,True,2.824608087539673,C,success
+293,qwen2.5:1.5b,A,A,True,2.7707340717315674,A,success
+294,qwen2.5:1.5b,D,D,True,2.7527287006378174,D,success
+295,qwen2.5:1.5b,A,A,True,2.9281811714172363,A,success
+296,qwen2.5:1.5b,D,D,True,2.9176158905029297,D,success
+297,qwen2.5:1.5b,D,D,True,3.21394944190979,D.,success
+298,qwen2.5:1.5b,D,D,True,2.8825087547302246,D,success
+299,qwen2.5:1.5b,D,D,True,3.0563299655914307,D,success
+300,qwen2.5:1.5b,D,D,True,2.919083833694458,D,success
+301,qwen2.5:1.5b,B,B,True,2.8107237815856934,B,success
+302,qwen2.5:1.5b,C,C,True,2.9044041633605957,C,success
+303,qwen2.5:1.5b,C,C,True,2.7653355598449707,C,success
+304,qwen2.5:1.5b,A,A,True,2.839183807373047,A,success
+305,qwen2.5:1.5b,B,B,True,2.90452241897583,B,success
+306,qwen2.5:1.5b,A,A,True,2.937171220779419,A,success
+307,qwen2.5:1.5b,B,B,True,3.013800859451294,B,success
+308,qwen2.5:1.5b,B,B,True,3.0199368000030518,B,success
+309,qwen2.5:1.5b,C,C,True,2.8795955181121826,C,success
+310,qwen2.5:1.5b,C,C,True,2.9135124683380127,C,success
+311,qwen2.5:1.5b,A,A,True,2.729943037033081,A,success
+312,qwen2.5:1.5b,D,D,True,2.7609024047851562,D,success
+313,qwen2.5:1.5b,A,A,True,2.843501567840576,A,success
+314,qwen2.5:1.5b,A,A,True,2.996408224105835,A,success
+315,qwen2.5:1.5b,C,C,True,3.282255172729492,C,success
+316,qwen2.5:1.5b,B,B,True,3.017301559448242,B,success
+317,qwen2.5:1.5b,C,C,True,2.8512935638427734,C,success
+318,qwen2.5:1.5b,A,C,False,3.0140724182128906,A,success
+319,qwen2.5:1.5b,C,A,False,3.2548091411590576,C,success
+320,qwen2.5:1.5b,D,D,True,2.9816627502441406,D,success
+321,qwen2.5:1.5b,A,D,False,2.9443931579589844,A,success
+322,qwen2.5:1.5b,B,B,True,2.7785837650299072,B,success
+323,qwen2.5:1.5b,B,B,True,3.0088422298431396,B,success
+324,qwen2.5:1.5b,C,C,True,2.898766279220581,C,success
+325,qwen2.5:1.5b,D,D,True,2.9661381244659424,D,success
+326,qwen2.5:1.5b,B,C,False,2.8657188415527344,B,success
+327,qwen2.5:1.5b,B,B,True,2.796321392059326,B,success
+328,qwen2.5:1.5b,A,C,False,2.926717519760132,A,success
+329,qwen2.5:1.5b,C,C,True,2.8408544063568115,C,success
+330,qwen2.5:1.5b,A,A,True,2.920356273651123,A,success
+331,qwen2.5:1.5b,D,D,True,2.8752992153167725,D,success
+332,qwen2.5:1.5b,C,C,True,2.7851600646972656,C,success
+333,qwen2.5:1.5b,A,A,True,2.738036870956421,A,success
+334,qwen2.5:1.5b,D,D,True,2.895768880844116,D. Darwin,success
+335,qwen2.5:1.5b,C,C,True,3.1211514472961426,C,success
+336,qwen2.5:1.5b,D,D,True,2.754546880722046,D,success
+337,qwen2.5:1.5b,D,D,True,2.8266303539276123,D,success
+338,qwen2.5:1.5b,D,D,True,2.9095823764801025,D,success
+339,qwen2.5:1.5b,B,B,True,3.517218828201294,B,success
+340,qwen2.5:1.5b,C,C,True,2.896639108657837,C,success
+341,qwen2.5:1.5b,B,B,True,2.957078218460083,B,success
+342,qwen2.5:1.5b,A,A,True,2.7811286449432373,A,success
+343,qwen2.5:1.5b,C,C,True,2.912095785140991,C,success
+344,qwen2.5:1.5b,A,A,True,2.853632688522339,A,success
+345,qwen2.5:1.5b,D,D,True,2.8296592235565186,D,success
+346,qwen2.5:1.5b,B,B,True,2.9210140705108643,B,success
+347,qwen2.5:1.5b,A,B,False,2.8728890419006348,A,success
+348,qwen2.5:1.5b,A,C,False,2.9843177795410156,A,success
+349,qwen2.5:1.5b,C,C,True,2.8082337379455566,C,success
+350,qwen2.5:1.5b,A,A,True,2.976263999938965,A,success
+351,qwen2.5:1.5b,D,D,True,2.8088982105255127,D,success
+352,qwen2.5:1.5b,B,B,True,2.8943917751312256,B,success
+353,qwen2.5:1.5b,A,A,True,2.910064220428467,A,success
+354,qwen2.5:1.5b,B,B,True,2.7107255458831787,B,success
+355,qwen2.5:1.5b,A,A,True,2.941850185394287,A,success
+356,qwen2.5:1.5b,D,D,True,2.7939841747283936,D,success
+357,qwen2.5:1.5b,D,D,True,2.773047924041748,D,success
+358,qwen2.5:1.5b,B,B,True,2.8351669311523438,B,success
+359,qwen2.5:1.5b,A,A,True,2.8595235347747803,A,success
+360,qwen2.5:1.5b,D,C,False,3.013241767883301,D,success
+361,qwen2.5:1.5b,C,C,True,2.8538074493408203,C,success
+362,qwen2.5:1.5b,A,A,True,2.978076219558716,A,success
+363,qwen2.5:1.5b,D,D,True,2.943774700164795,D,success
+364,qwen2.5:1.5b,D,D,True,2.9713222980499268,D,success
+365,qwen2.5:1.5b,D,D,True,2.8864810466766357,D,success
+366,qwen2.5:1.5b,D,D,True,3.0728113651275635,D. range,success
+367,qwen2.5:1.5b,B,B,True,2.869203805923462,B,success
+368,qwen2.5:1.5b,A,B,False,3.11572265625,A,success
+369,qwen2.5:1.5b,A,A,True,2.900458574295044,A,success
+370,qwen2.5:1.5b,B,B,True,2.7908754348754883,B,success
+371,qwen2.5:1.5b,B,B,True,2.7779080867767334,B,success
+372,qwen2.5:1.5b,B,B,True,2.8433568477630615,B,success
+373,qwen2.5:1.5b,D,D,True,3.1913318634033203,D,success
+374,qwen2.5:1.5b,C,C,True,2.9795877933502197,C,success
+375,qwen2.5:1.5b,A,A,True,2.8504250049591064,A,success
+376,qwen2.5:1.5b,D,D,True,2.901890277862549,D,success
+377,qwen2.5:1.5b,C,C,True,3.075955390930176,C,success
+378,qwen2.5:1.5b,D,D,True,3.0217928886413574,D. barometer,success
+379,qwen2.5:1.5b,B,B,True,2.7823402881622314,B,success
+380,qwen2.5:1.5b,B,B,True,2.9371631145477295,B,success
+381,qwen2.5:1.5b,B,B,True,2.991891860961914,B,success
+382,qwen2.5:1.5b,C,C,True,2.786581516265869,C,success
+383,qwen2.5:1.5b,C,C,True,2.8394088745117188,C,success
+384,qwen2.5:1.5b,A,A,True,2.8678133487701416,A,success
+385,qwen2.5:1.5b,A,A,True,2.8429272174835205,A,success
+386,qwen2.5:1.5b,C,C,True,2.826648235321045,C,success
+387,qwen2.5:1.5b,D,D,True,2.988243579864502,D,success
+388,qwen2.5:1.5b,A,A,True,2.95744252204895,A,success
+389,qwen2.5:1.5b,B,B,True,3.0986392498016357,B,success
+390,qwen2.5:1.5b,A,A,True,2.7385621070861816,A,success
+391,qwen2.5:1.5b,D,B,False,2.8912136554718018,D,success
+392,qwen2.5:1.5b,C,C,True,2.8782870769500732,C,success
+393,qwen2.5:1.5b,B,B,True,2.8428328037261963,B,success
+394,qwen2.5:1.5b,C,C,True,2.8815972805023193,C,success
+395,qwen2.5:1.5b,B,B,True,2.7289326190948486,B,success
+396,qwen2.5:1.5b,B,B,True,2.8687617778778076,B,success
+397,qwen2.5:1.5b,A,A,True,2.976275682449341,A,success
+398,qwen2.5:1.5b,A,A,True,3.2163355350494385,A,success
+399,qwen2.5:1.5b,C,C,True,2.7105202674865723,C,success
+400,qwen2.5:1.5b,D,D,True,3.163146734237671,D,success
+401,qwen2.5:1.5b,C,C,True,2.8153603076934814,C,success
+402,qwen2.5:1.5b,D,D,True,2.9604148864746094,D,success
+403,qwen2.5:1.5b,C,C,True,2.8473803997039795,C,success
+404,qwen2.5:1.5b,D,D,True,2.9050066471099854,D,success
+405,qwen2.5:1.5b,A,C,False,2.751711845397949,A,success
+406,qwen2.5:1.5b,D,D,True,3.1503078937530518,D,success
+407,qwen2.5:1.5b,A,A,True,2.705348253250122,A,success
+408,qwen2.5:1.5b,A,A,True,2.859541654586792,A,success
+409,qwen2.5:1.5b,B,B,True,2.9005630016326904,B,success
+410,qwen2.5:1.5b,B,B,True,2.8954203128814697,B,success
+411,qwen2.5:1.5b,B,A,False,2.869267702102661,B,success
+412,qwen2.5:1.5b,B,B,True,3.1919121742248535,B,success
+413,qwen2.5:1.5b,B,B,True,3.02677583694458,B,success
+414,qwen2.5:1.5b,C,C,True,2.951362371444702,C,success
+415,qwen2.5:1.5b,D,D,True,2.8786497116088867,D,success
+416,qwen2.5:1.5b,C,C,True,2.663052797317505,C,success
+417,qwen2.5:1.5b,A,A,True,2.7389090061187744,A,success
+418,qwen2.5:1.5b,D,D,True,3.037578582763672,D,success
+419,qwen2.5:1.5b,A,A,True,2.7446656227111816,A,success
+420,qwen2.5:1.5b,B,B,True,2.9290554523468018,B,success
+421,qwen2.5:1.5b,B,B,True,2.7637810707092285,B,success
+422,qwen2.5:1.5b,D,D,True,3.0173399448394775,D,success
+423,qwen2.5:1.5b,A,A,True,3.0681803226470947,A,success
+424,qwen2.5:1.5b,D,D,True,2.7865095138549805,D,success
+425,qwen2.5:1.5b,C,C,True,2.7564029693603516,C,success
+426,qwen2.5:1.5b,C,C,True,2.6795082092285156,C,success
+427,qwen2.5:1.5b,B,B,True,2.850886821746826,B,success
+428,qwen2.5:1.5b,B,B,True,2.9016780853271484,B,success
+429,qwen2.5:1.5b,A,B,False,2.8318560123443604,A,success
+430,qwen2.5:1.5b,D,D,True,3.104255437850952,D,success
+431,qwen2.5:1.5b,C,C,True,2.8106400966644287,C,success
+432,qwen2.5:1.5b,D,D,True,3.0347955226898193,D. earthquake,success
+433,qwen2.5:1.5b,B,B,True,3.0215728282928467,B,success
+434,qwen2.5:1.5b,B,B,True,2.8347902297973633,B,success
+435,qwen2.5:1.5b,A,A,True,2.8231542110443115,A,success
+436,qwen2.5:1.5b,D,D,True,2.9654812812805176,D,success
+437,qwen2.5:1.5b,B,A,False,2.942535877227783,B,success
+438,qwen2.5:1.5b,C,C,True,2.821533203125,C,success
+439,qwen2.5:1.5b,A,A,True,2.8447344303131104,A,success
+440,qwen2.5:1.5b,A,A,True,2.7810707092285156,A,success
+441,qwen2.5:1.5b,C,C,True,2.9131784439086914,C,success
+442,qwen2.5:1.5b,C,C,True,2.761448621749878,C,success
+443,qwen2.5:1.5b,B,B,True,2.9905900955200195,B,success
+444,qwen2.5:1.5b,C,C,True,2.883373737335205,C,success
+445,qwen2.5:1.5b,B,C,False,3.008533000946045,B,success
+446,qwen2.5:1.5b,A,A,True,2.860381603240967,A,success
+447,qwen2.5:1.5b,C,C,True,2.9198405742645264,C,success
+448,qwen2.5:1.5b,D,D,True,2.878185510635376,D,success
+449,qwen2.5:1.5b,D,D,True,3.0420422554016113,D,success
+450,qwen2.5:1.5b,B,B,True,2.7902472019195557,B,success
+451,qwen2.5:1.5b,A,A,True,3.0120761394500732,A,success
+452,qwen2.5:1.5b,A,A,True,2.8057479858398438,A,success
+453,qwen2.5:1.5b,B,B,True,2.758328437805176,B,success
+454,qwen2.5:1.5b,A,B,False,2.768860101699829,A,success
+455,qwen2.5:1.5b,D,D,True,2.7538957595825195,D,success
+456,qwen2.5:1.5b,A,C,False,3.4739723205566406,A,success
+457,qwen2.5:1.5b,A,A,True,2.947697877883911,A,success
+458,qwen2.5:1.5b,D,D,True,2.909468650817871,D.,success
+459,qwen2.5:1.5b,A,A,True,2.807129383087158,A,success
+460,qwen2.5:1.5b,C,C,True,2.8238916397094727,C,success
+461,qwen2.5:1.5b,A,A,True,2.839998245239258,A,success
+462,qwen2.5:1.5b,A,D,False,2.8786849975585938,A,success
+463,qwen2.5:1.5b,A,A,True,2.8074285984039307,A,success
+464,qwen2.5:1.5b,B,C,False,3.0194621086120605,B,success
+465,qwen2.5:1.5b,D,C,False,2.8650965690612793,D,success
+466,qwen2.5:1.5b,B,B,True,2.7466228008270264,B,success
+467,qwen2.5:1.5b,B,B,True,2.737802743911743,B,success
+468,qwen2.5:1.5b,A,A,True,2.8477256298065186,A,success
+469,qwen2.5:1.5b,D,D,True,2.9696037769317627,D.,success
+470,qwen2.5:1.5b,D,D,True,2.786001682281494,D,success
+471,qwen2.5:1.5b,C,B,False,2.8273909091949463,C,success
+472,qwen2.5:1.5b,D,D,True,2.882758140563965,D,success
+473,qwen2.5:1.5b,B,B,True,2.7235138416290283,B,success
+474,qwen2.5:1.5b,D,D,True,2.9519128799438477,D,success
+475,qwen2.5:1.5b,D,D,True,2.8993520736694336,D,success
+476,qwen2.5:1.5b,C,C,True,3.220595359802246,C,success
+477,qwen2.5:1.5b,B,B,True,2.862161874771118,B,success
+478,qwen2.5:1.5b,B,B,True,2.826369047164917,B,success
+479,qwen2.5:1.5b,D,A,False,2.8697454929351807,D,success
+480,qwen2.5:1.5b,D,B,False,2.937349319458008,D,success
+481,qwen2.5:1.5b,B,B,True,2.8520569801330566,B,success
+482,qwen2.5:1.5b,A,A,True,2.9222660064697266,A,success
+483,qwen2.5:1.5b,B,B,True,2.8407042026519775,B,success
+484,qwen2.5:1.5b,B,B,True,2.8132412433624268,B,success
+485,qwen2.5:1.5b,B,B,True,2.9193060398101807,B,success
+486,qwen2.5:1.5b,C,C,True,2.8536627292633057,C,success
+487,qwen2.5:1.5b,A,A,True,2.7995238304138184,A,success
+488,qwen2.5:1.5b,D,D,True,2.7985262870788574,D,success
+489,qwen2.5:1.5b,C,C,True,2.85160231590271,C,success
+490,qwen2.5:1.5b,B,B,True,2.7804324626922607,B,success
+491,qwen2.5:1.5b,B,B,True,3.1668946743011475,B,success
+492,qwen2.5:1.5b,A,A,True,2.864777088165283,A,success
+493,qwen2.5:1.5b,C,C,True,2.8904976844787598,C,success
+494,qwen2.5:1.5b,B,B,True,2.947437047958374,B,success
+495,qwen2.5:1.5b,B,B,True,3.1986331939697266,B,success
+496,qwen2.5:1.5b,C,C,True,2.8376405239105225,C,success
+497,qwen2.5:1.5b,D,D,True,2.90209698677063,D,success
+498,qwen2.5:1.5b,A,C,False,2.7976114749908447,A,success
+499,qwen2.5:1.5b,B,B,True,2.838627576828003,B,success
